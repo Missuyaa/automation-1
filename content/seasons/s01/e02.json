@@ -1,0 +1,926 @@
+{
+  "id": "S01E02",
+  "season": "S01",
+  "episodeNumber": 2,
+  "slug": "Bulan",
+  "outputFilename": "S01E02-Bulan.mp4",
+  "seriesName": "Fakta Semesta",
+  "seasonTitle": "Mengungkap Rahasia Alam Semesta",
+  "editorialTitle": "Kenapa Bentuk Bulan Selalu Berubah?",
+  "youtubeTitle": "Kenapa Bentuk Bulan Selalu Berubah? #FaktaSemesta #Shorts",
+  "youtubeDescriptionSummary": "Bulan kadang tampak bulat penuh dan kadang berbentuk sabit, tetapi bentuk fisiknya tidak pernah berubah. Pelajari bagaimana pantulan sinar Matahari dan posisi orbit Bulan mengelilingi Bumi menghasilkan siklus fase Bulan selama sekitar 29,5 hari.",
+  "tags": [
+    "Fakta Semesta",
+    "Fase Bulan",
+    "Bulan",
+    "Astronomi",
+    "Fakta Sains",
+    "Tata Surya",
+    "Shorts Edukasi"
+  ],
+  "hashtags": [
+    "#FaktaSemesta",
+    "#FaktaSains",
+    "#Astronomi",
+    "#Bulan",
+    "#Shorts"
+  ],
+  "durationSec": 41.94,
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "sources": [
+    "https://science.nasa.gov/moon/moon-phases/",
+    "https://science.nasa.gov/moon/facts/"
+  ],
+  "factChecks": [
+    {
+      "claim": "Bulan tidak menghasilkan cahayanya sendiri; cahaya yang kita lihat adalah pantulan sinar Matahari.",
+      "valueOrMetric": "Refleksi sinar Matahari",
+      "sourceUrl": "https://science.nasa.gov/moon/moon-phases/",
+      "verificationStatus": "verified",
+      "notes": "Terverifikasi pada NASA Science Moon Phases: permukaan Bulan memantulkan cahaya Matahari."
+    },
+    {
+      "claim": "Perubahan penampakan Bulan (fase Bulan) disebabkan oleh sudut pandang kita terhadap bagian Bulan yang tersinari Matahari saat Bulan mengorbit Bumi, bukan oleh bayangan Bumi.",
+      "valueOrMetric": "Geometri orbit Matahari–Bumi–Bulan",
+      "sourceUrl": "https://science.nasa.gov/moon/moon-phases/",
+      "verificationStatus": "verified",
+      "notes": "Bayangan Bumi hanya menyebabkan gerhana Bulan, bukan fase Bulan bulanan."
+    },
+    {
+      "claim": "Satu siklus fase Bulan berlangsung sekitar 29,5 hari.",
+      "valueOrMetric": "~29,5 hari (bulan sinodik)",
+      "sourceUrl": "https://science.nasa.gov/moon/facts/",
+      "verificationStatus": "verified",
+      "notes": "NASA Science mencatat siklus fase Bulan (synodic month) sekitar 29,5 hari Bumi."
+    }
+  ],
+  "scenes": [
+    {
+      "id": "s01e02-scene-1",
+      "title": "Hook — Bentuk Bulan Berubah?",
+      "type": "hook",
+      "startSec": 0,
+      "endSec": 6.68,
+      "voiceOver": "Bulan kadang terlihat bulat, kadang hanya berbentuk sabit. Apakah bentuknya benar-benar berubah?",
+      "voiceOverEn": "Sometimes the Moon looks round, and sometimes it's just a thin crescent. Does its shape actually change?",
+      "phrases": [
+        {
+          "en": "Sometimes the Moon looks round, and sometimes it's just a thin crescent.",
+          "id": "Bulan kadang terlihat bulat, kadang hanya berbentuk sabit."
+        },
+        {
+          "en": "Does its shape actually change?",
+          "id": "Apakah bentuknya benar-benar berubah?"
+        }
+      ],
+      "onScreenText": "APAKAH BULAN BERUBAH BENTUK?",
+      "visualNotes": "Rapid cinematic transition between a full Moon, half Moon, and crescent Moon.",
+      "sfxCues": [
+        {
+          "sfx": "whoosh",
+          "offsetSec": 0.1,
+          "volume": 0.5
+        },
+        {
+          "sfx": "impact",
+          "offsetSec": 1.5,
+          "volume": 0.4
+        }
+      ],
+      "audioFile": "assets/audio/voiceover/s01e02/s01e02-scene-1.mp3"
+    },
+    {
+      "id": "s01e02-scene-2",
+      "title": "Explanation — Pantulan Sinar Matahari",
+      "type": "explanation",
+      "startSec": 6.68,
+      "endSec": 16.43,
+      "voiceOver": "Sebenarnya, bentuk Bulan tetap sama. Bulan tidak menghasilkan cahaya tampaknya sendiri. Cahaya yang kita lihat berasal dari sinar Matahari yang dipantulkan oleh permukaannya.",
+      "voiceOverEn": "In reality, the Moon's shape stays the same. It doesn't produce its own light. The glow we see comes from sunlight reflecting off its surface.",
+      "phrases": [
+        {
+          "en": "In reality, the Moon's shape stays the same.",
+          "id": "Sebenarnya, bentuk Bulan tetap sama."
+        },
+        {
+          "en": "It doesn't produce its own light.",
+          "id": "Bulan tidak menghasilkan cahayanya sendiri."
+        },
+        {
+          "en": "The glow we see comes from sunlight reflecting off its surface.",
+          "id": "Cahaya yang kita lihat berasal dari sinar Matahari yang dipantulkan oleh permukaannya."
+        }
+      ],
+      "onScreenText": "PANTULAN SINAR MATAHARI",
+      "visualNotes": "Sunlight travels toward the Moon. Show the illuminated and unilluminated hemispheres.",
+      "accuracyNotes": "Selalu satu belahan Bulan yang menghadap Matahari tersinari, sementara belahan lainnya gelap.",
+      "sfxCues": [
+        {
+          "sfx": "interface",
+          "offsetSec": 0.5,
+          "volume": 0.4
+        },
+        {
+          "sfx": "data-reveal",
+          "offsetSec": 3.5,
+          "volume": 0.45
+        }
+      ],
+      "audioFile": "assets/audio/voiceover/s01e02/s01e02-scene-2.mp3"
+    },
+    {
+      "id": "s01e02-scene-3",
+      "title": "Demonstration — Diagram Fase Bulan",
+      "type": "demonstration",
+      "startSec": 16.43,
+      "endSec": 26.78,
+      "voiceOver": "Ketika Bulan mengelilingi Bumi, bagian permukaannya yang terkena cahaya Matahari terlihat berbeda dari posisi kita. Perubahan penampakan inilah yang disebut fase Bulan.",
+      "voiceOverEn": "As the Moon orbits Earth, the sunlit portion of its surface appears different from our perspective. These changing appearances are what we call Moon phases.",
+      "phrases": [
+        {
+          "en": "As the Moon orbits Earth, the sunlit portion of its surface appears different from our perspective.",
+          "id": "Ketika Bulan mengelilingi Bumi, bagian permukaannya yang terkena cahaya Matahari terlihat berbeda dari posisi kita."
+        },
+        {
+          "en": "These changing appearances are what we call Moon phases.",
+          "id": "Perubahan penampakan inilah yang disebut fase Bulan."
+        }
+      ],
+      "dataHighlight": {
+        "label": "Fenomena",
+        "value": "Fase Bulan",
+        "unit": "Ilustrasi • Tidak sesuai skala"
+      },
+      "visualNotes": "Scientifically accurate top-down Sun-Earth-Moon orbital diagram with Earth-based inset views of the phases.",
+      "accuracyNotes": "Arah sinar Matahari konsisten dari kiri; diagram disertai label 'Ilustrasi • Tidak sesuai skala'.",
+      "sfxCues": [
+        {
+          "sfx": "whoosh",
+          "offsetSec": 0,
+          "volume": 0.4
+        },
+        {
+          "sfx": "interface",
+          "offsetSec": 4,
+          "volume": 0.35
+        }
+      ],
+      "audioFile": "assets/audio/voiceover/s01e02/s01e02-scene-3.mp3"
+    },
+    {
+      "id": "s01e02-scene-4",
+      "title": "Scientific Fact — Siklus 29,5 Hari",
+      "type": "answer",
+      "startSec": 26.78,
+      "endSec": 35.74,
+      "voiceOver": "Satu siklus dari Bulan baru hingga kembali menjadi Bulan baru berlangsung sekitar dua puluh sembilan setengah hari. Fase biasa ini bukan disebabkan oleh bayangan Bumi.",
+      "voiceOverEn": "One full cycle from new Moon back to new Moon takes about twenty-nine and a half days. These regular phases are not caused by Earth's shadow.",
+      "phrases": [
+        {
+          "en": "One full cycle from new Moon back to new Moon takes about twenty-nine and a half days.",
+          "id": "Satu siklus dari Bulan baru hingga kembali menjadi Bulan baru berlangsung sekitar dua puluh sembilan setengah hari."
+        },
+        {
+          "en": "These regular phases are not caused by Earth's shadow.",
+          "id": "Fase biasa ini bukan disebabkan oleh bayangan Bumi."
+        }
+      ],
+      "dataHighlight": {
+        "label": "Siklus Fase Bulan",
+        "value": "29,5",
+        "unit": "Hari"
+      },
+      "visualNotes": "Complete animated lunar phase cycle, accompanied by a 29.5-day indicator.",
+      "accuracyNotes": "Menegaskan bahwa fase Bulan bukan disebabkan oleh bayangan Bumi.",
+      "sfxCues": [
+        {
+          "sfx": "data-reveal",
+          "offsetSec": 1.2,
+          "volume": 0.5
+        },
+        {
+          "sfx": "interface",
+          "offsetSec": 7,
+          "volume": 0.35
+        }
+      ],
+      "audioFile": "assets/audio/voiceover/s01e02/s01e02-scene-4.mp3"
+    },
+    {
+      "id": "s01e02-scene-5",
+      "title": "Teaser — Menuju Matahari",
+      "type": "teaser",
+      "startSec": 35.74,
+      "endSec": 41.64,
+      "voiceOver": "Kalau cahaya Bulan berasal dari Matahari, berapa lama cahaya Matahari sampai ke Bumi?",
+      "voiceOverEn": "If moonlight comes from the Sun, how long does sunlight take to reach Earth?",
+      "phrases": [
+        {
+          "en": "If moonlight comes from the Sun,",
+          "id": "Kalau cahaya Bulan berasal dari Matahari,"
+        },
+        {
+          "en": "how long does sunlight take to reach Earth?",
+          "id": "berapa lama cahaya Matahari sampai ke Bumi?"
+        }
+      ],
+      "onScreenText": "EPISODE BERIKUTNYA: MATAHARI",
+      "visualNotes": "Camera follows a beam of light toward the Sun.",
+      "sfxCues": [
+        {
+          "sfx": "riser",
+          "offsetSec": 0.5,
+          "volume": 0.45
+        },
+        {
+          "sfx": "final-transition",
+          "offsetSec": 5.8,
+          "volume": 0.5
+        }
+      ],
+      "audioFile": "assets/audio/voiceover/s01e02/s01e02-scene-5.mp3"
+    }
+  ],
+  "thumbnailSceneIndex": 2,
+  "thumbnailFrameOffset": 180,
+  "captions": [
+    {
+      "text": "Bulan",
+      "startMs": 0,
+      "endMs": 373,
+      "timestampMs": 187,
+      "confidence": 1
+    },
+    {
+      "text": " kadang",
+      "startMs": 373,
+      "endMs": 808,
+      "timestampMs": 591,
+      "confidence": 1
+    },
+    {
+      "text": " terlihat",
+      "startMs": 808,
+      "endMs": 1368,
+      "timestampMs": 1088,
+      "confidence": 1
+    },
+    {
+      "text": " bulat,",
+      "startMs": 1368,
+      "endMs": 1803,
+      "timestampMs": 1586,
+      "confidence": 1
+    },
+    {
+      "text": " kadang",
+      "startMs": 1803,
+      "endMs": 2238,
+      "timestampMs": 2021,
+      "confidence": 1
+    },
+    {
+      "text": " hanya",
+      "startMs": 2238,
+      "endMs": 2611,
+      "timestampMs": 2425,
+      "confidence": 1
+    },
+    {
+      "text": " berbentuk",
+      "startMs": 2611,
+      "endMs": 3233,
+      "timestampMs": 2922,
+      "confidence": 1,
+      "pageBreakAfter": true
+    },
+    {
+      "text": "sabit.",
+      "startMs": 3233,
+      "endMs": 3669,
+      "timestampMs": 3451,
+      "confidence": 1,
+      "pageBreakAfter": true
+    },
+    {
+      "text": "Apakah",
+      "startMs": 4110,
+      "endMs": 4474,
+      "timestampMs": 4292,
+      "confidence": 1
+    },
+    {
+      "text": " bentuknya",
+      "startMs": 4474,
+      "endMs": 4993,
+      "timestampMs": 4734,
+      "confidence": 1
+    },
+    {
+      "text": " benar-benar",
+      "startMs": 4993,
+      "endMs": 5616,
+      "timestampMs": 5305,
+      "confidence": 1
+    },
+    {
+      "text": " berubah?",
+      "startMs": 5616,
+      "endMs": 6084,
+      "timestampMs": 5850,
+      "confidence": 1,
+      "pageBreakAfter": true
+    },
+    {
+      "text": "Sebenarnya,",
+      "startMs": 6680,
+      "endMs": 7678,
+      "timestampMs": 7179,
+      "confidence": 1
+    },
+    {
+      "text": " bentuk",
+      "startMs": 7678,
+      "endMs": 8260,
+      "timestampMs": 7969,
+      "confidence": 1
+    },
+    {
+      "text": " Bulan",
+      "startMs": 8260,
+      "endMs": 8759,
+      "timestampMs": 8510,
+      "confidence": 1
+    },
+    {
+      "text": " tetap",
+      "startMs": 8759,
+      "endMs": 9258,
+      "timestampMs": 9009,
+      "confidence": 1
+    },
+    {
+      "text": " sama.",
+      "startMs": 9258,
+      "endMs": 9757,
+      "timestampMs": 9508,
+      "confidence": 1,
+      "pageBreakAfter": true
+    },
+    {
+      "text": "Bulan",
+      "startMs": 10082,
+      "endMs": 10305,
+      "timestampMs": 10194,
+      "confidence": 1
+    },
+    {
+      "text": " tidak",
+      "startMs": 10305,
+      "endMs": 10528,
+      "timestampMs": 10417,
+      "confidence": 1
+    },
+    {
+      "text": " menghasilkan",
+      "startMs": 10528,
+      "endMs": 11012,
+      "timestampMs": 10770,
+      "confidence": 1
+    },
+    {
+      "text": " cahayanya",
+      "startMs": 11012,
+      "endMs": 11384,
+      "timestampMs": 11198,
+      "confidence": 1
+    },
+    {
+      "text": " sendiri.",
+      "startMs": 11384,
+      "endMs": 11719,
+      "timestampMs": 11552,
+      "confidence": 1,
+      "pageBreakAfter": true
+    },
+    {
+      "text": "Cahaya",
+      "startMs": 12102,
+      "endMs": 12402,
+      "timestampMs": 12252,
+      "confidence": 1
+    },
+    {
+      "text": " yang",
+      "startMs": 12402,
+      "endMs": 12616,
+      "timestampMs": 12509,
+      "confidence": 1
+    },
+    {
+      "text": " kita",
+      "startMs": 12616,
+      "endMs": 12830,
+      "timestampMs": 12723,
+      "confidence": 1
+    },
+    {
+      "text": " lihat",
+      "startMs": 12830,
+      "endMs": 13087,
+      "timestampMs": 12959,
+      "confidence": 1
+    },
+    {
+      "text": " berasal",
+      "startMs": 13087,
+      "endMs": 13430,
+      "timestampMs": 13259,
+      "confidence": 1
+    },
+    {
+      "text": " dari",
+      "startMs": 13430,
+      "endMs": 13644,
+      "timestampMs": 13537,
+      "confidence": 1
+    },
+    {
+      "text": " sinar",
+      "startMs": 13644,
+      "endMs": 13901,
+      "timestampMs": 13773,
+      "confidence": 1,
+      "pageBreakAfter": true
+    },
+    {
+      "text": "Matahari",
+      "startMs": 13901,
+      "endMs": 14287,
+      "timestampMs": 14094,
+      "confidence": 1
+    },
+    {
+      "text": " yang",
+      "startMs": 14287,
+      "endMs": 14501,
+      "timestampMs": 14394,
+      "confidence": 1
+    },
+    {
+      "text": " dipantulkan",
+      "startMs": 14501,
+      "endMs": 15015,
+      "timestampMs": 14758,
+      "confidence": 1
+    },
+    {
+      "text": " oleh",
+      "startMs": 15015,
+      "endMs": 15229,
+      "timestampMs": 15122,
+      "confidence": 1
+    },
+    {
+      "text": " permukaannya.",
+      "startMs": 15229,
+      "endMs": 15829,
+      "timestampMs": 15529,
+      "confidence": 1,
+      "pageBreakAfter": true
+    },
+    {
+      "text": "Ketika",
+      "startMs": 16430,
+      "endMs": 16760,
+      "timestampMs": 16595,
+      "confidence": 1
+    },
+    {
+      "text": " Bulan",
+      "startMs": 16760,
+      "endMs": 17043,
+      "timestampMs": 16902,
+      "confidence": 1
+    },
+    {
+      "text": " mengelilingi",
+      "startMs": 17043,
+      "endMs": 17656,
+      "timestampMs": 17350,
+      "confidence": 1
+    },
+    {
+      "text": " Bumi,",
+      "startMs": 17656,
+      "endMs": 17939,
+      "timestampMs": 17798,
+      "confidence": 1
+    },
+    {
+      "text": " bagian",
+      "startMs": 17939,
+      "endMs": 18269,
+      "timestampMs": 18104,
+      "confidence": 1
+    },
+    {
+      "text": " permukaannya",
+      "startMs": 18269,
+      "endMs": 18882,
+      "timestampMs": 18576,
+      "confidence": 1
+    },
+    {
+      "text": " yang",
+      "startMs": 18882,
+      "endMs": 19118,
+      "timestampMs": 19000,
+      "confidence": 1,
+      "pageBreakAfter": true
+    },
+    {
+      "text": "terkena",
+      "startMs": 19118,
+      "endMs": 19495,
+      "timestampMs": 19307,
+      "confidence": 1
+    },
+    {
+      "text": " cahaya",
+      "startMs": 19495,
+      "endMs": 19825,
+      "timestampMs": 19660,
+      "confidence": 1
+    },
+    {
+      "text": " Matahari",
+      "startMs": 19825,
+      "endMs": 20249,
+      "timestampMs": 20037,
+      "confidence": 1
+    },
+    {
+      "text": " terlihat",
+      "startMs": 20249,
+      "endMs": 20673,
+      "timestampMs": 20461,
+      "confidence": 1
+    },
+    {
+      "text": " berbeda",
+      "startMs": 20673,
+      "endMs": 21050,
+      "timestampMs": 20862,
+      "confidence": 1
+    },
+    {
+      "text": " dari",
+      "startMs": 21050,
+      "endMs": 21286,
+      "timestampMs": 21168,
+      "confidence": 1
+    },
+    {
+      "text": " posisi",
+      "startMs": 21286,
+      "endMs": 21616,
+      "timestampMs": 21451,
+      "confidence": 1,
+      "pageBreakAfter": true
+    },
+    {
+      "text": "kita.",
+      "startMs": 21616,
+      "endMs": 21898,
+      "timestampMs": 21757,
+      "confidence": 1,
+      "pageBreakAfter": true
+    },
+    {
+      "text": "Perubahan",
+      "startMs": 22502,
+      "endMs": 23196,
+      "timestampMs": 22849,
+      "confidence": 1
+    },
+    {
+      "text": " penampakan",
+      "startMs": 23196,
+      "endMs": 23960,
+      "timestampMs": 23578,
+      "confidence": 1
+    },
+    {
+      "text": " inilah",
+      "startMs": 23960,
+      "endMs": 24446,
+      "timestampMs": 24203,
+      "confidence": 1
+    },
+    {
+      "text": " yang",
+      "startMs": 24446,
+      "endMs": 24793,
+      "timestampMs": 24620,
+      "confidence": 1
+    },
+    {
+      "text": " disebut",
+      "startMs": 24793,
+      "endMs": 25348,
+      "timestampMs": 25071,
+      "confidence": 1
+    },
+    {
+      "text": " fase",
+      "startMs": 25348,
+      "endMs": 25695,
+      "timestampMs": 25522,
+      "confidence": 1
+    },
+    {
+      "text": " Bulan.",
+      "startMs": 25695,
+      "endMs": 26182,
+      "timestampMs": 25939,
+      "confidence": 1,
+      "pageBreakAfter": true
+    },
+    {
+      "text": "Satu",
+      "startMs": 26780,
+      "endMs": 26981,
+      "timestampMs": 26881,
+      "confidence": 1
+    },
+    {
+      "text": " siklus",
+      "startMs": 26981,
+      "endMs": 27262,
+      "timestampMs": 27122,
+      "confidence": 1
+    },
+    {
+      "text": " dari",
+      "startMs": 27262,
+      "endMs": 27463,
+      "timestampMs": 27363,
+      "confidence": 1
+    },
+    {
+      "text": " Bulan",
+      "startMs": 27463,
+      "endMs": 27704,
+      "timestampMs": 27584,
+      "confidence": 1
+    },
+    {
+      "text": " baru",
+      "startMs": 27704,
+      "endMs": 27905,
+      "timestampMs": 27805,
+      "confidence": 1
+    },
+    {
+      "text": " hingga",
+      "startMs": 27905,
+      "endMs": 28186,
+      "timestampMs": 28046,
+      "confidence": 1
+    },
+    {
+      "text": " kembali",
+      "startMs": 28186,
+      "endMs": 28507,
+      "timestampMs": 28347,
+      "confidence": 1,
+      "pageBreakAfter": true
+    },
+    {
+      "text": "menjadi",
+      "startMs": 28507,
+      "endMs": 28828,
+      "timestampMs": 28668,
+      "confidence": 1
+    },
+    {
+      "text": " Bulan",
+      "startMs": 28828,
+      "endMs": 29069,
+      "timestampMs": 28949,
+      "confidence": 1
+    },
+    {
+      "text": " baru",
+      "startMs": 29069,
+      "endMs": 29270,
+      "timestampMs": 29170,
+      "confidence": 1
+    },
+    {
+      "text": " berlangsung",
+      "startMs": 29270,
+      "endMs": 29752,
+      "timestampMs": 29511,
+      "confidence": 1
+    },
+    {
+      "text": " sekitar",
+      "startMs": 29752,
+      "endMs": 30073,
+      "timestampMs": 29913,
+      "confidence": 1
+    },
+    {
+      "text": " dua",
+      "startMs": 30073,
+      "endMs": 30234,
+      "timestampMs": 30154,
+      "confidence": 1
+    },
+    {
+      "text": " puluh",
+      "startMs": 30234,
+      "endMs": 30475,
+      "timestampMs": 30355,
+      "confidence": 1,
+      "pageBreakAfter": true
+    },
+    {
+      "text": "sembilan",
+      "startMs": 30475,
+      "endMs": 30836,
+      "timestampMs": 30656,
+      "confidence": 1
+    },
+    {
+      "text": " setengah",
+      "startMs": 30836,
+      "endMs": 31197,
+      "timestampMs": 31017,
+      "confidence": 1
+    },
+    {
+      "text": " hari.",
+      "startMs": 31197,
+      "endMs": 31436,
+      "timestampMs": 31317,
+      "confidence": 1,
+      "pageBreakAfter": true
+    },
+    {
+      "text": "Fase",
+      "startMs": 31946,
+      "endMs": 32253,
+      "timestampMs": 32100,
+      "confidence": 1
+    },
+    {
+      "text": " biasa",
+      "startMs": 32253,
+      "endMs": 32621,
+      "timestampMs": 32437,
+      "confidence": 1
+    },
+    {
+      "text": " ini",
+      "startMs": 32621,
+      "endMs": 32867,
+      "timestampMs": 32744,
+      "confidence": 1
+    },
+    {
+      "text": " bukan",
+      "startMs": 32867,
+      "endMs": 33235,
+      "timestampMs": 33051,
+      "confidence": 1
+    },
+    {
+      "text": " disebabkan",
+      "startMs": 33235,
+      "endMs": 33910,
+      "timestampMs": 33573,
+      "confidence": 1
+    },
+    {
+      "text": " oleh",
+      "startMs": 33910,
+      "endMs": 34217,
+      "timestampMs": 34064,
+      "confidence": 1
+    },
+    {
+      "text": " bayangan",
+      "startMs": 34217,
+      "endMs": 34770,
+      "timestampMs": 34494,
+      "confidence": 1,
+      "pageBreakAfter": true
+    },
+    {
+      "text": "Bumi.",
+      "startMs": 34770,
+      "endMs": 35139,
+      "timestampMs": 34955,
+      "confidence": 1,
+      "pageBreakAfter": true
+    },
+    {
+      "text": "Kalau",
+      "startMs": 35740,
+      "endMs": 35999,
+      "timestampMs": 35870,
+      "confidence": 1
+    },
+    {
+      "text": " cahaya",
+      "startMs": 35999,
+      "endMs": 36301,
+      "timestampMs": 36150,
+      "confidence": 1
+    },
+    {
+      "text": " Bulan",
+      "startMs": 36301,
+      "endMs": 36560,
+      "timestampMs": 36431,
+      "confidence": 1
+    },
+    {
+      "text": " berasal",
+      "startMs": 36560,
+      "endMs": 36905,
+      "timestampMs": 36733,
+      "confidence": 1
+    },
+    {
+      "text": " dari",
+      "startMs": 36905,
+      "endMs": 37121,
+      "timestampMs": 37013,
+      "confidence": 1
+    },
+    {
+      "text": " Matahari,",
+      "startMs": 37121,
+      "endMs": 37551,
+      "timestampMs": 37336,
+      "confidence": 1,
+      "pageBreakAfter": true
+    },
+    {
+      "text": "berapa",
+      "startMs": 37760,
+      "endMs": 38155,
+      "timestampMs": 37958,
+      "confidence": 1
+    },
+    {
+      "text": " lama",
+      "startMs": 38155,
+      "endMs": 38437,
+      "timestampMs": 38296,
+      "confidence": 1
+    },
+    {
+      "text": " cahaya",
+      "startMs": 38437,
+      "endMs": 38832,
+      "timestampMs": 38635,
+      "confidence": 1
+    },
+    {
+      "text": " Matahari",
+      "startMs": 38832,
+      "endMs": 39340,
+      "timestampMs": 39086,
+      "confidence": 1
+    },
+    {
+      "text": " sampai",
+      "startMs": 39340,
+      "endMs": 39735,
+      "timestampMs": 39538,
+      "confidence": 1
+    },
+    {
+      "text": " ke",
+      "startMs": 39735,
+      "endMs": 39904,
+      "timestampMs": 39820,
+      "confidence": 1
+    },
+    {
+      "text": " Bumi?",
+      "startMs": 39904,
+      "endMs": 40245,
+      "timestampMs": 40075,
+      "confidence": 1,
+      "pageBreakAfter": true
+    }
+  ]
+}

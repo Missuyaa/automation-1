@@ -1,0 +1,259 @@
+{
+  "generatedAt": "2026-12-10T04:02:27.545Z",
+  "assets": [
+    {
+      "filename": "earth-blue-marble.jpg",
+      "localPath": "assets/astronomy/earth/earth-blue-marble.jpg",
+      "originalSource": "https://images.nasa.gov/details/GSFC_20171208_Archive_e001386",
+      "nasaId": "GSFC_20171208_Archive_e001386",
+      "license": "NASA Media Usage Guidelines (Public Domain / No Copyright)",
+      "attribution": "Image Credit: NASA/GSFC (GSFC_20171208_Archive_e001386)",
+      "episodeUsage": [
+        "S01E01",
+        "S01E05"
+      ],
+      "assetType": "image",
+      "status": "downloaded"
+    },
+    {
+      "filename": "moon-lro.jpg",
+      "localPath": "assets/astronomy/moon/moon-lro.jpg",
+      "originalSource": "https://images.nasa.gov/details/GSFC_20171208_Archive_e001515",
+      "nasaId": "GSFC_20171208_Archive_e001515",
+      "license": "NASA Media Usage Guidelines (Public Domain / No Copyright)",
+      "attribution": "Image Credit: NASA/GSFC (GSFC_20171208_Archive_e001515)",
+      "episodeUsage": [
+        "S01E01",
+        "S01E02"
+      ],
+      "assetType": "image",
+      "status": "downloaded"
+    },
+    {
+      "filename": "sun-sdo.jpg",
+      "localPath": "assets/astronomy/sun/sun-sdo.jpg",
+      "originalSource": "https://images.nasa.gov/details/PIA26681",
+      "nasaId": "PIA26681",
+      "license": "NASA Media Usage Guidelines (Public Domain / No Copyright)",
+      "attribution": "Image Credit: NASA/JPL (PIA26681)",
+      "episodeUsage": [
+        "S01E03"
+      ],
+      "assetType": "image",
+      "status": "downloaded"
+    },
+    {
+      "filename": "venus-globe.jpg",
+      "localPath": "assets/astronomy/planets/venus-globe.jpg",
+      "originalSource": "https://images.nasa.gov/details/PIA00252",
+      "nasaId": "PIA00252",
+      "license": "NASA Media Usage Guidelines (Public Domain / No Copyright)",
+      "attribution": "Image Credit: NASA/JPL (PIA00252)",
+      "episodeUsage": [
+        "S01E04"
+      ],
+      "assetType": "image",
+      "status": "downloaded"
+    },
+    {
+      "filename": "jupiter-hubble.jpg",
+      "localPath": "assets/astronomy/planets/jupiter-hubble.jpg",
+      "originalSource": "https://images.nasa.gov/details/PIA01262",
+      "nasaId": "PIA01262",
+      "license": "NASA Media Usage Guidelines (Public Domain / No Copyright)",
+      "attribution": "Image Credit: NASA/JPL (PIA01262)",
+      "episodeUsage": [
+        "S01E04"
+      ],
+      "assetType": "image",
+      "status": "downloaded"
+    },
+    {
+      "filename": "mercury-messenger.jpg",
+      "localPath": "assets/astronomy/planets/mercury-messenger.jpg",
+      "originalSource": "https://images.nasa.gov/details/PIA10942",
+      "nasaId": "PIA10942",
+      "license": "NASA Media Usage Guidelines (Public Domain / No Copyright)",
+      "attribution": "Image Credit: NASA/JPL (PIA10942)",
+      "episodeUsage": [
+        "S01E03",
+        "S01E04"
+      ],
+      "assetType": "image",
+      "status": "downloaded"
+    },
+    {
+      "filename": "milky-way-artist-concept.jpg",
+      "localPath": "assets/astronomy/galaxy/milky-way-artist-concept.jpg",
+      "originalSource": "https://images.nasa.gov/details/PIA17036",
+      "nasaId": "PIA17036",
+      "license": "NASA Media Usage Guidelines (Public Domain / No Copyright)",
+      "attribution": "Image Credit: NASA/JPL (PIA17036)",
+      "episodeUsage": [
+        "S01E05"
+      ],
+      "assetType": "image",
+      "status": "downloaded"
+    },
+    {
+      "filename": "ambient-documentary.wav",
+      "localPath": "assets/audio/music/ambient-documentary.wav",
+      "originalSource": "Original Procedural Ambient Synthesis (Fakta Semesta)",
+      "license": "Original Project Asset (Royalty-Free)",
+      "attribution": "Music: Fakta Semesta Original Ambient Score",
+      "episodeUsage": [
+        "S01E01",
+        "S01E02",
+        "S01E03",
+        "S01E04",
+        "S01E05"
+      ],
+      "assetType": "audio-music",
+      "status": "generated"
+    },
+    {
+      "filename": "whoosh.wav",
+      "localPath": "assets/audio/sfx/whoosh.wav",
+      "originalSource": "Original Procedural Web/PCM Synthesis (Fakta Semesta)",
+      "license": "Original Project Asset (Royalty-Free)",
+      "attribution": "Audio SFX: Fakta Semesta Procedural Synth",
+      "episodeUsage": [
+        "S01E01",
+        "S01E02",
+        "S01E03",
+        "S01E04",
+        "S01E05"
+      ],
+      "assetType": "audio-sfx",
+      "status": "generated"
+    },
+    {
+      "filename": "data-reveal.wav",
+      "localPath": "assets/audio/sfx/data-reveal.wav",
+      "originalSource": "Original Procedural Web/PCM Synthesis (Fakta Semesta)",
+      "license": "Original Project Asset (Royalty-Free)",
+      "attribution": "Audio SFX: Fakta Semesta Procedural Synth",
+      "episodeUsage": [
+        "S01E01",
+        "S01E02",
+        "S01E03",
+        "S01E04",
+        "S01E05"
+      ],
+      "assetType": "audio-sfx",
+      "status": "generated"
+    },
+    {
+      "filename": "impact.wav",
+      "localPath": "assets/audio/sfx/impact.wav",
+      "originalSource": "Original Procedural Web/PCM Synthesis (Fakta Semesta)",
+      "license": "Original Project Asset (Royalty-Free)",
+      "attribution": "Audio SFX: Fakta Semesta Procedural Synth",
+      "episodeUsage": [
+        "S01E01",
+        "S01E02",
+        "S01E03",
+        "S01E04",
+        "S01E05"
+      ],
+      "assetType": "audio-sfx",
+      "status": "generated"
+    },
+    {
+      "filename": "interface.wav",
+      "localPath": "assets/audio/sfx/interface.wav",
+      "originalSource": "Original Procedural Web/PCM Synthesis (Fakta Semesta)",
+      "license": "Original Project Asset (Royalty-Free)",
+      "attribution": "Audio SFX: Fakta Semesta Procedural Synth",
+      "episodeUsage": [
+        "S01E01",
+        "S01E02",
+        "S01E03",
+        "S01E04",
+        "S01E05"
+      ],
+      "assetType": "audio-sfx",
+      "status": "generated"
+    },
+    {
+      "filename": "riser.wav",
+      "localPath": "assets/audio/sfx/riser.wav",
+      "originalSource": "Original Procedural Web/PCM Synthesis (Fakta Semesta)",
+      "license": "Original Project Asset (Royalty-Free)",
+      "attribution": "Audio SFX: Fakta Semesta Procedural Synth",
+      "episodeUsage": [
+        "S01E01",
+        "S01E02",
+        "S01E03",
+        "S01E04",
+        "S01E05"
+      ],
+      "assetType": "audio-sfx",
+      "status": "generated"
+    },
+    {
+      "filename": "final-transition.wav",
+      "localPath": "assets/audio/sfx/final-transition.wav",
+      "originalSource": "Original Procedural Web/PCM Synthesis (Fakta Semesta)",
+      "license": "Original Project Asset (Royalty-Free)",
+      "attribution": "Audio SFX: Fakta Semesta Procedural Synth",
+      "episodeUsage": [
+        "S01E01",
+        "S01E02",
+        "S01E03",
+        "S01E04",
+        "S01E05"
+      ],
+      "assetType": "audio-sfx",
+      "status": "generated"
+    },
+    {
+      "filename": "SpaceGrotesk-Bold",
+      "localPath": "@remotion/google-fonts/SpaceGrotesk",
+      "originalSource": "Google Fonts (Space Grotesk)",
+      "license": "SIL Open Font License 1.1",
+      "attribution": "Typography: Space Grotesk (Google Fonts)",
+      "episodeUsage": [
+        "S01E01",
+        "S01E02",
+        "S01E03",
+        "S01E04",
+        "S01E05"
+      ],
+      "assetType": "font",
+      "status": "downloaded"
+    },
+    {
+      "filename": "Inter-Medium-Bold",
+      "localPath": "@remotion/google-fonts/Inter",
+      "originalSource": "Google Fonts (Inter)",
+      "license": "SIL Open Font License 1.1",
+      "attribution": "Typography: Inter (Google Fonts)",
+      "episodeUsage": [
+        "S01E01",
+        "S01E02",
+        "S01E03",
+        "S01E04",
+        "S01E05"
+      ],
+      "assetType": "font",
+      "status": "downloaded"
+    },
+    {
+      "filename": "JetBrainsMono",
+      "localPath": "@remotion/google-fonts/JetBrainsMono",
+      "originalSource": "Google Fonts (JetBrains Mono)",
+      "license": "SIL Open Font License 1.1",
+      "attribution": "Typography: JetBrains Mono (Google Fonts)",
+      "episodeUsage": [
+        "S01E01",
+        "S01E02",
+        "S01E03",
+        "S01E04",
+        "S01E05"
+      ],
+      "assetType": "font",
+      "status": "downloaded"
+    }
+  ]
+}

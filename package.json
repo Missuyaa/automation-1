@@ -9,10 +9,19 @@
   },
   "private": true,
   "dependencies": {
+    "@remotion/captions": "4.0.549",
     "@remotion/cli": "4.0.549",
+    "@remotion/google-fonts": "4.0.549",
+    "@remotion/media": "4.0.549",
+    "@remotion/shapes": "4.0.549",
+    "@remotion/transitions": "4.0.549",
+    "dotenv": "^18.0.10",
+    "googleapis": "^191.0.0",
+    "lucide-react": "^1.89.0",
     "react": "19.3.1",
     "react-dom": "19.3.1",
-    "remotion": "4.0.549"
+    "remotion": "4.0.549",
+    "zod": "4.6.7"
   },
   "devDependencies": {
     "@remotion/eslint-config-flat": "4.0.549",
@@ -20,13 +29,22 @@
     "@types/web": "0.0.166",
     "eslint": "10.15.0",
     "prettier": "3.8.1",
+    "tsx": "^4.23.15",
     "typescript": "5.9.3"
   },
   "scripts": {
     "dev": "remotion studio",
     "build": "remotion bundle",
     "upgrade": "remotion upgrade",
-    "lint": "eslint src && tsc"
+    "lint": "eslint src && tsc",
+    "assets:prepare": "tsx scripts/prepare-assets.ts",
+    "voice:generate": "tsx scripts/generate-voice.ts",
+    "captions:generate": "tsx scripts/generate-captions.ts",
+    "render:s01": "tsx scripts/render-season.ts",
+    "validate:s01": "tsx scripts/validate-video.ts",
+    "youtube:auth": "tsx scripts/youtube-auth.ts",
+    "upload:s01": "tsx scripts/upload-youtube.ts",
+    "production:s01": "tsx scripts/production.ts"
   },
   "allowScripts": {
     "esbuild": false

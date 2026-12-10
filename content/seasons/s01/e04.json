@@ -1,0 +1,960 @@
+{
+  "id": "S01E04",
+  "season": "S01",
+  "episodeNumber": 4,
+  "slug": "Planet",
+  "outputFilename": "S01E04-Planet.mp4",
+  "seriesName": "Fakta Semesta",
+  "seasonTitle": "Mengungkap Rahasia Alam Semesta",
+  "editorialTitle": "Planet Terpanas Ternyata Bukan Merkurius!",
+  "youtubeTitle": "Planet Terpanas Ternyata Bukan Merkurius! #FaktaSemesta #Shorts",
+  "youtubeDescriptionSummary": "Meski Merkurius paling dekat dengan Matahari, Venus justru menjadi planet terpanas di tata surya dengan suhu permukaan rata-rata sekitar 464°C akibat efek rumah kaca ekstrem dari atmosfer karbon dioksidanya yang sangat tebal.",
+  "tags": [
+    "Fakta Semesta",
+    "Venus",
+    "Merkurius",
+    "Tata Surya",
+    "Planet Terpanas",
+    "Astronomi",
+    "Shorts Edukasi"
+  ],
+  "hashtags": [
+    "#FaktaSemesta",
+    "#FaktaSains",
+    "#TataSurya",
+    "#Venus",
+    "#Shorts"
+  ],
+  "durationSec": 48.09,
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "sources": [
+    "https://science.nasa.gov/solar-system/planets/",
+    "https://science.nasa.gov/resource/solar-system-temperatures/",
+    "https://science.nasa.gov/solar-system/planet-sizes-and-locations-in-our-solar-system/"
+  ],
+  "factChecks": [
+    {
+      "claim": "Tata surya memiliki 8 planet: 4 planet dalam (Merkurius, Venus, Bumi, Mars) dan 4 planet raksasa (Jupiter, Saturnus, Uranus, Neptunus).",
+      "valueOrMetric": "8 planet utama",
+      "sourceUrl": "https://science.nasa.gov/solar-system/planets/",
+      "verificationStatus": "verified",
+      "notes": "Terverifikasi pada NASA Science Planets: urutan resmi 8 planet dari Matahari."
+    },
+    {
+      "claim": "Venus adalah planet terpanas di tata surya dengan suhu rata-rata permukaan sekitar 464°C karena atmosfer tebal kaya CO2 dan efek rumah kaca.",
+      "valueOrMetric": "~464°C",
+      "sourceUrl": "https://science.nasa.gov/resource/solar-system-temperatures/",
+      "verificationStatus": "verified",
+      "notes": "Terverifikasi pada NASA Solar System Temperatures: Venus memiliki suhu rata-rata ~464°C (lebih panas dari Merkurius ~167°C rata-rata)."
+    },
+    {
+      "claim": "Jupiter adalah planet terbesar di tata surya, sedangkan Pluto diklasifikasikan ulang sebagai planet katai sejak 2006.",
+      "valueOrMetric": "Jupiter terbesar; Pluto = planet katai (2006)",
+      "sourceUrl": "https://science.nasa.gov/solar-system/planet-sizes-and-locations-in-our-solar-system/",
+      "verificationStatus": "verified",
+      "notes": "Terverifikasi pada NASA Science & resolusi IAU 2006."
+    }
+  ],
+  "scenes": [
+    {
+      "id": "s01e04-scene-1",
+      "title": "Hook — Bukan Merkurius",
+      "type": "hook",
+      "startSec": 0,
+      "endSec": 6.36,
+      "voiceOver": "Merkurius adalah planet terdekat dengan Matahari. Tapi ternyata, bukan Merkurius yang paling panas!",
+      "voiceOverEn": "Mercury is the closest planet to the Sun. Yet surprisingly, Mercury isn't the hottest one!",
+      "phrases": [
+        {
+          "en": "Mercury is the closest planet to the Sun.",
+          "id": "Merkurius adalah planet terdekat dengan Matahari."
+        },
+        {
+          "en": "Yet surprisingly, Mercury isn't the hottest one!",
+          "id": "Tapi ternyata, bukan Merkurius yang paling panas!"
+        }
+      ],
+      "onScreenText": "BUKAN MERKURIUS!",
+      "visualNotes": "Mercury enters frame before being surpassed by Venus in a temperature comparison.",
+      "sfxCues": [
+        {
+          "sfx": "whoosh",
+          "offsetSec": 0.2,
+          "volume": 0.5
+        },
+        {
+          "sfx": "impact",
+          "offsetSec": 2.2,
+          "volume": 0.45
+        }
+      ],
+      "audioFile": "assets/audio/voiceover/s01e04/s01e04-scene-1.mp3"
+    },
+    {
+      "id": "s01e04-scene-2",
+      "title": "Solar System — Urutan 8 Planet",
+      "type": "explanation",
+      "startSec": 6.36,
+      "endSec": 16.11,
+      "voiceOver": "Tata surya kita memiliki delapan planet. Empat planet bagian dalam adalah Merkurius, Venus, Bumi, dan Mars. Setelahnya terdapat empat planet raksasa.",
+      "voiceOverEn": "Our solar system has eight planets. The four inner planets are Mercury, Venus, Earth, and Mars, followed by four giant outer planets.",
+      "phrases": [
+        {
+          "en": "Our solar system has eight planets.",
+          "id": "Tata surya kita memiliki delapan planet."
+        },
+        {
+          "en": "The four inner planets are Mercury, Venus, Earth, and Mars, followed by four giant outer planets.",
+          "id": "Empat planet bagian dalam adalah Merkurius, Venus, Bumi, dan Mars. Setelahnya terdapat empat planet raksasa."
+        }
+      ],
+      "dataHighlight": {
+        "label": "Tata Surya",
+        "value": "8 Planet",
+        "unit": "Ilustrasi • Tidak sesuai skala"
+      },
+      "visualNotes": "Cinematic sequence showing all eight planets in their correct order from the Sun.",
+      "accuracyNotes": "Urutan planet presisi: Merkurius, Venus, Bumi, Mars, Jupiter, Saturnus, Uranus, Neptunus.",
+      "sfxCues": [
+        {
+          "sfx": "interface",
+          "offsetSec": 0.5,
+          "volume": 0.4
+        },
+        {
+          "sfx": "data-reveal",
+          "offsetSec": 4,
+          "volume": 0.4
+        }
+      ],
+      "audioFile": "assets/audio/voiceover/s01e04/s01e04-scene-2.mp3"
+    },
+    {
+      "id": "s01e04-scene-3",
+      "title": "Venus — Efek Rumah Kaca Ekstrem",
+      "type": "demonstration",
+      "startSec": 16.11,
+      "endSec": 29.76,
+      "voiceOver": "Venus menjadi planet terpanas karena atmosfernya yang sangat tebal dan kaya karbon dioksida. Efek rumah kaca yang sangat kuat membuat suhu rata-rata permukaannya mencapai sekitar empat ratus enam puluh empat derajat Celsius.",
+      "voiceOverEn": "Venus is the hottest planet because of its ultra-thick atmosphere rich in carbon dioxide. An intense greenhouse effect drives its average surface temperature to around four hundred and sixty-four degrees Celsius.",
+      "phrases": [
+        {
+          "en": "Venus is the hottest planet because of its ultra-thick atmosphere rich in carbon dioxide.",
+          "id": "Venus menjadi planet terpanas karena atmosfernya yang sangat tebal dan kaya karbon dioksida."
+        },
+        {
+          "en": "An intense greenhouse effect drives its average surface temperature to around four hundred and sixty-four degrees Celsius.",
+          "id": "Efek rumah kaca yang sangat kuat membuat suhu rata-rata permukaannya mencapai sekitar 464 derajat Celsius."
+        }
+      ],
+      "dataHighlight": {
+        "label": "Suhu Rata-Rata Venus",
+        "value": "464°C",
+        "unit": "Atmosfer Kaya CO₂"
+      },
+      "visualNotes": "Venus atmosphere visualization. Show incoming solar energy and heat retention.",
+      "sfxCues": [
+        {
+          "sfx": "whoosh",
+          "offsetSec": 0,
+          "volume": 0.4
+        },
+        {
+          "sfx": "data-reveal",
+          "offsetSec": 7.5,
+          "volume": 0.55
+        }
+      ],
+      "audioFile": "assets/audio/voiceover/s01e04/s01e04-scene-3.mp3"
+    },
+    {
+      "id": "s01e04-scene-4",
+      "title": "Other Planets — Jupiter & Pluto",
+      "type": "answer",
+      "startSec": 29.76,
+      "endSec": 40.58,
+      "voiceOver": "Jupiter adalah planet terbesar dalam tata surya. Sementara itu, Pluto tidak lagi diklasifikasikan sebagai planet utama sejak tahun dua ribu enam, melainkan sebagai planet katai.",
+      "voiceOverEn": "Jupiter is the largest planet in our solar system. Meanwhile, since two thousand and six, Pluto is no longer classified as a major planet, but as a dwarf planet.",
+      "phrases": [
+        {
+          "en": "Jupiter is the largest planet in our solar system.",
+          "id": "Jupiter adalah planet terbesar dalam tata surya."
+        },
+        {
+          "en": "Meanwhile, since two thousand and six, Pluto is no longer classified as a major planet, but as a dwarf planet.",
+          "id": "Sementara itu, sejak 2006 Pluto tidak lagi diklasifikasikan sebagai planet utama, melainkan sebagai planet katai."
+        }
+      ],
+      "dataHighlight": {
+        "label": "Klasifikasi Sejak 2006",
+        "value": "Planet Katai",
+        "unit": "Pluto (IAU 2006)"
+      },
+      "visualNotes": "Planet size comparison, Jupiter reveal, and Pluto classification graphic.",
+      "sfxCues": [
+        {
+          "sfx": "interface",
+          "offsetSec": 0.8,
+          "volume": 0.4
+        },
+        {
+          "sfx": "data-reveal",
+          "offsetSec": 6,
+          "volume": 0.45
+        }
+      ],
+      "audioFile": "assets/audio/voiceover/s01e04/s01e04-scene-4.mp3"
+    },
+    {
+      "id": "s01e04-scene-5",
+      "title": "Teaser — Galaksi Bima Sakti",
+      "type": "teaser",
+      "startSec": 40.58,
+      "endSec": 47.79,
+      "voiceOver": "Delapan planet ini hanyalah bagian kecil dari sesuatu yang jauh lebih besar. Galaksi Bima Sakti.",
+      "voiceOverEn": "These eight planets are just a tiny part of something vastly larger: the Milky Way galaxy.",
+      "phrases": [
+        {
+          "en": "These eight planets are just a tiny part of something vastly larger:",
+          "id": "Delapan planet ini hanyalah bagian kecil dari sesuatu yang jauh lebih besar."
+        },
+        {
+          "en": "the Milky Way galaxy.",
+          "id": "Galaksi Bima Sakti."
+        }
+      ],
+      "onScreenText": "EPISODE TERAKHIR: BIMA SAKTI",
+      "visualNotes": "Camera zooms out beyond the planetary system.",
+      "sfxCues": [
+        {
+          "sfx": "riser",
+          "offsetSec": 0.5,
+          "volume": 0.45
+        },
+        {
+          "sfx": "final-transition",
+          "offsetSec": 5.8,
+          "volume": 0.5
+        }
+      ],
+      "audioFile": "assets/audio/voiceover/s01e04/s01e04-scene-5.mp3"
+    }
+  ],
+  "thumbnailSceneIndex": 2,
+  "thumbnailFrameOffset": 240,
+  "captions": [
+    {
+      "text": "Merkurius",
+      "startMs": 0,
+      "endMs": 474,
+      "timestampMs": 237,
+      "confidence": 1
+    },
+    {
+      "text": " adalah",
+      "startMs": 474,
+      "endMs": 806,
+      "timestampMs": 640,
+      "confidence": 1
+    },
+    {
+      "text": " planet",
+      "startMs": 806,
+      "endMs": 1138,
+      "timestampMs": 972,
+      "confidence": 1
+    },
+    {
+      "text": " terdekat",
+      "startMs": 1138,
+      "endMs": 1564,
+      "timestampMs": 1351,
+      "confidence": 1
+    },
+    {
+      "text": " dengan",
+      "startMs": 1564,
+      "endMs": 1896,
+      "timestampMs": 1730,
+      "confidence": 1
+    },
+    {
+      "text": " Matahari.",
+      "startMs": 1896,
+      "endMs": 2368,
+      "timestampMs": 2132,
+      "confidence": 1,
+      "pageBreakAfter": true
+    },
+    {
+      "text": "Tapi",
+      "startMs": 2612,
+      "endMs": 2927,
+      "timestampMs": 2770,
+      "confidence": 1
+    },
+    {
+      "text": " ternyata,",
+      "startMs": 2927,
+      "endMs": 3556,
+      "timestampMs": 3242,
+      "confidence": 1
+    },
+    {
+      "text": " bukan",
+      "startMs": 3556,
+      "endMs": 3934,
+      "timestampMs": 3745,
+      "confidence": 1
+    },
+    {
+      "text": " Merkurius",
+      "startMs": 3934,
+      "endMs": 4563,
+      "timestampMs": 4249,
+      "confidence": 1
+    },
+    {
+      "text": " yang",
+      "startMs": 4563,
+      "endMs": 4878,
+      "timestampMs": 4721,
+      "confidence": 1
+    },
+    {
+      "text": " paling",
+      "startMs": 4878,
+      "endMs": 5319,
+      "timestampMs": 5099,
+      "confidence": 1
+    },
+    {
+      "text": " panas!",
+      "startMs": 5319,
+      "endMs": 5759,
+      "timestampMs": 5539,
+      "confidence": 1,
+      "pageBreakAfter": true
+    },
+    {
+      "text": "Tata",
+      "startMs": 6360,
+      "endMs": 6623,
+      "timestampMs": 6492,
+      "confidence": 1
+    },
+    {
+      "text": " surya",
+      "startMs": 6623,
+      "endMs": 6939,
+      "timestampMs": 6781,
+      "confidence": 1
+    },
+    {
+      "text": " kita",
+      "startMs": 6939,
+      "endMs": 7202,
+      "timestampMs": 7071,
+      "confidence": 1
+    },
+    {
+      "text": " memiliki",
+      "startMs": 7202,
+      "endMs": 7676,
+      "timestampMs": 7439,
+      "confidence": 1
+    },
+    {
+      "text": " delapan",
+      "startMs": 7676,
+      "endMs": 8097,
+      "timestampMs": 7887,
+      "confidence": 1
+    },
+    {
+      "text": " planet.",
+      "startMs": 8097,
+      "endMs": 8519,
+      "timestampMs": 8308,
+      "confidence": 1,
+      "pageBreakAfter": true
+    },
+    {
+      "text": "Empat",
+      "startMs": 8845,
+      "endMs": 9212,
+      "timestampMs": 9029,
+      "confidence": 1
+    },
+    {
+      "text": " planet",
+      "startMs": 9212,
+      "endMs": 9640,
+      "timestampMs": 9426,
+      "confidence": 1
+    },
+    {
+      "text": " bagian",
+      "startMs": 9640,
+      "endMs": 10068,
+      "timestampMs": 9854,
+      "confidence": 1
+    },
+    {
+      "text": " dalam",
+      "startMs": 10068,
+      "endMs": 10435,
+      "timestampMs": 10252,
+      "confidence": 1
+    },
+    {
+      "text": " adalah",
+      "startMs": 10435,
+      "endMs": 10863,
+      "timestampMs": 10649,
+      "confidence": 1
+    },
+    {
+      "text": " Merkurius,",
+      "startMs": 10863,
+      "endMs": 11536,
+      "timestampMs": 11200,
+      "confidence": 1
+    },
+    {
+      "text": " Venus,",
+      "startMs": 11536,
+      "endMs": 11964,
+      "timestampMs": 11750,
+      "confidence": 1,
+      "pageBreakAfter": true
+    },
+    {
+      "text": "Bumi,",
+      "startMs": 11964,
+      "endMs": 12331,
+      "timestampMs": 12148,
+      "confidence": 1
+    },
+    {
+      "text": " dan",
+      "startMs": 12331,
+      "endMs": 12576,
+      "timestampMs": 12454,
+      "confidence": 1
+    },
+    {
+      "text": " Mars.",
+      "startMs": 12576,
+      "endMs": 12943,
+      "timestampMs": 12760,
+      "confidence": 1
+    },
+    {
+      "text": " Setelahnya",
+      "startMs": 12943,
+      "endMs": 13616,
+      "timestampMs": 13280,
+      "confidence": 1
+    },
+    {
+      "text": " terdapat",
+      "startMs": 13616,
+      "endMs": 14166,
+      "timestampMs": 13891,
+      "confidence": 1
+    },
+    {
+      "text": " empat",
+      "startMs": 14166,
+      "endMs": 14533,
+      "timestampMs": 14350,
+      "confidence": 1
+    },
+    {
+      "text": " planet",
+      "startMs": 14533,
+      "endMs": 14961,
+      "timestampMs": 14747,
+      "confidence": 1,
+      "pageBreakAfter": true
+    },
+    {
+      "text": "raksasa.",
+      "startMs": 14961,
+      "endMs": 15509,
+      "timestampMs": 15235,
+      "confidence": 1,
+      "pageBreakAfter": true
+    },
+    {
+      "text": "Venus",
+      "startMs": 16110,
+      "endMs": 16465,
+      "timestampMs": 16288,
+      "confidence": 1
+    },
+    {
+      "text": " menjadi",
+      "startMs": 16465,
+      "endMs": 16938,
+      "timestampMs": 16702,
+      "confidence": 1
+    },
+    {
+      "text": " planet",
+      "startMs": 16938,
+      "endMs": 17352,
+      "timestampMs": 17145,
+      "confidence": 1
+    },
+    {
+      "text": " terpanas",
+      "startMs": 17352,
+      "endMs": 17885,
+      "timestampMs": 17619,
+      "confidence": 1
+    },
+    {
+      "text": " karena",
+      "startMs": 17885,
+      "endMs": 18299,
+      "timestampMs": 18092,
+      "confidence": 1
+    },
+    {
+      "text": " atmosfernya",
+      "startMs": 18299,
+      "endMs": 19009,
+      "timestampMs": 18654,
+      "confidence": 1
+    },
+    {
+      "text": " yang",
+      "startMs": 19009,
+      "endMs": 19305,
+      "timestampMs": 19157,
+      "confidence": 1,
+      "pageBreakAfter": true
+    },
+    {
+      "text": "sangat",
+      "startMs": 19305,
+      "endMs": 19719,
+      "timestampMs": 19512,
+      "confidence": 1
+    },
+    {
+      "text": " tebal",
+      "startMs": 19719,
+      "endMs": 20074,
+      "timestampMs": 19897,
+      "confidence": 1
+    },
+    {
+      "text": " dan",
+      "startMs": 20074,
+      "endMs": 20311,
+      "timestampMs": 20193,
+      "confidence": 1
+    },
+    {
+      "text": " kaya",
+      "startMs": 20311,
+      "endMs": 20607,
+      "timestampMs": 20459,
+      "confidence": 1
+    },
+    {
+      "text": " karbon",
+      "startMs": 20607,
+      "endMs": 21021,
+      "timestampMs": 20814,
+      "confidence": 1
+    },
+    {
+      "text": " dioksida.",
+      "startMs": 21021,
+      "endMs": 21613,
+      "timestampMs": 21317,
+      "confidence": 1,
+      "pageBreakAfter": true
+    },
+    {
+      "text": "Efek",
+      "startMs": 22054,
+      "endMs": 22386,
+      "timestampMs": 22220,
+      "confidence": 1
+    },
+    {
+      "text": " rumah",
+      "startMs": 22386,
+      "endMs": 22784,
+      "timestampMs": 22585,
+      "confidence": 1
+    },
+    {
+      "text": " kaca",
+      "startMs": 22784,
+      "endMs": 23116,
+      "timestampMs": 22950,
+      "confidence": 1
+    },
+    {
+      "text": " yang",
+      "startMs": 23116,
+      "endMs": 23448,
+      "timestampMs": 23282,
+      "confidence": 1
+    },
+    {
+      "text": " sangat",
+      "startMs": 23448,
+      "endMs": 23913,
+      "timestampMs": 23681,
+      "confidence": 1
+    },
+    {
+      "text": " kuat",
+      "startMs": 23913,
+      "endMs": 24245,
+      "timestampMs": 24079,
+      "confidence": 1
+    },
+    {
+      "text": " membuat",
+      "startMs": 24245,
+      "endMs": 24776,
+      "timestampMs": 24511,
+      "confidence": 1,
+      "pageBreakAfter": true
+    },
+    {
+      "text": "suhu",
+      "startMs": 24776,
+      "endMs": 25108,
+      "timestampMs": 24942,
+      "confidence": 1
+    },
+    {
+      "text": " rata-rata",
+      "startMs": 25108,
+      "endMs": 25772,
+      "timestampMs": 25440,
+      "confidence": 1
+    },
+    {
+      "text": " permukaannya",
+      "startMs": 25772,
+      "endMs": 26635,
+      "timestampMs": 26204,
+      "confidence": 1
+    },
+    {
+      "text": " mencapai",
+      "startMs": 26635,
+      "endMs": 27233,
+      "timestampMs": 26934,
+      "confidence": 1
+    },
+    {
+      "text": " sekitar",
+      "startMs": 27233,
+      "endMs": 27764,
+      "timestampMs": 27499,
+      "confidence": 1
+    },
+    {
+      "text": " 464",
+      "startMs": 27764,
+      "endMs": 28030,
+      "timestampMs": 27897,
+      "confidence": 1
+    },
+    {
+      "text": " derajat",
+      "startMs": 28030,
+      "endMs": 28561,
+      "timestampMs": 28296,
+      "confidence": 1,
+      "pageBreakAfter": true
+    },
+    {
+      "text": "Celsius.",
+      "startMs": 28561,
+      "endMs": 29160,
+      "timestampMs": 28861,
+      "confidence": 1,
+      "pageBreakAfter": true
+    },
+    {
+      "text": "Jupiter",
+      "startMs": 29760,
+      "endMs": 30236,
+      "timestampMs": 29998,
+      "confidence": 1
+    },
+    {
+      "text": " adalah",
+      "startMs": 30236,
+      "endMs": 30652,
+      "timestampMs": 30444,
+      "confidence": 1
+    },
+    {
+      "text": " planet",
+      "startMs": 30652,
+      "endMs": 31068,
+      "timestampMs": 30860,
+      "confidence": 1
+    },
+    {
+      "text": " terbesar",
+      "startMs": 31068,
+      "endMs": 31603,
+      "timestampMs": 31336,
+      "confidence": 1
+    },
+    {
+      "text": " dalam",
+      "startMs": 31603,
+      "endMs": 31960,
+      "timestampMs": 31782,
+      "confidence": 1
+    },
+    {
+      "text": " tata",
+      "startMs": 31960,
+      "endMs": 32257,
+      "timestampMs": 32109,
+      "confidence": 1
+    },
+    {
+      "text": " surya.",
+      "startMs": 32257,
+      "endMs": 32674,
+      "timestampMs": 32466,
+      "confidence": 1,
+      "pageBreakAfter": true
+    },
+    {
+      "text": "Sementara",
+      "startMs": 33278,
+      "endMs": 33866,
+      "timestampMs": 33572,
+      "confidence": 1
+    },
+    {
+      "text": " itu,",
+      "startMs": 33866,
+      "endMs": 34160,
+      "timestampMs": 34013,
+      "confidence": 1
+    },
+    {
+      "text": " sejak",
+      "startMs": 34160,
+      "endMs": 34513,
+      "timestampMs": 34337,
+      "confidence": 1
+    },
+    {
+      "text": " 2006",
+      "startMs": 34513,
+      "endMs": 34807,
+      "timestampMs": 34660,
+      "confidence": 1
+    },
+    {
+      "text": " Pluto",
+      "startMs": 34807,
+      "endMs": 35160,
+      "timestampMs": 34984,
+      "confidence": 1
+    },
+    {
+      "text": " tidak",
+      "startMs": 35160,
+      "endMs": 35513,
+      "timestampMs": 35337,
+      "confidence": 1
+    },
+    {
+      "text": " lagi",
+      "startMs": 35513,
+      "endMs": 35807,
+      "timestampMs": 35660,
+      "confidence": 1,
+      "pageBreakAfter": true
+    },
+    {
+      "text": "diklasifikasikan",
+      "startMs": 35807,
+      "endMs": 36806,
+      "timestampMs": 36307,
+      "confidence": 1
+    },
+    {
+      "text": " sebagai",
+      "startMs": 36806,
+      "endMs": 37276,
+      "timestampMs": 37041,
+      "confidence": 1
+    },
+    {
+      "text": " planet",
+      "startMs": 37276,
+      "endMs": 37687,
+      "timestampMs": 37482,
+      "confidence": 1
+    },
+    {
+      "text": " utama,",
+      "startMs": 37687,
+      "endMs": 38098,
+      "timestampMs": 37893,
+      "confidence": 1
+    },
+    {
+      "text": " melainkan",
+      "startMs": 38098,
+      "endMs": 38686,
+      "timestampMs": 38392,
+      "confidence": 1
+    },
+    {
+      "text": " sebagai",
+      "startMs": 38686,
+      "endMs": 39156,
+      "timestampMs": 38921,
+      "confidence": 1
+    },
+    {
+      "text": " planet",
+      "startMs": 39156,
+      "endMs": 39567,
+      "timestampMs": 39362,
+      "confidence": 1,
+      "pageBreakAfter": true
+    },
+    {
+      "text": "katai.",
+      "startMs": 39567,
+      "endMs": 39977,
+      "timestampMs": 39772,
+      "confidence": 1,
+      "pageBreakAfter": true
+    },
+    {
+      "text": "Delapan",
+      "startMs": 40580,
+      "endMs": 40970,
+      "timestampMs": 40775,
+      "confidence": 1
+    },
+    {
+      "text": " planet",
+      "startMs": 40970,
+      "endMs": 41311,
+      "timestampMs": 41141,
+      "confidence": 1
+    },
+    {
+      "text": " ini",
+      "startMs": 41311,
+      "endMs": 41506,
+      "timestampMs": 41409,
+      "confidence": 1
+    },
+    {
+      "text": " hanyalah",
+      "startMs": 41506,
+      "endMs": 41944,
+      "timestampMs": 41725,
+      "confidence": 1
+    },
+    {
+      "text": " bagian",
+      "startMs": 41944,
+      "endMs": 42285,
+      "timestampMs": 42115,
+      "confidence": 1
+    },
+    {
+      "text": " kecil",
+      "startMs": 42285,
+      "endMs": 42577,
+      "timestampMs": 42431,
+      "confidence": 1
+    },
+    {
+      "text": " dari",
+      "startMs": 42577,
+      "endMs": 42821,
+      "timestampMs": 42699,
+      "confidence": 1,
+      "pageBreakAfter": true
+    },
+    {
+      "text": "sesuatu",
+      "startMs": 42821,
+      "endMs": 43211,
+      "timestampMs": 43016,
+      "confidence": 1
+    },
+    {
+      "text": " yang",
+      "startMs": 43211,
+      "endMs": 43455,
+      "timestampMs": 43333,
+      "confidence": 1
+    },
+    {
+      "text": " jauh",
+      "startMs": 43455,
+      "endMs": 43699,
+      "timestampMs": 43577,
+      "confidence": 1
+    },
+    {
+      "text": " lebih",
+      "startMs": 43699,
+      "endMs": 43991,
+      "timestampMs": 43845,
+      "confidence": 1
+    },
+    {
+      "text": " besar.",
+      "startMs": 43991,
+      "endMs": 44330,
+      "timestampMs": 44161,
+      "confidence": 1,
+      "pageBreakAfter": true
+    },
+    {
+      "text": "Galaksi",
+      "startMs": 44609,
+      "endMs": 45319,
+      "timestampMs": 44964,
+      "confidence": 1
+    },
+    {
+      "text": " Bima",
+      "startMs": 45319,
+      "endMs": 45763,
+      "timestampMs": 45541,
+      "confidence": 1
+    },
+    {
+      "text": " Sakti.",
+      "startMs": 45763,
+      "endMs": 46385,
+      "timestampMs": 46074,
+      "confidence": 1,
+      "pageBreakAfter": true
+    }
+  ]
+}

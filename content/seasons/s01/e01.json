@@ -1,0 +1,946 @@
+{
+  "id": "S01E01",
+  "season": "S01",
+  "episodeNumber": 1,
+  "slug": "Bumi",
+  "outputFilename": "S01E01-Bumi.mp4",
+  "seriesName": "Fakta Semesta",
+  "seasonTitle": "Mengungkap Rahasia Alam Semesta",
+  "editorialTitle": "Bumi Berputar, Kenapa Kita Tidak Merasakannya?",
+  "youtubeTitle": "Bumi Berputar, Kenapa Kita Tidak Merasakannya? #FaktaSemesta #Shorts",
+  "youtubeDescriptionSummary": "Setiap hari Bumi berputar pada porosnya dari barat ke timur dalam siklus sekitar 24 jam, namun kita tidak merasakan gerakannya. Pelajari bagaimana rotasi Bumi menciptakan siang dan malam serta mengapa manusia, udara, dan benda di sekitar kita ikut bergerak bersama Bumi.",
+  "tags": [
+    "Fakta Semesta",
+    "Rotasi Bumi",
+    "Astronomi",
+    "Fakta Sains",
+    "Siang dan Malam",
+    "Ilmu Pengetahuan Alam",
+    "Shorts Edukasi"
+  ],
+  "hashtags": [
+    "#FaktaSemesta",
+    "#FaktaSains",
+    "#Astronomi",
+    "#Bumi",
+    "#Shorts"
+  ],
+  "durationSec": 41.76,
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "sources": [
+    "https://science.nasa.gov/earth/facts/"
+  ],
+  "factChecks": [
+    {
+      "claim": "Bumi berputar pada porosnya dari barat ke timur sehingga Matahari tampak terbit di timur dan terbenam di barat.",
+      "valueOrMetric": "Arah rotasi: prograde (barat ke timur)",
+      "sourceUrl": "https://science.nasa.gov/earth/facts/",
+      "verificationStatus": "verified",
+      "notes": "Terverifikasi pada NASA Science Earth Facts: rotasi Bumi dari barat ke timur menyebabkan gerak semu Matahari dari timur ke barat."
+    },
+    {
+      "claim": "Pergantian siang dan malam berlangsung dalam siklus sekitar 24 jam.",
+      "valueOrMetric": "~24 jam (hari matahari 24 jam; hari sideris 23,9 jam)",
+      "sourceUrl": "https://science.nasa.gov/earth/facts/",
+      "verificationStatus": "verified",
+      "notes": "NASA Science mencatat periode rotasi Bumi ~23,9 jam (sideris) dan siklus siang-malam (solar day) sekitar 24 jam."
+    },
+    {
+      "claim": "Kita tidak merasakan putaran Bumi karena kita, atmosfer, dan benda di sekitar ikut bergerak bersama Bumi dengan kecepatan konstan.",
+      "valueOrMetric": "Inersia & gerak bersama kerangka acuan",
+      "sourceUrl": "https://science.nasa.gov/earth/facts/",
+      "verificationStatus": "verified",
+      "notes": "Prinsip mekanika klasik (hukum kelembaman Newton): gerak rotasi yang stabil dan seragam tidak menimbulkan sensasi percepatan seperti kendaraan yang melaju mulus."
+    }
+  ],
+  "scenes": [
+    {
+      "id": "s01e01-scene-1",
+      "title": "Hook — Bumi Terus Berputar",
+      "type": "hook",
+      "startSec": 0,
+      "endSec": 4.73,
+      "voiceOver": "Setiap hari Bumi berputar. Tapi kenapa kita sama sekali tidak merasa sedang bergerak?",
+      "voiceOverEn": "Every day, Earth spins. Yet why don't we feel like we're moving at all?",
+      "phrases": [
+        {
+          "en": "Every day, Earth spins.",
+          "id": "Setiap hari Bumi berputar."
+        },
+        {
+          "en": "Yet why don't we feel like we're moving at all?",
+          "id": "Tapi kenapa kita sama sekali tidak merasa sedang bergerak?"
+        }
+      ],
+      "onScreenText": "BUMI TERUS BERPUTAR!",
+      "visualNotes": "Cinematic reveal of Earth rotating in outer space. Camera rapidly approaches Earth.",
+      "sfxCues": [
+        {
+          "sfx": "whoosh",
+          "offsetSec": 0.2,
+          "volume": 0.55
+        },
+        {
+          "sfx": "impact",
+          "offsetSec": 1.2,
+          "volume": 0.45
+        }
+      ],
+      "audioFile": "assets/audio/voiceover/s01e01/s01e01-scene-1.mp3"
+    },
+    {
+      "id": "s01e01-scene-2",
+      "title": "Explanation — Arah Rotasi Bumi",
+      "type": "explanation",
+      "startSec": 4.73,
+      "endSec": 13.18,
+      "voiceOver": "Bumi berputar pada porosnya dari barat ke timur. Gerakan ini membuat Matahari seolah-olah terbit dari timur dan terbenam di barat.",
+      "voiceOverEn": "Earth rotates on its axis from west to east. This motion makes the Sun appear to rise in the east and set in the west.",
+      "phrases": [
+        {
+          "en": "Earth rotates on its axis from west to east.",
+          "id": "Bumi berputar pada porosnya dari barat ke timur."
+        },
+        {
+          "en": "This motion makes the Sun appear to rise in the east and set in the west.",
+          "id": "Gerakan ini membuat Matahari seolah-olah terbit dari timur dan terbenam di barat."
+        }
+      ],
+      "dataHighlight": {
+        "label": "Arah Rotasi",
+        "value": "Barat → Timur",
+        "unit": "Poros 23,4°"
+      },
+      "visualNotes": "Animated Earth with its rotation axis, directional arrows, and a fixed sunlight direction.",
+      "accuracyNotes": "Sumbu rotasi Bumi miring sekitar 23,4°; arah cahaya Matahari tetap dari satu sisi.",
+      "sfxCues": [
+        {
+          "sfx": "interface",
+          "offsetSec": 0.5,
+          "volume": 0.4
+        },
+        {
+          "sfx": "data-reveal",
+          "offsetSec": 2,
+          "volume": 0.45
+        }
+      ],
+      "audioFile": "assets/audio/voiceover/s01e01/s01e01-scene-2.mp3"
+    },
+    {
+      "id": "s01e01-scene-3",
+      "title": "Demonstration — Siklus Siang & Malam",
+      "type": "demonstration",
+      "startSec": 13.18,
+      "endSec": 23.72,
+      "voiceOver": "Bagian Bumi yang menghadap Matahari mengalami siang, sedangkan bagian yang membelakanginya mengalami malam. Pergantian ini berlangsung dalam siklus sekitar dua puluh empat jam.",
+      "voiceOverEn": "The side of Earth facing the Sun experiences day, while the side facing away experiences night. This cycle repeats roughly every twenty-four hours.",
+      "phrases": [
+        {
+          "en": "The side of Earth facing the Sun experiences day,",
+          "id": "Bagian Bumi yang menghadap Matahari mengalami siang,"
+        },
+        {
+          "en": "while the side facing away experiences night.",
+          "id": "sedangkan bagian yang membelakanginya mengalami malam."
+        },
+        {
+          "en": "This cycle repeats roughly every twenty-four hours.",
+          "id": "Pergantian ini berlangsung dalam siklus sekitar dua puluh empat jam."
+        }
+      ],
+      "dataHighlight": {
+        "label": "Siklus Siang & Malam",
+        "value": "~24",
+        "unit": "Jam"
+      },
+      "visualNotes": "Accurate day-and-night simulation. Introduce a rotating clock and highlighted day-night boundaries.",
+      "accuracyNotes": "Batas siang-malam (terminator) jelas memisahkan belahan terang dan gelap; tidak menggunakan fase Bulan.",
+      "sfxCues": [
+        {
+          "sfx": "whoosh",
+          "offsetSec": 0,
+          "volume": 0.4
+        },
+        {
+          "sfx": "data-reveal",
+          "offsetSec": 6.5,
+          "volume": 0.45
+        }
+      ],
+      "audioFile": "assets/audio/voiceover/s01e01/s01e01-scene-3.mp3"
+    },
+    {
+      "id": "s01e01-scene-4",
+      "title": "Answer — Kerangka Acuan Bergerak",
+      "type": "answer",
+      "startSec": 23.72,
+      "endSec": 33.7,
+      "voiceOver": "Kita tidak merasakan putaran ini karena kita, udara, dan benda-benda di sekitar kita ikut bergerak bersama Bumi. Mirip seperti berada di dalam kendaraan yang melaju dengan mulus.",
+      "voiceOverEn": "We don't feel this rotation because we, the air, and everything around us are moving together with Earth. It's just like riding inside a smoothly moving vehicle.",
+      "phrases": [
+        {
+          "en": "We don't feel this rotation because we, the air, and everything around us are moving together with Earth.",
+          "id": "Kita tidak merasakan putaran ini karena kita, udara, dan benda-benda di sekitar ikut bergerak bersama Bumi."
+        },
+        {
+          "en": "It's just like riding inside a smoothly moving vehicle.",
+          "id": "Mirip seperti berada di dalam kendaraan yang melaju dengan mulus."
+        }
+      ],
+      "onScreenText": "IKUT BERGERAK BERSAMA BUMI",
+      "visualNotes": "Transition from Earth to a moving train with a passenger, followed by a comparison with Earth's rotation.",
+      "sfxCues": [
+        {
+          "sfx": "whoosh",
+          "offsetSec": 0,
+          "volume": 0.4
+        },
+        {
+          "sfx": "interface",
+          "offsetSec": 5,
+          "volume": 0.35
+        }
+      ],
+      "audioFile": "assets/audio/voiceover/s01e01/s01e01-scene-4.mp3"
+    },
+    {
+      "id": "s01e01-scene-5",
+      "title": "Teaser — Menuju Bulan",
+      "type": "teaser",
+      "startSec": 33.7,
+      "endSec": 41.46,
+      "voiceOver": "Tapi bagaimana dengan Bulan yang terlihat berbeda setiap malam? Kita akan mengungkapnya di episode berikutnya.",
+      "voiceOverEn": "But what about the Moon, which looks different every single night? We'll uncover that in the next episode.",
+      "phrases": [
+        {
+          "en": "But what about the Moon, which looks different every single night?",
+          "id": "Tapi bagaimana dengan Bulan yang terlihat berbeda setiap malam?"
+        },
+        {
+          "en": "We'll uncover that in the next episode.",
+          "id": "Kita akan mengungkapnya di episode berikutnya."
+        }
+      ],
+      "onScreenText": "EPISODE BERIKUTNYA: BULAN",
+      "visualNotes": "Camera travels away from Earth toward the Moon.",
+      "sfxCues": [
+        {
+          "sfx": "riser",
+          "offsetSec": 0.5,
+          "volume": 0.45
+        },
+        {
+          "sfx": "final-transition",
+          "offsetSec": 5.8,
+          "volume": 0.5
+        }
+      ],
+      "audioFile": "assets/audio/voiceover/s01e01/s01e01-scene-5.mp3"
+    }
+  ],
+  "thumbnailSceneIndex": 0,
+  "thumbnailFrameOffset": 75,
+  "captions": [
+    {
+      "text": "Setiap",
+      "startMs": 0,
+      "endMs": 415,
+      "timestampMs": 208,
+      "confidence": 1
+    },
+    {
+      "text": " hari",
+      "startMs": 415,
+      "endMs": 712,
+      "timestampMs": 564,
+      "confidence": 1
+    },
+    {
+      "text": " Bumi",
+      "startMs": 712,
+      "endMs": 1009,
+      "timestampMs": 861,
+      "confidence": 1
+    },
+    {
+      "text": " berputar.",
+      "startMs": 1009,
+      "endMs": 1602,
+      "timestampMs": 1306,
+      "confidence": 1,
+      "pageBreakAfter": true
+    },
+    {
+      "text": "Tapi",
+      "startMs": 1985,
+      "endMs": 2167,
+      "timestampMs": 2076,
+      "confidence": 1
+    },
+    {
+      "text": " kenapa",
+      "startMs": 2167,
+      "endMs": 2422,
+      "timestampMs": 2295,
+      "confidence": 1
+    },
+    {
+      "text": " kita",
+      "startMs": 2422,
+      "endMs": 2604,
+      "timestampMs": 2513,
+      "confidence": 1
+    },
+    {
+      "text": " sama",
+      "startMs": 2604,
+      "endMs": 2786,
+      "timestampMs": 2695,
+      "confidence": 1
+    },
+    {
+      "text": " sekali",
+      "startMs": 2786,
+      "endMs": 3041,
+      "timestampMs": 2914,
+      "confidence": 1
+    },
+    {
+      "text": " tidak",
+      "startMs": 3041,
+      "endMs": 3259,
+      "timestampMs": 3150,
+      "confidence": 1
+    },
+    {
+      "text": " merasa",
+      "startMs": 3259,
+      "endMs": 3514,
+      "timestampMs": 3387,
+      "confidence": 1,
+      "pageBreakAfter": true
+    },
+    {
+      "text": "sedang",
+      "startMs": 3514,
+      "endMs": 3769,
+      "timestampMs": 3642,
+      "confidence": 1
+    },
+    {
+      "text": " bergerak?",
+      "startMs": 3769,
+      "endMs": 4133,
+      "timestampMs": 3951,
+      "confidence": 1,
+      "pageBreakAfter": true
+    },
+    {
+      "text": "Bumi",
+      "startMs": 4730,
+      "endMs": 5052,
+      "timestampMs": 4891,
+      "confidence": 1
+    },
+    {
+      "text": " berputar",
+      "startMs": 5052,
+      "endMs": 5632,
+      "timestampMs": 5342,
+      "confidence": 1
+    },
+    {
+      "text": " pada",
+      "startMs": 5632,
+      "endMs": 5954,
+      "timestampMs": 5793,
+      "confidence": 1
+    },
+    {
+      "text": " porosnya",
+      "startMs": 5954,
+      "endMs": 6534,
+      "timestampMs": 6244,
+      "confidence": 1
+    },
+    {
+      "text": " dari",
+      "startMs": 6534,
+      "endMs": 6856,
+      "timestampMs": 6695,
+      "confidence": 1
+    },
+    {
+      "text": " barat",
+      "startMs": 6856,
+      "endMs": 7243,
+      "timestampMs": 7050,
+      "confidence": 1
+    },
+    {
+      "text": " ke",
+      "startMs": 7243,
+      "endMs": 7436,
+      "timestampMs": 7340,
+      "confidence": 1,
+      "pageBreakAfter": true
+    },
+    {
+      "text": "timur.",
+      "startMs": 7436,
+      "endMs": 7888,
+      "timestampMs": 7662,
+      "confidence": 1,
+      "pageBreakAfter": true
+    },
+    {
+      "text": "Gerakan",
+      "startMs": 8399,
+      "endMs": 8807,
+      "timestampMs": 8603,
+      "confidence": 1
+    },
+    {
+      "text": " ini",
+      "startMs": 8807,
+      "endMs": 9011,
+      "timestampMs": 8909,
+      "confidence": 1
+    },
+    {
+      "text": " membuat",
+      "startMs": 9011,
+      "endMs": 9419,
+      "timestampMs": 9215,
+      "confidence": 1
+    },
+    {
+      "text": " Matahari",
+      "startMs": 9419,
+      "endMs": 9878,
+      "timestampMs": 9649,
+      "confidence": 1
+    },
+    {
+      "text": " seolah-olah",
+      "startMs": 9878,
+      "endMs": 10490,
+      "timestampMs": 10184,
+      "confidence": 1
+    },
+    {
+      "text": " terbit",
+      "startMs": 10490,
+      "endMs": 10847,
+      "timestampMs": 10669,
+      "confidence": 1
+    },
+    {
+      "text": " dari",
+      "startMs": 10847,
+      "endMs": 11102,
+      "timestampMs": 10975,
+      "confidence": 1,
+      "pageBreakAfter": true
+    },
+    {
+      "text": "timur",
+      "startMs": 11102,
+      "endMs": 11408,
+      "timestampMs": 11255,
+      "confidence": 1
+    },
+    {
+      "text": " dan",
+      "startMs": 11408,
+      "endMs": 11612,
+      "timestampMs": 11510,
+      "confidence": 1
+    },
+    {
+      "text": " terbenam",
+      "startMs": 11612,
+      "endMs": 12071,
+      "timestampMs": 11842,
+      "confidence": 1
+    },
+    {
+      "text": " di",
+      "startMs": 12071,
+      "endMs": 12224,
+      "timestampMs": 12148,
+      "confidence": 1
+    },
+    {
+      "text": " barat.",
+      "startMs": 12224,
+      "endMs": 12578,
+      "timestampMs": 12401,
+      "confidence": 1,
+      "pageBreakAfter": true
+    },
+    {
+      "text": "Bagian",
+      "startMs": 13180,
+      "endMs": 13576,
+      "timestampMs": 13378,
+      "confidence": 1
+    },
+    {
+      "text": " Bumi",
+      "startMs": 13576,
+      "endMs": 13859,
+      "timestampMs": 13718,
+      "confidence": 1
+    },
+    {
+      "text": " yang",
+      "startMs": 13859,
+      "endMs": 14142,
+      "timestampMs": 14001,
+      "confidence": 1
+    },
+    {
+      "text": " menghadap",
+      "startMs": 14142,
+      "endMs": 14707,
+      "timestampMs": 14425,
+      "confidence": 1
+    },
+    {
+      "text": " Matahari",
+      "startMs": 14707,
+      "endMs": 15216,
+      "timestampMs": 14962,
+      "confidence": 1
+    },
+    {
+      "text": " mengalami",
+      "startMs": 15216,
+      "endMs": 15781,
+      "timestampMs": 15499,
+      "confidence": 1
+    },
+    {
+      "text": " siang,",
+      "startMs": 15781,
+      "endMs": 16175,
+      "timestampMs": 15978,
+      "confidence": 1,
+      "pageBreakAfter": true
+    },
+    {
+      "text": "sedangkan",
+      "startMs": 16326,
+      "endMs": 16856,
+      "timestampMs": 16591,
+      "confidence": 1
+    },
+    {
+      "text": " bagian",
+      "startMs": 16856,
+      "endMs": 17227,
+      "timestampMs": 17042,
+      "confidence": 1
+    },
+    {
+      "text": " yang",
+      "startMs": 17227,
+      "endMs": 17492,
+      "timestampMs": 17360,
+      "confidence": 1
+    },
+    {
+      "text": " membelakanginya",
+      "startMs": 17492,
+      "endMs": 18340,
+      "timestampMs": 17916,
+      "confidence": 1
+    },
+    {
+      "text": " mengalami",
+      "startMs": 18340,
+      "endMs": 18870,
+      "timestampMs": 18605,
+      "confidence": 1
+    },
+    {
+      "text": " malam.",
+      "startMs": 18870,
+      "endMs": 19240,
+      "timestampMs": 19055,
+      "confidence": 1,
+      "pageBreakAfter": true
+    },
+    {
+      "text": "Pergantian",
+      "startMs": 19937,
+      "endMs": 20444,
+      "timestampMs": 20191,
+      "confidence": 1
+    },
+    {
+      "text": " ini",
+      "startMs": 20444,
+      "endMs": 20628,
+      "timestampMs": 20536,
+      "confidence": 1
+    },
+    {
+      "text": " berlangsung",
+      "startMs": 20628,
+      "endMs": 21181,
+      "timestampMs": 20905,
+      "confidence": 1
+    },
+    {
+      "text": " dalam",
+      "startMs": 21181,
+      "endMs": 21458,
+      "timestampMs": 21320,
+      "confidence": 1
+    },
+    {
+      "text": " siklus",
+      "startMs": 21458,
+      "endMs": 21781,
+      "timestampMs": 21620,
+      "confidence": 1
+    },
+    {
+      "text": " sekitar",
+      "startMs": 21781,
+      "endMs": 22150,
+      "timestampMs": 21966,
+      "confidence": 1
+    },
+    {
+      "text": " dua",
+      "startMs": 22150,
+      "endMs": 22334,
+      "timestampMs": 22242,
+      "confidence": 1,
+      "pageBreakAfter": true
+    },
+    {
+      "text": "puluh",
+      "startMs": 22334,
+      "endMs": 22611,
+      "timestampMs": 22473,
+      "confidence": 1
+    },
+    {
+      "text": " empat",
+      "startMs": 22611,
+      "endMs": 22888,
+      "timestampMs": 22750,
+      "confidence": 1
+    },
+    {
+      "text": " jam.",
+      "startMs": 22888,
+      "endMs": 23118,
+      "timestampMs": 23003,
+      "confidence": 1,
+      "pageBreakAfter": true
+    },
+    {
+      "text": "Kita",
+      "startMs": 23720,
+      "endMs": 23982,
+      "timestampMs": 23851,
+      "confidence": 1
+    },
+    {
+      "text": " tidak",
+      "startMs": 23982,
+      "endMs": 24297,
+      "timestampMs": 24140,
+      "confidence": 1
+    },
+    {
+      "text": " merasakan",
+      "startMs": 24297,
+      "endMs": 24822,
+      "timestampMs": 24560,
+      "confidence": 1
+    },
+    {
+      "text": " putaran",
+      "startMs": 24822,
+      "endMs": 25242,
+      "timestampMs": 25032,
+      "confidence": 1
+    },
+    {
+      "text": " ini",
+      "startMs": 25242,
+      "endMs": 25452,
+      "timestampMs": 25347,
+      "confidence": 1
+    },
+    {
+      "text": " karena",
+      "startMs": 25452,
+      "endMs": 25819,
+      "timestampMs": 25636,
+      "confidence": 1
+    },
+    {
+      "text": " kita,",
+      "startMs": 25819,
+      "endMs": 26134,
+      "timestampMs": 25977,
+      "confidence": 1,
+      "pageBreakAfter": true
+    },
+    {
+      "text": "udara,",
+      "startMs": 26134,
+      "endMs": 26501,
+      "timestampMs": 26318,
+      "confidence": 1
+    },
+    {
+      "text": " dan",
+      "startMs": 26501,
+      "endMs": 26711,
+      "timestampMs": 26606,
+      "confidence": 1
+    },
+    {
+      "text": " benda-benda",
+      "startMs": 26711,
+      "endMs": 27341,
+      "timestampMs": 27026,
+      "confidence": 1
+    },
+    {
+      "text": " di",
+      "startMs": 27341,
+      "endMs": 27498,
+      "timestampMs": 27420,
+      "confidence": 1
+    },
+    {
+      "text": " sekitar",
+      "startMs": 27498,
+      "endMs": 27918,
+      "timestampMs": 27708,
+      "confidence": 1
+    },
+    {
+      "text": " ikut",
+      "startMs": 27918,
+      "endMs": 28180,
+      "timestampMs": 28049,
+      "confidence": 1
+    },
+    {
+      "text": " bergerak",
+      "startMs": 28180,
+      "endMs": 28652,
+      "timestampMs": 28416,
+      "confidence": 1,
+      "pageBreakAfter": true
+    },
+    {
+      "text": "bersama",
+      "startMs": 28652,
+      "endMs": 29072,
+      "timestampMs": 28862,
+      "confidence": 1
+    },
+    {
+      "text": " Bumi.",
+      "startMs": 29072,
+      "endMs": 29386,
+      "timestampMs": 29229,
+      "confidence": 1,
+      "pageBreakAfter": true
+    },
+    {
+      "text": "Mirip",
+      "startMs": 29827,
+      "endMs": 30125,
+      "timestampMs": 29976,
+      "confidence": 1
+    },
+    {
+      "text": " seperti",
+      "startMs": 30125,
+      "endMs": 30522,
+      "timestampMs": 30324,
+      "confidence": 1
+    },
+    {
+      "text": " berada",
+      "startMs": 30522,
+      "endMs": 30869,
+      "timestampMs": 30696,
+      "confidence": 1
+    },
+    {
+      "text": " di",
+      "startMs": 30869,
+      "endMs": 31018,
+      "timestampMs": 30944,
+      "confidence": 1
+    },
+    {
+      "text": " dalam",
+      "startMs": 31018,
+      "endMs": 31316,
+      "timestampMs": 31167,
+      "confidence": 1
+    },
+    {
+      "text": " kendaraan",
+      "startMs": 31316,
+      "endMs": 31812,
+      "timestampMs": 31564,
+      "confidence": 1
+    },
+    {
+      "text": " yang",
+      "startMs": 31812,
+      "endMs": 32060,
+      "timestampMs": 31936,
+      "confidence": 1,
+      "pageBreakAfter": true
+    },
+    {
+      "text": "melaju",
+      "startMs": 32060,
+      "endMs": 32407,
+      "timestampMs": 32234,
+      "confidence": 1
+    },
+    {
+      "text": " dengan",
+      "startMs": 32407,
+      "endMs": 32754,
+      "timestampMs": 32581,
+      "confidence": 1
+    },
+    {
+      "text": " mulus.",
+      "startMs": 32754,
+      "endMs": 33101,
+      "timestampMs": 32928,
+      "confidence": 1,
+      "pageBreakAfter": true
+    },
+    {
+      "text": "Tapi",
+      "startMs": 33700,
+      "endMs": 33990,
+      "timestampMs": 33845,
+      "confidence": 1
+    },
+    {
+      "text": " bagaimana",
+      "startMs": 33990,
+      "endMs": 34570,
+      "timestampMs": 34280,
+      "confidence": 1
+    },
+    {
+      "text": " dengan",
+      "startMs": 34570,
+      "endMs": 34976,
+      "timestampMs": 34773,
+      "confidence": 1
+    },
+    {
+      "text": " Bulan",
+      "startMs": 34976,
+      "endMs": 35324,
+      "timestampMs": 35150,
+      "confidence": 1
+    },
+    {
+      "text": " yang",
+      "startMs": 35324,
+      "endMs": 35614,
+      "timestampMs": 35469,
+      "confidence": 1
+    },
+    {
+      "text": " terlihat",
+      "startMs": 35614,
+      "endMs": 36136,
+      "timestampMs": 35875,
+      "confidence": 1
+    },
+    {
+      "text": " berbeda",
+      "startMs": 36136,
+      "endMs": 36600,
+      "timestampMs": 36368,
+      "confidence": 1,
+      "pageBreakAfter": true
+    },
+    {
+      "text": "setiap",
+      "startMs": 36600,
+      "endMs": 37006,
+      "timestampMs": 36803,
+      "confidence": 1
+    },
+    {
+      "text": " malam?",
+      "startMs": 37006,
+      "endMs": 37415,
+      "timestampMs": 37211,
+      "confidence": 1,
+      "pageBreakAfter": true
+    },
+    {
+      "text": "Kita",
+      "startMs": 37926,
+      "endMs": 38153,
+      "timestampMs": 38040,
+      "confidence": 1
+    },
+    {
+      "text": " akan",
+      "startMs": 38153,
+      "endMs": 38380,
+      "timestampMs": 38267,
+      "confidence": 1
+    },
+    {
+      "text": " mengungkapnya",
+      "startMs": 38380,
+      "endMs": 39016,
+      "timestampMs": 38698,
+      "confidence": 1
+    },
+    {
+      "text": " di",
+      "startMs": 39016,
+      "endMs": 39152,
+      "timestampMs": 39084,
+      "confidence": 1
+    },
+    {
+      "text": " episode",
+      "startMs": 39152,
+      "endMs": 39516,
+      "timestampMs": 39334,
+      "confidence": 1
+    },
+    {
+      "text": " berikutnya.",
+      "startMs": 39516,
+      "endMs": 40062,
+      "timestampMs": 39789,
+      "confidence": 1,
+      "pageBreakAfter": true
+    }
+  ]
+}

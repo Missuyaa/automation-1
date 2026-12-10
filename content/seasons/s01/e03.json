@@ -1,0 +1,952 @@
+{
+  "id": "S01E03",
+  "season": "S01",
+  "episodeNumber": 3,
+  "slug": "Matahari",
+  "outputFilename": "S01E03-Matahari.mp4",
+  "seriesName": "Fakta Semesta",
+  "seasonTitle": "Mengungkap Rahasia Alam Semesta",
+  "editorialTitle": "Matahari yang Kita Lihat Berasal dari Masa Lalu!",
+  "youtubeTitle": "Matahari yang Kita Lihat Berasal dari Masa Lalu! #FaktaSemesta #Shorts",
+  "youtubeDescriptionSummary": "Jarak Matahari ke Bumi sekitar 150 juta kilometer. Dengan kecepatan cahaya hampir 300.000 km/detik, sinar Matahari membutuhkan waktu sekitar 8 menit 20 detik untuk sampai ke mata kita—artinya kita selalu melihat Matahari dari masa lalu.",
+  "tags": [
+    "Fakta Semesta",
+    "Matahari",
+    "Kecepatan Cahaya",
+    "Fusi Nuklir",
+    "Astronomi",
+    "Fakta Sains",
+    "Shorts Edukasi"
+  ],
+  "hashtags": [
+    "#FaktaSemesta",
+    "#FaktaSains",
+    "#Matahari",
+    "#Astronomi",
+    "#Shorts"
+  ],
+  "durationSec": 42.74,
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "sources": [
+    "https://science.nasa.gov/sun/facts/",
+    "https://science.nasa.gov/earth/facts/"
+  ],
+  "factChecks": [
+    {
+      "claim": "Jarak rata-rata Matahari dari Bumi sekitar 150 juta kilometer (1 AU).",
+      "valueOrMetric": "~150.000.000 km (1 AU ≈ 149,6 juta km)",
+      "sourceUrl": "https://science.nasa.gov/sun/facts/",
+      "verificationStatus": "verified",
+      "notes": "Terverifikasi pada NASA Science Sun Facts dan Earth Facts (1 Astronomical Unit ≈ 150 juta km)."
+    },
+    {
+      "claim": "Cahaya bergerak hampir 300.000 km per detik dan menempuh jarak Matahari–Bumi rata-rata dalam ~8 menit 20 detik.",
+      "valueOrMetric": "c ≈ 299.792 km/s; waktu tempuh ~8 menit 20 detik",
+      "sourceUrl": "https://science.nasa.gov/earth/facts/",
+      "verificationStatus": "verified",
+      "notes": "149.600.000 km / 299.792 km/s ≈ 499 detik ≈ 8 menit 19–20 detik."
+    },
+    {
+      "claim": "Matahari menghasilkan energi melalui fusi nuklir di intinya dengan menggabungkan hidrogen menjadi helium.",
+      "valueOrMetric": "Fusi nuklir (H → He)",
+      "sourceUrl": "https://science.nasa.gov/sun/facts/",
+      "verificationStatus": "verified",
+      "notes": "Terverifikasi pada NASA Science Sun Facts: inti Matahari menggabungkan atom hidrogen menjadi helium."
+    }
+  ],
+  "scenes": [
+    {
+      "id": "s01e03-scene-1",
+      "title": "Hook — Matahari dari Masa Lalu",
+      "type": "hook",
+      "startSec": 0,
+      "endSec": 5.15,
+      "voiceOver": "Tahukah kamu? Matahari yang kita lihat sekarang sebenarnya adalah Matahari dari beberapa menit yang lalu.",
+      "voiceOverEn": "Did you know? The Sun we see right now is actually the Sun from several minutes ago.",
+      "phrases": [
+        {
+          "en": "Did you know?",
+          "id": "Tahukah kamu?"
+        },
+        {
+          "en": "The Sun we see right now is actually the Sun from several minutes ago.",
+          "id": "Matahari yang kita lihat sekarang sebenarnya adalah Matahari dari beberapa menit yang lalu."
+        }
+      ],
+      "onScreenText": "CAHAYA DARI MASA LALU",
+      "visualNotes": "Dramatic solar surface reveal with an animated timestamp.",
+      "sfxCues": [
+        {
+          "sfx": "whoosh",
+          "offsetSec": 0.1,
+          "volume": 0.5
+        },
+        {
+          "sfx": "impact",
+          "offsetSec": 1.3,
+          "volume": 0.45
+        }
+      ],
+      "audioFile": "assets/audio/voiceover/s01e03/s01e03-scene-1.mp3"
+    },
+    {
+      "id": "s01e03-scene-2",
+      "title": "Distance — 150 Juta Kilometer",
+      "type": "explanation",
+      "startSec": 5.15,
+      "endSec": 16.43,
+      "voiceOver": "Matahari berada sekitar seratus lima puluh juta kilometer dari Bumi. Meskipun cahaya bergerak luar biasa cepat, perjalanan sejauh ini tetap membutuhkan waktu.",
+      "voiceOverEn": "The Sun sits about one hundred and fifty million kilometers from Earth. Even though light travels extraordinarily fast, crossing this vast distance still takes time.",
+      "phrases": [
+        {
+          "en": "The Sun sits about one hundred and fifty million kilometers from Earth.",
+          "id": "Matahari berada sekitar seratus lima puluh juta kilometer dari Bumi."
+        },
+        {
+          "en": "Even though light travels extraordinarily fast, crossing this vast distance still takes time.",
+          "id": "Meskipun cahaya bergerak luar biasa cepat, perjalanan sejauh ini tetap membutuhkan waktu."
+        }
+      ],
+      "dataHighlight": {
+        "label": "Jarak Rata-Rata (1 AU)",
+        "value": "150.000.000",
+        "unit": "km"
+      },
+      "visualNotes": "Animated distance comparison between Earth and Sun.",
+      "accuracyNotes": "Disertai label 'Ilustrasi • Tidak sesuai skala'.",
+      "sfxCues": [
+        {
+          "sfx": "data-reveal",
+          "offsetSec": 1.2,
+          "volume": 0.5
+        },
+        {
+          "sfx": "interface",
+          "offsetSec": 6,
+          "volume": 0.35
+        }
+      ],
+      "audioFile": "assets/audio/voiceover/s01e03/s01e03-scene-2.mp3"
+    },
+    {
+      "id": "s01e03-scene-3",
+      "title": "Speed of Light — 8 Menit 20 Detik",
+      "type": "demonstration",
+      "startSec": 16.43,
+      "endSec": 26.32,
+      "voiceOver": "Cahaya bergerak dengan kecepatan hampir tiga ratus ribu kilometer per detik. Dari Matahari menuju Bumi, cahaya membutuhkan waktu rata-rata sekitar delapan menit dua puluh detik.",
+      "voiceOverEn": "Light moves at nearly three hundred thousand kilometers per second. From the Sun to Earth, sunlight takes an average of about eight minutes and twenty seconds.",
+      "phrases": [
+        {
+          "en": "Light moves at nearly three hundred thousand kilometers per second.",
+          "id": "Cahaya bergerak dengan kecepatan hampir tiga ratus ribu kilometer per detik."
+        },
+        {
+          "en": "From the Sun to Earth, sunlight takes an average of about eight minutes and twenty seconds.",
+          "id": "Dari Matahari menuju Bumi, cahaya membutuhkan waktu rata-rata sekitar delapan menit dua puluh detik."
+        }
+      ],
+      "dataHighlight": {
+        "label": "Waktu Tempuh Cahaya",
+        "value": "08:20",
+        "unit": "Menit : Detik (~300.000 km/dtk)"
+      },
+      "visualNotes": "Light beam moving through space, with an animated timer and travel-distance indicator.",
+      "sfxCues": [
+        {
+          "sfx": "whoosh",
+          "offsetSec": 0,
+          "volume": 0.45
+        },
+        {
+          "sfx": "data-reveal",
+          "offsetSec": 7.5,
+          "volume": 0.5
+        }
+      ],
+      "audioFile": "assets/audio/voiceover/s01e03/s01e03-scene-3.mp3"
+    },
+    {
+      "id": "s01e03-scene-4",
+      "title": "Energy — Fusi Nuklir",
+      "type": "answer",
+      "startSec": 26.32,
+      "endSec": 36.07,
+      "voiceOver": "Matahari menghasilkan energi melalui fusi nuklir di intinya, ketika hidrogen bergabung membentuk helium. Energi dari Matahari kemudian membantu menopang kehidupan di Bumi.",
+      "voiceOverEn": "The Sun generates energy through nuclear fusion in its core, where hydrogen fuses into helium. That solar energy helps sustain life on Earth.",
+      "phrases": [
+        {
+          "en": "The Sun generates energy through nuclear fusion in its core, where hydrogen fuses into helium.",
+          "id": "Matahari menghasilkan energi melalui fusi nuklir di intinya, ketika hidrogen bergabung membentuk helium."
+        },
+        {
+          "en": "That solar energy helps sustain life on Earth.",
+          "id": "Energi dari Matahari kemudian membantu menopang kehidupan di Bumi."
+        }
+      ],
+      "dataHighlight": {
+        "label": "Sumber Energi Inti",
+        "value": "H → He",
+        "unit": "Fusi Nuklir"
+      },
+      "visualNotes": "Scientific cutaway of the Sun, simplified fusion animation, sunlight reaching Earth's surface.",
+      "sfxCues": [
+        {
+          "sfx": "interface",
+          "offsetSec": 0.5,
+          "volume": 0.4
+        },
+        {
+          "sfx": "data-reveal",
+          "offsetSec": 4.5,
+          "volume": 0.45
+        }
+      ],
+      "audioFile": "assets/audio/voiceover/s01e03/s01e03-scene-4.mp3"
+    },
+    {
+      "id": "s01e03-scene-5",
+      "title": "Teaser — Planet Terpanas",
+      "type": "teaser",
+      "startSec": 36.07,
+      "endSec": 42.44,
+      "voiceOver": "Tapi planet yang paling dekat dengan Matahari ternyata bukan yang paling panas. Kok bisa?",
+      "voiceOverEn": "Yet the planet closest to the Sun isn't actually the hottest. How is that possible?",
+      "phrases": [
+        {
+          "en": "Yet the planet closest to the Sun isn't actually the hottest.",
+          "id": "Tapi planet yang paling dekat dengan Matahari ternyata bukan yang paling panas."
+        },
+        {
+          "en": "How is that possible?",
+          "id": "Kok bisa?"
+        }
+      ],
+      "onScreenText": "EPISODE BERIKUTNYA: PLANET TERPANAS",
+      "visualNotes": "Reveal silhouettes of Mercury and Venus.",
+      "sfxCues": [
+        {
+          "sfx": "riser",
+          "offsetSec": 0.5,
+          "volume": 0.45
+        },
+        {
+          "sfx": "final-transition",
+          "offsetSec": 5.8,
+          "volume": 0.5
+        }
+      ],
+      "audioFile": "assets/audio/voiceover/s01e03/s01e03-scene-5.mp3"
+    }
+  ],
+  "thumbnailSceneIndex": 2,
+  "thumbnailFrameOffset": 210,
+  "captions": [
+    {
+      "text": "Tahukah",
+      "startMs": 0,
+      "endMs": 398,
+      "timestampMs": 199,
+      "confidence": 1
+    },
+    {
+      "text": " kamu?",
+      "startMs": 398,
+      "endMs": 697,
+      "timestampMs": 548,
+      "confidence": 1,
+      "pageBreakAfter": true
+    },
+    {
+      "text": "Matahari",
+      "startMs": 1022,
+      "endMs": 1367,
+      "timestampMs": 1195,
+      "confidence": 1
+    },
+    {
+      "text": " yang",
+      "startMs": 1367,
+      "endMs": 1559,
+      "timestampMs": 1463,
+      "confidence": 1
+    },
+    {
+      "text": " kita",
+      "startMs": 1559,
+      "endMs": 1751,
+      "timestampMs": 1655,
+      "confidence": 1
+    },
+    {
+      "text": " lihat",
+      "startMs": 1751,
+      "endMs": 1981,
+      "timestampMs": 1866,
+      "confidence": 1
+    },
+    {
+      "text": " sekarang",
+      "startMs": 1981,
+      "endMs": 2326,
+      "timestampMs": 2154,
+      "confidence": 1
+    },
+    {
+      "text": " sebenarnya",
+      "startMs": 2326,
+      "endMs": 2748,
+      "timestampMs": 2537,
+      "confidence": 1
+    },
+    {
+      "text": " adalah",
+      "startMs": 2748,
+      "endMs": 3017,
+      "timestampMs": 2883,
+      "confidence": 1,
+      "pageBreakAfter": true
+    },
+    {
+      "text": "Matahari",
+      "startMs": 3017,
+      "endMs": 3362,
+      "timestampMs": 3190,
+      "confidence": 1
+    },
+    {
+      "text": " dari",
+      "startMs": 3362,
+      "endMs": 3554,
+      "timestampMs": 3458,
+      "confidence": 1
+    },
+    {
+      "text": " beberapa",
+      "startMs": 3554,
+      "endMs": 3899,
+      "timestampMs": 3727,
+      "confidence": 1
+    },
+    {
+      "text": " menit",
+      "startMs": 3899,
+      "endMs": 4129,
+      "timestampMs": 4014,
+      "confidence": 1
+    },
+    {
+      "text": " yang",
+      "startMs": 4129,
+      "endMs": 4321,
+      "timestampMs": 4225,
+      "confidence": 1
+    },
+    {
+      "text": " lalu.",
+      "startMs": 4321,
+      "endMs": 4551,
+      "timestampMs": 4436,
+      "confidence": 1,
+      "pageBreakAfter": true
+    },
+    {
+      "text": "Matahari",
+      "startMs": 5150,
+      "endMs": 5636,
+      "timestampMs": 5393,
+      "confidence": 1
+    },
+    {
+      "text": " berada",
+      "startMs": 5636,
+      "endMs": 6014,
+      "timestampMs": 5825,
+      "confidence": 1
+    },
+    {
+      "text": " sekitar",
+      "startMs": 6014,
+      "endMs": 6446,
+      "timestampMs": 6230,
+      "confidence": 1
+    },
+    {
+      "text": " seratus",
+      "startMs": 6446,
+      "endMs": 6878,
+      "timestampMs": 6662,
+      "confidence": 1
+    },
+    {
+      "text": " lima",
+      "startMs": 6878,
+      "endMs": 7148,
+      "timestampMs": 7013,
+      "confidence": 1
+    },
+    {
+      "text": " puluh",
+      "startMs": 7148,
+      "endMs": 7472,
+      "timestampMs": 7310,
+      "confidence": 1
+    },
+    {
+      "text": " juta",
+      "startMs": 7472,
+      "endMs": 7742,
+      "timestampMs": 7607,
+      "confidence": 1,
+      "pageBreakAfter": true
+    },
+    {
+      "text": "kilometer",
+      "startMs": 7742,
+      "endMs": 8282,
+      "timestampMs": 8012,
+      "confidence": 1
+    },
+    {
+      "text": " dari",
+      "startMs": 8282,
+      "endMs": 8552,
+      "timestampMs": 8417,
+      "confidence": 1
+    },
+    {
+      "text": " Bumi.",
+      "startMs": 8552,
+      "endMs": 8877,
+      "timestampMs": 8715,
+      "confidence": 1,
+      "pageBreakAfter": true
+    },
+    {
+      "text": "Meskipun",
+      "startMs": 9481,
+      "endMs": 10116,
+      "timestampMs": 9799,
+      "confidence": 1
+    },
+    {
+      "text": " cahaya",
+      "startMs": 10116,
+      "endMs": 10610,
+      "timestampMs": 10363,
+      "confidence": 1
+    },
+    {
+      "text": " bergerak",
+      "startMs": 10610,
+      "endMs": 11245,
+      "timestampMs": 10928,
+      "confidence": 1
+    },
+    {
+      "text": " luar",
+      "startMs": 11245,
+      "endMs": 11598,
+      "timestampMs": 11422,
+      "confidence": 1
+    },
+    {
+      "text": " biasa",
+      "startMs": 11598,
+      "endMs": 12021,
+      "timestampMs": 11810,
+      "confidence": 1
+    },
+    {
+      "text": " cepat,",
+      "startMs": 12021,
+      "endMs": 12515,
+      "timestampMs": 12268,
+      "confidence": 1
+    },
+    {
+      "text": " perjalanan",
+      "startMs": 12515,
+      "endMs": 13291,
+      "timestampMs": 12903,
+      "confidence": 1,
+      "pageBreakAfter": true
+    },
+    {
+      "text": "sejauh",
+      "startMs": 13291,
+      "endMs": 13785,
+      "timestampMs": 13538,
+      "confidence": 1
+    },
+    {
+      "text": " ini",
+      "startMs": 13785,
+      "endMs": 14067,
+      "timestampMs": 13926,
+      "confidence": 1
+    },
+    {
+      "text": " tetap",
+      "startMs": 14067,
+      "endMs": 14490,
+      "timestampMs": 14279,
+      "confidence": 1
+    },
+    {
+      "text": " membutuhkan",
+      "startMs": 14490,
+      "endMs": 15337,
+      "timestampMs": 14914,
+      "confidence": 1
+    },
+    {
+      "text": " waktu.",
+      "startMs": 15337,
+      "endMs": 15831,
+      "timestampMs": 15584,
+      "confidence": 1,
+      "pageBreakAfter": true
+    },
+    {
+      "text": "Cahaya",
+      "startMs": 16430,
+      "endMs": 16770,
+      "timestampMs": 16600,
+      "confidence": 1
+    },
+    {
+      "text": " bergerak",
+      "startMs": 16770,
+      "endMs": 17207,
+      "timestampMs": 16989,
+      "confidence": 1
+    },
+    {
+      "text": " dengan",
+      "startMs": 17207,
+      "endMs": 17547,
+      "timestampMs": 17377,
+      "confidence": 1
+    },
+    {
+      "text": " kecepatan",
+      "startMs": 17547,
+      "endMs": 18032,
+      "timestampMs": 17790,
+      "confidence": 1
+    },
+    {
+      "text": " hampir",
+      "startMs": 18032,
+      "endMs": 18372,
+      "timestampMs": 18202,
+      "confidence": 1
+    },
+    {
+      "text": " tiga",
+      "startMs": 18372,
+      "endMs": 18615,
+      "timestampMs": 18494,
+      "confidence": 1
+    },
+    {
+      "text": " ratus",
+      "startMs": 18615,
+      "endMs": 18906,
+      "timestampMs": 18761,
+      "confidence": 1,
+      "pageBreakAfter": true
+    },
+    {
+      "text": "ribu",
+      "startMs": 18906,
+      "endMs": 19149,
+      "timestampMs": 19028,
+      "confidence": 1
+    },
+    {
+      "text": " kilometer",
+      "startMs": 19149,
+      "endMs": 19634,
+      "timestampMs": 19392,
+      "confidence": 1
+    },
+    {
+      "text": " per",
+      "startMs": 19634,
+      "endMs": 19828,
+      "timestampMs": 19731,
+      "confidence": 1
+    },
+    {
+      "text": " detik.",
+      "startMs": 19828,
+      "endMs": 20168,
+      "timestampMs": 19998,
+      "confidence": 1,
+      "pageBreakAfter": true
+    },
+    {
+      "text": "Dari",
+      "startMs": 20552,
+      "endMs": 20808,
+      "timestampMs": 20680,
+      "confidence": 1
+    },
+    {
+      "text": " Matahari",
+      "startMs": 20808,
+      "endMs": 21268,
+      "timestampMs": 21038,
+      "confidence": 1
+    },
+    {
+      "text": " menuju",
+      "startMs": 21268,
+      "endMs": 21626,
+      "timestampMs": 21447,
+      "confidence": 1
+    },
+    {
+      "text": " Bumi,",
+      "startMs": 21626,
+      "endMs": 21933,
+      "timestampMs": 21780,
+      "confidence": 1
+    },
+    {
+      "text": " cahaya",
+      "startMs": 21933,
+      "endMs": 22291,
+      "timestampMs": 22112,
+      "confidence": 1
+    },
+    {
+      "text": " membutuhkan",
+      "startMs": 22291,
+      "endMs": 22905,
+      "timestampMs": 22598,
+      "confidence": 1
+    },
+    {
+      "text": " waktu",
+      "startMs": 22905,
+      "endMs": 23212,
+      "timestampMs": 23059,
+      "confidence": 1,
+      "pageBreakAfter": true
+    },
+    {
+      "text": "rata-rata",
+      "startMs": 23212,
+      "endMs": 23723,
+      "timestampMs": 23468,
+      "confidence": 1
+    },
+    {
+      "text": " sekitar",
+      "startMs": 23723,
+      "endMs": 24132,
+      "timestampMs": 23928,
+      "confidence": 1
+    },
+    {
+      "text": " delapan",
+      "startMs": 24132,
+      "endMs": 24541,
+      "timestampMs": 24337,
+      "confidence": 1
+    },
+    {
+      "text": " menit",
+      "startMs": 24541,
+      "endMs": 24848,
+      "timestampMs": 24695,
+      "confidence": 1
+    },
+    {
+      "text": " dua",
+      "startMs": 24848,
+      "endMs": 25053,
+      "timestampMs": 24951,
+      "confidence": 1
+    },
+    {
+      "text": " puluh",
+      "startMs": 25053,
+      "endMs": 25360,
+      "timestampMs": 25207,
+      "confidence": 1
+    },
+    {
+      "text": " detik.",
+      "startMs": 25360,
+      "endMs": 25718,
+      "timestampMs": 25539,
+      "confidence": 1,
+      "pageBreakAfter": true
+    },
+    {
+      "text": "Matahari",
+      "startMs": 26320,
+      "endMs": 26818,
+      "timestampMs": 26569,
+      "confidence": 1
+    },
+    {
+      "text": " menghasilkan",
+      "startMs": 26818,
+      "endMs": 27537,
+      "timestampMs": 27178,
+      "confidence": 1
+    },
+    {
+      "text": " energi",
+      "startMs": 27537,
+      "endMs": 27924,
+      "timestampMs": 27731,
+      "confidence": 1
+    },
+    {
+      "text": " melalui",
+      "startMs": 27924,
+      "endMs": 28366,
+      "timestampMs": 28145,
+      "confidence": 1
+    },
+    {
+      "text": " fusi",
+      "startMs": 28366,
+      "endMs": 28642,
+      "timestampMs": 28504,
+      "confidence": 1
+    },
+    {
+      "text": " nuklir",
+      "startMs": 28642,
+      "endMs": 29029,
+      "timestampMs": 28836,
+      "confidence": 1
+    },
+    {
+      "text": " di",
+      "startMs": 29029,
+      "endMs": 29195,
+      "timestampMs": 29112,
+      "confidence": 1,
+      "pageBreakAfter": true
+    },
+    {
+      "text": "intinya,",
+      "startMs": 29195,
+      "endMs": 29693,
+      "timestampMs": 29444,
+      "confidence": 1
+    },
+    {
+      "text": " ketika",
+      "startMs": 29693,
+      "endMs": 30080,
+      "timestampMs": 29887,
+      "confidence": 1
+    },
+    {
+      "text": " hidrogen",
+      "startMs": 30080,
+      "endMs": 30578,
+      "timestampMs": 30329,
+      "confidence": 1
+    },
+    {
+      "text": " bergabung",
+      "startMs": 30578,
+      "endMs": 31131,
+      "timestampMs": 30855,
+      "confidence": 1
+    },
+    {
+      "text": " membentuk",
+      "startMs": 31131,
+      "endMs": 31684,
+      "timestampMs": 31408,
+      "confidence": 1
+    },
+    {
+      "text": " helium.",
+      "startMs": 31684,
+      "endMs": 32125,
+      "timestampMs": 31905,
+      "confidence": 1,
+      "pageBreakAfter": true
+    },
+    {
+      "text": "Energi",
+      "startMs": 32566,
+      "endMs": 32869,
+      "timestampMs": 32718,
+      "confidence": 1
+    },
+    {
+      "text": " dari",
+      "startMs": 32869,
+      "endMs": 33086,
+      "timestampMs": 32978,
+      "confidence": 1
+    },
+    {
+      "text": " Matahari",
+      "startMs": 33086,
+      "endMs": 33476,
+      "timestampMs": 33281,
+      "confidence": 1
+    },
+    {
+      "text": " kemudian",
+      "startMs": 33476,
+      "endMs": 33866,
+      "timestampMs": 33671,
+      "confidence": 1
+    },
+    {
+      "text": " membantu",
+      "startMs": 33866,
+      "endMs": 34256,
+      "timestampMs": 34061,
+      "confidence": 1
+    },
+    {
+      "text": " menopang",
+      "startMs": 34256,
+      "endMs": 34646,
+      "timestampMs": 34451,
+      "confidence": 1
+    },
+    {
+      "text": " kehidupan",
+      "startMs": 34646,
+      "endMs": 35079,
+      "timestampMs": 34863,
+      "confidence": 1,
+      "pageBreakAfter": true
+    },
+    {
+      "text": "di",
+      "startMs": 35079,
+      "endMs": 35209,
+      "timestampMs": 35144,
+      "confidence": 1
+    },
+    {
+      "text": " Bumi.",
+      "startMs": 35209,
+      "endMs": 35469,
+      "timestampMs": 35339,
+      "confidence": 1,
+      "pageBreakAfter": true
+    },
+    {
+      "text": "Tapi",
+      "startMs": 36070,
+      "endMs": 36281,
+      "timestampMs": 36176,
+      "confidence": 1
+    },
+    {
+      "text": " planet",
+      "startMs": 36281,
+      "endMs": 36577,
+      "timestampMs": 36429,
+      "confidence": 1
+    },
+    {
+      "text": " yang",
+      "startMs": 36577,
+      "endMs": 36788,
+      "timestampMs": 36683,
+      "confidence": 1
+    },
+    {
+      "text": " paling",
+      "startMs": 36788,
+      "endMs": 37084,
+      "timestampMs": 36936,
+      "confidence": 1
+    },
+    {
+      "text": " dekat",
+      "startMs": 37084,
+      "endMs": 37337,
+      "timestampMs": 37211,
+      "confidence": 1
+    },
+    {
+      "text": " dengan",
+      "startMs": 37337,
+      "endMs": 37633,
+      "timestampMs": 37485,
+      "confidence": 1
+    },
+    {
+      "text": " Matahari",
+      "startMs": 37633,
+      "endMs": 38013,
+      "timestampMs": 37823,
+      "confidence": 1,
+      "pageBreakAfter": true
+    },
+    {
+      "text": "ternyata",
+      "startMs": 38013,
+      "endMs": 38393,
+      "timestampMs": 38203,
+      "confidence": 1
+    },
+    {
+      "text": " bukan",
+      "startMs": 38393,
+      "endMs": 38646,
+      "timestampMs": 38520,
+      "confidence": 1
+    },
+    {
+      "text": " yang",
+      "startMs": 38646,
+      "endMs": 38857,
+      "timestampMs": 38752,
+      "confidence": 1
+    },
+    {
+      "text": " paling",
+      "startMs": 38857,
+      "endMs": 39153,
+      "timestampMs": 39005,
+      "confidence": 1
+    },
+    {
+      "text": " panas.",
+      "startMs": 39153,
+      "endMs": 39449,
+      "timestampMs": 39301,
+      "confidence": 1,
+      "pageBreakAfter": true
+    },
+    {
+      "text": "Kok",
+      "startMs": 39727,
+      "endMs": 40252,
+      "timestampMs": 39990,
+      "confidence": 1
+    },
+    {
+      "text": " bisa?",
+      "startMs": 40252,
+      "endMs": 41039,
+      "timestampMs": 40646,
+      "confidence": 1,
+      "pageBreakAfter": true
+    }
+  ]
+}
