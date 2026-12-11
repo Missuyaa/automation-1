@@ -1,0 +1,13 @@
+{
+  "hash": "8083fee4cafbd3d46e1bfb8c889774617a2213611855d604b007838b7870eb75",
+  "ok": true,
+  "tier": "nina",
+  "model": "arbotts_v2_nina_fp32.onnx",
+  "lang": "id",
+  "speed": 0.97,
+  "sampling_rate": 22050,
+  "duration_sec": 5.166,
+  "latency_ms": 639.6,
+  "out": "C:\\first-video\\public\\assets\\audio\\voiceover\\s01e02\\s01e02-scene-5.wav",
+  "generatedAt": "2026-12-11T06:05:44.706Z"
+}

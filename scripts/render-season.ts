@@ -4,9 +4,11 @@ import fs from "node:fs";
 import path from "node:path";
 import type { EpisodeData } from "../src/types/episode";
 
+import { buildCleanYouTubeDescription } from "./update-youtube-descriptions";
+
 const ROOT = process.cwd();
 const EPISODES_DIR = path.join(ROOT, "content", "seasons", "s01");
-const OUTPUT_DIR = path.join(ROOT, "output", "s01");
+const OUTPUT_DIR = path.join(ROOT, "output", "s01-revised");
 const ASSET_MANIFEST_PATH = path.join(ROOT, "public", "assets", "asset-manifest.json");
 
 interface AssetEntry {
@@ -32,19 +34,7 @@ function buildMetadataAndReports(ep: EpisodeData, outEpDir: string, videoPath: s
   const attributions = getEpisodeAttributions(ep.id);
   const hasVoiceover = ep.scenes.some((s) => Boolean(s.audioFile));
 
-  const fullDescription = [
-    ep.youtubeDescriptionSummary,
-    "",
-    `Seri: ${ep.seriesName} — ${ep.seasonTitle} (${ep.id})`,
-    "",
-    "Referensi Ilmiah:",
-    ...ep.sources.map((s) => `- ${s}`),
-    "",
-    "Atribusi Aset:",
-    ...attributions.map((a) => `- ${a}`),
-    "",
-    ep.hashtags.join(" "),
-  ].join("\n");
+  const fullDescription = buildCleanYouTubeDescription(ep);
 
   const metadata = {
     episodeId: ep.id,
@@ -57,14 +47,14 @@ function buildMetadataAndReports(ep: EpisodeData, outEpDir: string, videoPath: s
     tags: ep.tags,
     hashtags: ep.hashtags,
     defaultLanguage: "id",
-    defaultAudioLanguage: "en",
+    defaultAudioLanguage: "id",
     categoryId: "27", // YouTube Category: Education
     categoryName: "Education",
     privacyStatus: "private",
     madeForKids: false,
     audienceReviewNote: "General educational audience (not specifically made for kids).",
     syntheticMediaDisclosure: hasVoiceover
-      ? "Contains AI-generated English narration voiceover with synchronized Indonesian subtitles."
+      ? "Contains local AI-generated Indonesian narration (ArboTTS Nina)."
       : "No synthetic voiceover; contains procedural/synthetic ambient music & SFX.",
     sources: ep.sources,
     attributions,
@@ -169,9 +159,9 @@ function main() {
       videoPath: path.relative(ROOT, videoPath).replace(/\\/g, "/"),
       videoBytes: fs.existsSync(videoPath) ? fs.statSync(videoPath).size : 0,
       thumbnailPath: path.relative(ROOT, thumbPath).replace(/\\/g, "/"),
-      srtPath: `output/s01/e0${ep.episodeNumber}/${ep.id}.srt`,
-      metadataPath: `output/s01/e0${ep.episodeNumber}/${ep.id}-metadata.json`,
-      factCheckPath: `output/s01/e0${ep.episodeNumber}/${ep.id}-fact-check.json`,
+      srtPath: `output/s01-revised/e0${ep.episodeNumber}/${ep.id}.srt`,
+      metadataPath: `output/s01-revised/e0${ep.episodeNumber}/${ep.id}-metadata.json`,
+      factCheckPath: `output/s01-revised/e0${ep.episodeNumber}/${ep.id}-fact-check.json`,
       renderedAt: new Date().toISOString(),
     });
   }

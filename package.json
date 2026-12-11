@@ -38,13 +38,24 @@
     "upgrade": "remotion upgrade",
     "lint": "eslint src && tsc",
     "assets:prepare": "tsx scripts/prepare-assets.ts",
+    "tts:setup": "tsx scripts/setup-tts.ts",
+    "voice:preview": "tsx scripts/generate-voice.ts --preview",
     "voice:generate": "tsx scripts/generate-voice.ts",
     "captions:generate": "tsx scripts/generate-captions.ts",
     "render:s01": "tsx scripts/render-season.ts",
     "validate:s01": "tsx scripts/validate-video.ts",
+    "qa:s01": "npm run lint && tsx scripts/validate-video.ts",
     "youtube:auth": "tsx scripts/youtube-auth.ts",
+    "youtube:metadata:s01": "tsx scripts/update-youtube-descriptions.ts",
+    "youtube:replace:s01": "tsx scripts/replace-youtube.ts",
     "upload:s01": "tsx scripts/upload-youtube.ts",
-    "production:s01": "tsx scripts/production.ts"
+    "production:s01": "tsx scripts/production.ts",
+    "characters:verify": "tsx scripts/s02/verify-characters.ts",
+    "voice:s02": "tsx scripts/s02/generate-voice-s02.ts",
+    "captions:s02": "tsx scripts/s02/generate-captions-s02.ts",
+    "render:s02": "tsx scripts/s02/render-s02.ts",
+    "qa:s02": "npm run lint && tsx scripts/s02/validate-s02.ts",
+    "production:s02": "tsx scripts/s02/production-s02.ts"
   },
   "allowScripts": {
     "esbuild": false

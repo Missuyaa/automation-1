@@ -25,7 +25,7 @@
     "#Bulan",
     "#Shorts"
   ],
-  "durationSec": 41.94,
+  "durationSec": 45.45,
   "fps": 30,
   "width": 1080,
   "height": 1920,
@@ -62,7 +62,7 @@
       "title": "Hook — Bentuk Bulan Berubah?",
       "type": "hook",
       "startSec": 0,
-      "endSec": 6.68,
+      "endSec": 6.61,
       "voiceOver": "Bulan kadang terlihat bulat, kadang hanya berbentuk sabit. Apakah bentuknya benar-benar berubah?",
       "voiceOverEn": "Sometimes the Moon looks round, and sometimes it's just a thin crescent. Does its shape actually change?",
       "phrases": [
@@ -89,15 +89,15 @@
           "volume": 0.4
         }
       ],
-      "audioFile": "assets/audio/voiceover/s01e02/s01e02-scene-1.mp3"
+      "audioFile": "assets/audio/voiceover/s01e02/s01e02-scene-1.wav"
     },
     {
       "id": "s01e02-scene-2",
       "title": "Explanation — Pantulan Sinar Matahari",
       "type": "explanation",
-      "startSec": 6.68,
-      "endSec": 16.43,
-      "voiceOver": "Sebenarnya, bentuk Bulan tetap sama. Bulan tidak menghasilkan cahaya tampaknya sendiri. Cahaya yang kita lihat berasal dari sinar Matahari yang dipantulkan oleh permukaannya.",
+      "startSec": 6.61,
+      "endSec": 17.73,
+      "voiceOver": "Sebenarnya, bentuk Bulan tetap sama. Bulan tidak menghasilkan cahayanya sendiri. Cahaya yang kita lihat berasal dari sinar Matahari yang dipantulkan oleh permukaannya.",
       "voiceOverEn": "In reality, the Moon's shape stays the same. It doesn't produce its own light. The glow we see comes from sunlight reflecting off its surface.",
       "phrases": [
         {
@@ -128,14 +128,14 @@
           "volume": 0.45
         }
       ],
-      "audioFile": "assets/audio/voiceover/s01e02/s01e02-scene-2.mp3"
+      "audioFile": "assets/audio/voiceover/s01e02/s01e02-scene-2.wav"
     },
     {
       "id": "s01e02-scene-3",
       "title": "Demonstration — Diagram Fase Bulan",
       "type": "demonstration",
-      "startSec": 16.43,
-      "endSec": 26.78,
+      "startSec": 17.73,
+      "endSec": 28.62,
       "voiceOver": "Ketika Bulan mengelilingi Bumi, bagian permukaannya yang terkena cahaya Matahari terlihat berbeda dari posisi kita. Perubahan penampakan inilah yang disebut fase Bulan.",
       "voiceOverEn": "As the Moon orbits Earth, the sunlit portion of its surface appears different from our perspective. These changing appearances are what we call Moon phases.",
       "phrases": [
@@ -167,14 +167,14 @@
           "volume": 0.35
         }
       ],
-      "audioFile": "assets/audio/voiceover/s01e02/s01e02-scene-3.mp3"
+      "audioFile": "assets/audio/voiceover/s01e02/s01e02-scene-3.wav"
     },
     {
       "id": "s01e02-scene-4",
       "title": "Scientific Fact — Siklus 29,5 Hari",
       "type": "answer",
-      "startSec": 26.78,
-      "endSec": 35.74,
+      "startSec": 28.62,
+      "endSec": 38.78,
       "voiceOver": "Satu siklus dari Bulan baru hingga kembali menjadi Bulan baru berlangsung sekitar dua puluh sembilan setengah hari. Fase biasa ini bukan disebabkan oleh bayangan Bumi.",
       "voiceOverEn": "One full cycle from new Moon back to new Moon takes about twenty-nine and a half days. These regular phases are not caused by Earth's shadow.",
       "phrases": [
@@ -206,14 +206,14 @@
           "volume": 0.35
         }
       ],
-      "audioFile": "assets/audio/voiceover/s01e02/s01e02-scene-4.mp3"
+      "audioFile": "assets/audio/voiceover/s01e02/s01e02-scene-4.wav"
     },
     {
       "id": "s01e02-scene-5",
       "title": "Teaser — Menuju Matahari",
       "type": "teaser",
-      "startSec": 35.74,
-      "endSec": 41.64,
+      "startSec": 38.78,
+      "endSec": 45.15,
       "voiceOver": "Kalau cahaya Bulan berasal dari Matahari, berapa lama cahaya Matahari sampai ke Bumi?",
       "voiceOverEn": "If moonlight comes from the Sun, how long does sunlight take to reach Earth?",
       "phrases": [
@@ -240,7 +240,7 @@
           "volume": 0.5
         }
       ],
-      "audioFile": "assets/audio/voiceover/s01e02/s01e02-scene-5.mp3"
+      "audioFile": "assets/audio/voiceover/s01e02/s01e02-scene-5.wav"
     }
   ],
   "thumbnailSceneIndex": 2,
@@ -248,677 +248,677 @@
   "captions": [
     {
       "text": "Bulan",
-      "startMs": 0,
-      "endMs": 373,
-      "timestampMs": 187,
+      "startMs": 80,
+      "endMs": 446,
+      "timestampMs": 263,
       "confidence": 1
     },
     {
       "text": " kadang",
-      "startMs": 373,
-      "endMs": 808,
-      "timestampMs": 591,
+      "startMs": 446,
+      "endMs": 873,
+      "timestampMs": 660,
       "confidence": 1
     },
     {
       "text": " terlihat",
-      "startMs": 808,
-      "endMs": 1368,
-      "timestampMs": 1088,
+      "startMs": 873,
+      "endMs": 1422,
+      "timestampMs": 1148,
       "confidence": 1
     },
     {
       "text": " bulat,",
-      "startMs": 1368,
-      "endMs": 1803,
-      "timestampMs": 1586,
+      "startMs": 1422,
+      "endMs": 1849,
+      "timestampMs": 1636,
       "confidence": 1
     },
     {
       "text": " kadang",
-      "startMs": 1803,
-      "endMs": 2238,
-      "timestampMs": 2021,
+      "startMs": 1849,
+      "endMs": 2276,
+      "timestampMs": 2063,
       "confidence": 1
     },
     {
       "text": " hanya",
-      "startMs": 2238,
-      "endMs": 2611,
-      "timestampMs": 2425,
+      "startMs": 2276,
+      "endMs": 2642,
+      "timestampMs": 2459,
       "confidence": 1
     },
     {
       "text": " berbentuk",
-      "startMs": 2611,
-      "endMs": 3233,
-      "timestampMs": 2922,
+      "startMs": 2642,
+      "endMs": 3252,
+      "timestampMs": 2947,
       "confidence": 1,
       "pageBreakAfter": true
     },
     {
       "text": "sabit.",
-      "startMs": 3233,
-      "endMs": 3669,
-      "timestampMs": 3451,
+      "startMs": 3252,
+      "endMs": 3681,
+      "timestampMs": 3467,
       "confidence": 1,
       "pageBreakAfter": true
     },
     {
       "text": "Apakah",
-      "startMs": 4110,
-      "endMs": 4474,
-      "timestampMs": 4292,
+      "startMs": 3681,
+      "endMs": 4104,
+      "timestampMs": 3893,
       "confidence": 1
     },
     {
       "text": " bentuknya",
-      "startMs": 4474,
-      "endMs": 4993,
-      "timestampMs": 4734,
+      "startMs": 4104,
+      "endMs": 4709,
+      "timestampMs": 4407,
       "confidence": 1
     },
     {
       "text": " benar-benar",
-      "startMs": 4993,
-      "endMs": 5616,
-      "timestampMs": 5305,
+      "startMs": 4709,
+      "endMs": 5435,
+      "timestampMs": 5072,
       "confidence": 1
     },
     {
       "text": " berubah?",
-      "startMs": 5616,
-      "endMs": 6084,
-      "timestampMs": 5850,
+      "startMs": 5435,
+      "endMs": 5979,
+      "timestampMs": 5707,
       "confidence": 1,
       "pageBreakAfter": true
     },
     {
       "text": "Sebenarnya,",
-      "startMs": 6680,
-      "endMs": 7678,
-      "timestampMs": 7179,
+      "startMs": 6690,
+      "endMs": 7427,
+      "timestampMs": 7059,
       "confidence": 1
     },
     {
       "text": " bentuk",
-      "startMs": 7678,
-      "endMs": 8260,
-      "timestampMs": 7969,
+      "startMs": 7427,
+      "endMs": 7857,
+      "timestampMs": 7642,
       "confidence": 1
     },
     {
       "text": " Bulan",
-      "startMs": 8260,
-      "endMs": 8759,
-      "timestampMs": 8510,
+      "startMs": 7857,
+      "endMs": 8225,
+      "timestampMs": 8041,
       "confidence": 1
     },
     {
       "text": " tetap",
-      "startMs": 8759,
-      "endMs": 9258,
-      "timestampMs": 9009,
+      "startMs": 8225,
+      "endMs": 8593,
+      "timestampMs": 8409,
       "confidence": 1
     },
     {
       "text": " sama.",
-      "startMs": 9258,
-      "endMs": 9757,
-      "timestampMs": 9508,
+      "startMs": 8593,
+      "endMs": 8962,
+      "timestampMs": 8778,
       "confidence": 1,
       "pageBreakAfter": true
     },
     {
       "text": "Bulan",
-      "startMs": 10082,
-      "endMs": 10305,
-      "timestampMs": 10194,
+      "startMs": 8962,
+      "endMs": 9332,
+      "timestampMs": 9147,
       "confidence": 1
     },
     {
       "text": " tidak",
-      "startMs": 10305,
-      "endMs": 10528,
-      "timestampMs": 10417,
+      "startMs": 9332,
+      "endMs": 9702,
+      "timestampMs": 9517,
       "confidence": 1
     },
     {
       "text": " menghasilkan",
-      "startMs": 10528,
-      "endMs": 11012,
-      "timestampMs": 10770,
+      "startMs": 9702,
+      "endMs": 10504,
+      "timestampMs": 10103,
       "confidence": 1
     },
     {
       "text": " cahayanya",
-      "startMs": 11012,
-      "endMs": 11384,
-      "timestampMs": 11198,
+      "startMs": 10504,
+      "endMs": 11121,
+      "timestampMs": 10813,
       "confidence": 1
     },
     {
       "text": " sendiri.",
-      "startMs": 11384,
-      "endMs": 11719,
-      "timestampMs": 11552,
+      "startMs": 11121,
+      "endMs": 11676,
+      "timestampMs": 11399,
       "confidence": 1,
       "pageBreakAfter": true
     },
     {
       "text": "Cahaya",
-      "startMs": 12102,
-      "endMs": 12402,
-      "timestampMs": 12252,
+      "startMs": 11676,
+      "endMs": 12113,
+      "timestampMs": 11895,
       "confidence": 1
     },
     {
       "text": " yang",
-      "startMs": 12402,
-      "endMs": 12616,
-      "timestampMs": 12509,
+      "startMs": 12113,
+      "endMs": 12425,
+      "timestampMs": 12269,
       "confidence": 1
     },
     {
       "text": " kita",
-      "startMs": 12616,
-      "endMs": 12830,
-      "timestampMs": 12723,
+      "startMs": 12425,
+      "endMs": 12737,
+      "timestampMs": 12581,
       "confidence": 1
     },
     {
       "text": " lihat",
-      "startMs": 12830,
-      "endMs": 13087,
-      "timestampMs": 12959,
+      "startMs": 12737,
+      "endMs": 13111,
+      "timestampMs": 12924,
       "confidence": 1
     },
     {
       "text": " berasal",
-      "startMs": 13087,
-      "endMs": 13430,
-      "timestampMs": 13259,
+      "startMs": 13111,
+      "endMs": 13610,
+      "timestampMs": 13361,
       "confidence": 1
     },
     {
       "text": " dari",
-      "startMs": 13430,
-      "endMs": 13644,
-      "timestampMs": 13537,
+      "startMs": 13610,
+      "endMs": 13922,
+      "timestampMs": 13766,
       "confidence": 1
     },
     {
       "text": " sinar",
-      "startMs": 13644,
-      "endMs": 13901,
-      "timestampMs": 13773,
+      "startMs": 13922,
+      "endMs": 14296,
+      "timestampMs": 14109,
       "confidence": 1,
       "pageBreakAfter": true
     },
     {
       "text": "Matahari",
-      "startMs": 13901,
-      "endMs": 14287,
-      "timestampMs": 14094,
+      "startMs": 14296,
+      "endMs": 14857,
+      "timestampMs": 14577,
       "confidence": 1
     },
     {
       "text": " yang",
-      "startMs": 14287,
-      "endMs": 14501,
-      "timestampMs": 14394,
+      "startMs": 14857,
+      "endMs": 15169,
+      "timestampMs": 15013,
       "confidence": 1
     },
     {
       "text": " dipantulkan",
-      "startMs": 14501,
-      "endMs": 15015,
-      "timestampMs": 14758,
+      "startMs": 15169,
+      "endMs": 15918,
+      "timestampMs": 15544,
       "confidence": 1
     },
     {
       "text": " oleh",
-      "startMs": 15015,
-      "endMs": 15229,
-      "timestampMs": 15122,
+      "startMs": 15918,
+      "endMs": 16230,
+      "timestampMs": 16074,
       "confidence": 1
     },
     {
       "text": " permukaannya.",
-      "startMs": 15229,
-      "endMs": 15829,
-      "timestampMs": 15529,
+      "startMs": 16230,
+      "endMs": 17103,
+      "timestampMs": 16667,
       "confidence": 1,
       "pageBreakAfter": true
     },
     {
       "text": "Ketika",
-      "startMs": 16430,
-      "endMs": 16760,
-      "timestampMs": 16595,
+      "startMs": 17810,
+      "endMs": 18233,
+      "timestampMs": 18022,
       "confidence": 1
     },
     {
       "text": " Bulan",
-      "startMs": 16760,
-      "endMs": 17043,
-      "timestampMs": 16902,
+      "startMs": 18233,
+      "endMs": 18596,
+      "timestampMs": 18415,
       "confidence": 1
     },
     {
       "text": " mengelilingi",
-      "startMs": 17043,
-      "endMs": 17656,
-      "timestampMs": 17350,
+      "startMs": 18596,
+      "endMs": 19382,
+      "timestampMs": 18989,
       "confidence": 1
     },
     {
       "text": " Bumi,",
-      "startMs": 17656,
-      "endMs": 17939,
-      "timestampMs": 17798,
+      "startMs": 19382,
+      "endMs": 19745,
+      "timestampMs": 19564,
       "confidence": 1
     },
     {
       "text": " bagian",
-      "startMs": 17939,
-      "endMs": 18269,
-      "timestampMs": 18104,
+      "startMs": 19745,
+      "endMs": 20168,
+      "timestampMs": 19957,
       "confidence": 1
     },
     {
       "text": " permukaannya",
-      "startMs": 18269,
-      "endMs": 18882,
-      "timestampMs": 18576,
+      "startMs": 20168,
+      "endMs": 20954,
+      "timestampMs": 20561,
       "confidence": 1
     },
     {
       "text": " yang",
-      "startMs": 18882,
-      "endMs": 19118,
-      "timestampMs": 19000,
+      "startMs": 20954,
+      "endMs": 21256,
+      "timestampMs": 21105,
       "confidence": 1,
       "pageBreakAfter": true
     },
     {
       "text": "terkena",
-      "startMs": 19118,
-      "endMs": 19495,
-      "timestampMs": 19307,
+      "startMs": 21256,
+      "endMs": 21740,
+      "timestampMs": 21498,
       "confidence": 1
     },
     {
       "text": " cahaya",
-      "startMs": 19495,
-      "endMs": 19825,
-      "timestampMs": 19660,
+      "startMs": 21740,
+      "endMs": 22163,
+      "timestampMs": 21952,
       "confidence": 1
     },
     {
       "text": " Matahari",
-      "startMs": 19825,
-      "endMs": 20249,
-      "timestampMs": 20037,
+      "startMs": 22163,
+      "endMs": 22707,
+      "timestampMs": 22435,
       "confidence": 1
     },
     {
       "text": " terlihat",
-      "startMs": 20249,
-      "endMs": 20673,
-      "timestampMs": 20461,
+      "startMs": 22707,
+      "endMs": 23251,
+      "timestampMs": 22979,
       "confidence": 1
     },
     {
       "text": " berbeda",
-      "startMs": 20673,
-      "endMs": 21050,
-      "timestampMs": 20862,
+      "startMs": 23251,
+      "endMs": 23735,
+      "timestampMs": 23493,
       "confidence": 1
     },
     {
       "text": " dari",
-      "startMs": 21050,
-      "endMs": 21286,
-      "timestampMs": 21168,
+      "startMs": 23735,
+      "endMs": 24037,
+      "timestampMs": 23886,
       "confidence": 1
     },
     {
       "text": " posisi",
-      "startMs": 21286,
-      "endMs": 21616,
-      "timestampMs": 21451,
+      "startMs": 24037,
+      "endMs": 24460,
+      "timestampMs": 24249,
       "confidence": 1,
       "pageBreakAfter": true
     },
     {
       "text": "kita.",
-      "startMs": 21616,
-      "endMs": 21898,
-      "timestampMs": 21757,
+      "startMs": 24460,
+      "endMs": 24822,
+      "timestampMs": 24641,
       "confidence": 1,
       "pageBreakAfter": true
     },
     {
       "text": "Perubahan",
-      "startMs": 22502,
-      "endMs": 23196,
-      "timestampMs": 22849,
+      "startMs": 24822,
+      "endMs": 25420,
+      "timestampMs": 25121,
       "confidence": 1
     },
     {
       "text": " penampakan",
-      "startMs": 23196,
-      "endMs": 23960,
-      "timestampMs": 23578,
+      "startMs": 25420,
+      "endMs": 26078,
+      "timestampMs": 25749,
       "confidence": 1
     },
     {
       "text": " inilah",
-      "startMs": 23960,
-      "endMs": 24446,
-      "timestampMs": 24203,
+      "startMs": 26078,
+      "endMs": 26497,
+      "timestampMs": 26288,
       "confidence": 1
     },
     {
       "text": " yang",
-      "startMs": 24446,
-      "endMs": 24793,
-      "timestampMs": 24620,
+      "startMs": 26497,
+      "endMs": 26796,
+      "timestampMs": 26647,
       "confidence": 1
     },
     {
       "text": " disebut",
-      "startMs": 24793,
-      "endMs": 25348,
-      "timestampMs": 25071,
+      "startMs": 26796,
+      "endMs": 27275,
+      "timestampMs": 27036,
       "confidence": 1
     },
     {
       "text": " fase",
-      "startMs": 25348,
-      "endMs": 25695,
-      "timestampMs": 25522,
+      "startMs": 27275,
+      "endMs": 27574,
+      "timestampMs": 27425,
       "confidence": 1
     },
     {
       "text": " Bulan.",
-      "startMs": 25695,
-      "endMs": 26182,
-      "timestampMs": 25939,
+      "startMs": 27574,
+      "endMs": 27993,
+      "timestampMs": 27784,
       "confidence": 1,
       "pageBreakAfter": true
     },
     {
       "text": "Satu",
-      "startMs": 26780,
-      "endMs": 26981,
-      "timestampMs": 26881,
+      "startMs": 28700,
+      "endMs": 28982,
+      "timestampMs": 28841,
       "confidence": 1
     },
     {
       "text": " siklus",
-      "startMs": 26981,
-      "endMs": 27262,
-      "timestampMs": 27122,
+      "startMs": 28982,
+      "endMs": 29377,
+      "timestampMs": 29180,
       "confidence": 1
     },
     {
       "text": " dari",
-      "startMs": 27262,
-      "endMs": 27463,
-      "timestampMs": 27363,
+      "startMs": 29377,
+      "endMs": 29659,
+      "timestampMs": 29518,
       "confidence": 1
     },
     {
       "text": " Bulan",
-      "startMs": 27463,
-      "endMs": 27704,
-      "timestampMs": 27584,
+      "startMs": 29659,
+      "endMs": 29998,
+      "timestampMs": 29829,
       "confidence": 1
     },
     {
       "text": " baru",
-      "startMs": 27704,
-      "endMs": 27905,
-      "timestampMs": 27805,
+      "startMs": 29998,
+      "endMs": 30280,
+      "timestampMs": 30139,
       "confidence": 1
     },
     {
       "text": " hingga",
-      "startMs": 27905,
-      "endMs": 28186,
-      "timestampMs": 28046,
+      "startMs": 30280,
+      "endMs": 30675,
+      "timestampMs": 30478,
       "confidence": 1
     },
     {
       "text": " kembali",
-      "startMs": 28186,
-      "endMs": 28507,
-      "timestampMs": 28347,
+      "startMs": 30675,
+      "endMs": 31127,
+      "timestampMs": 30901,
       "confidence": 1,
       "pageBreakAfter": true
     },
     {
       "text": "menjadi",
-      "startMs": 28507,
-      "endMs": 28828,
-      "timestampMs": 28668,
+      "startMs": 31127,
+      "endMs": 31579,
+      "timestampMs": 31353,
       "confidence": 1
     },
     {
       "text": " Bulan",
-      "startMs": 28828,
-      "endMs": 29069,
-      "timestampMs": 28949,
+      "startMs": 31579,
+      "endMs": 31918,
+      "timestampMs": 31749,
       "confidence": 1
     },
     {
       "text": " baru",
-      "startMs": 29069,
-      "endMs": 29270,
-      "timestampMs": 29170,
+      "startMs": 31918,
+      "endMs": 32200,
+      "timestampMs": 32059,
       "confidence": 1
     },
     {
       "text": " berlangsung",
-      "startMs": 29270,
-      "endMs": 29752,
-      "timestampMs": 29511,
+      "startMs": 32200,
+      "endMs": 32877,
+      "timestampMs": 32539,
       "confidence": 1
     },
     {
       "text": " sekitar",
-      "startMs": 29752,
-      "endMs": 30073,
-      "timestampMs": 29913,
+      "startMs": 32877,
+      "endMs": 33329,
+      "timestampMs": 33103,
       "confidence": 1
     },
     {
       "text": " dua",
-      "startMs": 30073,
-      "endMs": 30234,
-      "timestampMs": 30154,
+      "startMs": 33329,
+      "endMs": 33555,
+      "timestampMs": 33442,
       "confidence": 1
     },
     {
       "text": " puluh",
-      "startMs": 30234,
-      "endMs": 30475,
-      "timestampMs": 30355,
+      "startMs": 33555,
+      "endMs": 33894,
+      "timestampMs": 33725,
       "confidence": 1,
       "pageBreakAfter": true
     },
     {
       "text": "sembilan",
-      "startMs": 30475,
-      "endMs": 30836,
-      "timestampMs": 30656,
+      "startMs": 33894,
+      "endMs": 34402,
+      "timestampMs": 34148,
       "confidence": 1
     },
     {
       "text": " setengah",
-      "startMs": 30836,
-      "endMs": 31197,
-      "timestampMs": 31017,
+      "startMs": 34402,
+      "endMs": 34910,
+      "timestampMs": 34656,
       "confidence": 1
     },
     {
       "text": " hari.",
-      "startMs": 31197,
-      "endMs": 31436,
-      "timestampMs": 31317,
+      "startMs": 34910,
+      "endMs": 35247,
+      "timestampMs": 35079,
       "confidence": 1,
       "pageBreakAfter": true
     },
     {
       "text": "Fase",
-      "startMs": 31946,
-      "endMs": 32253,
-      "timestampMs": 32100,
+      "startMs": 35247,
+      "endMs": 35526,
+      "timestampMs": 35387,
       "confidence": 1
     },
     {
       "text": " biasa",
-      "startMs": 32253,
-      "endMs": 32621,
-      "timestampMs": 32437,
+      "startMs": 35526,
+      "endMs": 35861,
+      "timestampMs": 35694,
       "confidence": 1
     },
     {
       "text": " ini",
-      "startMs": 32621,
-      "endMs": 32867,
-      "timestampMs": 32744,
+      "startMs": 35861,
+      "endMs": 36084,
+      "timestampMs": 35973,
       "confidence": 1
     },
     {
       "text": " bukan",
-      "startMs": 32867,
-      "endMs": 33235,
-      "timestampMs": 33051,
+      "startMs": 36084,
+      "endMs": 36419,
+      "timestampMs": 36252,
       "confidence": 1
     },
     {
       "text": " disebabkan",
-      "startMs": 33235,
-      "endMs": 33910,
-      "timestampMs": 33573,
+      "startMs": 36419,
+      "endMs": 37033,
+      "timestampMs": 36726,
       "confidence": 1
     },
     {
       "text": " oleh",
-      "startMs": 33910,
-      "endMs": 34217,
-      "timestampMs": 34064,
+      "startMs": 37033,
+      "endMs": 37312,
+      "timestampMs": 37173,
       "confidence": 1
     },
     {
       "text": " bayangan",
-      "startMs": 34217,
-      "endMs": 34770,
-      "timestampMs": 34494,
+      "startMs": 37312,
+      "endMs": 37815,
+      "timestampMs": 37564,
       "confidence": 1,
       "pageBreakAfter": true
     },
     {
       "text": "Bumi.",
-      "startMs": 34770,
-      "endMs": 35139,
-      "timestampMs": 34955,
+      "startMs": 37815,
+      "endMs": 38151,
+      "timestampMs": 37983,
       "confidence": 1,
       "pageBreakAfter": true
     },
     {
       "text": "Kalau",
-      "startMs": 35740,
-      "endMs": 35999,
-      "timestampMs": 35870,
+      "startMs": 38860,
+      "endMs": 39209,
+      "timestampMs": 39035,
       "confidence": 1
     },
     {
       "text": " cahaya",
-      "startMs": 35999,
-      "endMs": 36301,
-      "timestampMs": 36150,
+      "startMs": 39209,
+      "endMs": 39616,
+      "timestampMs": 39413,
       "confidence": 1
     },
     {
       "text": " Bulan",
-      "startMs": 36301,
-      "endMs": 36560,
-      "timestampMs": 36431,
+      "startMs": 39616,
+      "endMs": 39965,
+      "timestampMs": 39791,
       "confidence": 1
     },
     {
       "text": " berasal",
-      "startMs": 36560,
-      "endMs": 36905,
-      "timestampMs": 36733,
+      "startMs": 39965,
+      "endMs": 40431,
+      "timestampMs": 40198,
       "confidence": 1
     },
     {
       "text": " dari",
-      "startMs": 36905,
-      "endMs": 37121,
-      "timestampMs": 37013,
+      "startMs": 40431,
+      "endMs": 40722,
+      "timestampMs": 40577,
       "confidence": 1
     },
     {
       "text": " Matahari,",
-      "startMs": 37121,
-      "endMs": 37551,
-      "timestampMs": 37336,
+      "startMs": 40722,
+      "endMs": 41304,
+      "timestampMs": 41013,
+      "confidence": 1
+    },
+    {
+      "text": " berapa",
+      "startMs": 41304,
+      "endMs": 41711,
+      "timestampMs": 41508,
       "confidence": 1,
       "pageBreakAfter": true
     },
     {
-      "text": "berapa",
-      "startMs": 37760,
-      "endMs": 38155,
-      "timestampMs": 37958,
-      "confidence": 1
-    },
-    {
-      "text": " lama",
-      "startMs": 38155,
-      "endMs": 38437,
-      "timestampMs": 38296,
+      "text": "lama",
+      "startMs": 41711,
+      "endMs": 42002,
+      "timestampMs": 41857,
       "confidence": 1
     },
     {
       "text": " cahaya",
-      "startMs": 38437,
-      "endMs": 38832,
-      "timestampMs": 38635,
+      "startMs": 42002,
+      "endMs": 42409,
+      "timestampMs": 42206,
       "confidence": 1
     },
     {
       "text": " Matahari",
-      "startMs": 38832,
-      "endMs": 39340,
-      "timestampMs": 39086,
+      "startMs": 42409,
+      "endMs": 42933,
+      "timestampMs": 42671,
       "confidence": 1
     },
     {
       "text": " sampai",
-      "startMs": 39340,
-      "endMs": 39735,
-      "timestampMs": 39538,
+      "startMs": 42933,
+      "endMs": 43340,
+      "timestampMs": 43137,
       "confidence": 1
     },
     {
       "text": " ke",
-      "startMs": 39735,
-      "endMs": 39904,
-      "timestampMs": 39820,
+      "startMs": 43340,
+      "endMs": 43515,
+      "timestampMs": 43428,
       "confidence": 1
     },
     {
       "text": " Bumi?",
-      "startMs": 39904,
-      "endMs": 40245,
-      "timestampMs": 40075,
+      "startMs": 43515,
+      "endMs": 43866,
+      "timestampMs": 43691,
       "confidence": 1,
       "pageBreakAfter": true
     }

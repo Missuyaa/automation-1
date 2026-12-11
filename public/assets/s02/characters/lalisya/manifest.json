@@ -1,0 +1,37 @@
+{
+  "character": "lalisya",
+  "displayName": "Lalisya",
+  "ageApprox": 10,
+  "kind": "calibrated-cutout-rig",
+  "rigReady": true,
+  "view": "front",
+  "notes": [
+    "Renamed from starter kit 'girl-blue' to Lalisya for Season 2.",
+    "Uses original transparent PNG parts and expressions from MGS_Season2_CharacterKit.",
+    "Calibrated alpha bounding boxes, pivot points, and joint overlaps in src/s02/rig/lalisyaRigConfig.ts.",
+    "Added vector joint connectors (neck, shoulder caps, pelvis bridge) and eyelid/mouth overlays for gapless animation.",
+    "Lip-sync uses measured WAV audio-energy envelope + mouth shape switching (not phoneme-level viseme alignment)."
+  ],
+  "parts": [
+    { "name": "forearm-left", "file": "parts/forearm-left.png", "width": 361, "height": 325, "alphaBbox": [104, 24, 246, 290] },
+    { "name": "forearm-right", "file": "parts/forearm-right.png", "width": 384, "height": 341, "alphaBbox": [146, 40, 292, 306] },
+    { "name": "hand-point", "file": "parts/hand-point.png", "width": 383, "height": 308, "alphaBbox": [98, 110, 286, 202] },
+    { "name": "hand-wave", "file": "parts/hand-wave.png", "width": 369, "height": 318, "alphaBbox": [126, 40, 276, 238] },
+    { "name": "head-neutral", "file": "parts/head-neutral.png", "width": 328, "height": 318, "alphaBbox": [4, 6, 318, 300] },
+    { "name": "shin-left", "file": "parts/shin-left.png", "width": 384, "height": 327, "alphaBbox": [140, 16, 262, 324] },
+    { "name": "shin-right", "file": "parts/shin-right.png", "width": 384, "height": 326, "alphaBbox": [154, 14, 274, 322] },
+    { "name": "thigh-left", "file": "parts/thigh-left.png", "width": 384, "height": 341, "alphaBbox": [124, 26, 254, 312] },
+    { "name": "thigh-right", "file": "parts/thigh-right.png", "width": 368, "height": 341, "alphaBbox": [128, 22, 258, 312] },
+    { "name": "torso", "file": "parts/torso.png", "width": 383, "height": 321, "alphaBbox": [102, 10, 312, 300] },
+    { "name": "upper-arm-left", "file": "parts/upper-arm-left.png", "width": 383, "height": 332, "alphaBbox": [116, 38, 254, 298] },
+    { "name": "upper-arm-right", "file": "parts/upper-arm-right.png", "width": 369, "height": 333, "alphaBbox": [122, 40, 260, 298] }
+  ],
+  "expressions": [
+    { "name": "confused", "file": "expressions/confused.png", "width": 512, "height": 512, "alphaBbox": [26, 44, 460, 450] },
+    { "name": "happy", "file": "expressions/happy.png", "width": 512, "height": 512, "alphaBbox": [38, 44, 474, 450] },
+    { "name": "neutral", "file": "expressions/neutral.png", "width": 512, "height": 512, "alphaBbox": [52, 44, 486, 450] },
+    { "name": "surprised", "file": "expressions/surprised.png", "width": 512, "height": 512, "alphaBbox": [52, 44, 490, 450] },
+    { "name": "talking", "file": "expressions/talking.png", "width": 512, "height": 512, "alphaBbox": [26, 44, 462, 450] },
+    { "name": "thinking", "file": "expressions/thinking.png", "width": 512, "height": 512, "alphaBbox": [38, 44, 474, 450] }
+  ]
+}

@@ -1,0 +1,124 @@
+{
+  "character": "girl-blue",
+  "kind": "starter-cutout-assets",
+  "rigReady": false,
+  "view": "front",
+  "notes": [
+    "Separate PNGs, alpha preserved; calibrate pivot points and scale.",
+    "Expressions use complete interchangeable heads, not separate eye/mouth layers.",
+    "Add neck/pelvis connectors and side/back rigs as needed.",
+    "Left/right naming follows atlas screen position."
+  ],
+  "parts": [
+    {
+      "name": "forearm-left",
+      "file": "parts/forearm-left.png",
+      "width": 361,
+      "height": 325
+    },
+    {
+      "name": "forearm-right",
+      "file": "parts/forearm-right.png",
+      "width": 384,
+      "height": 341
+    },
+    {
+      "name": "hand-point",
+      "file": "parts/hand-point.png",
+      "width": 383,
+      "height": 308
+    },
+    {
+      "name": "hand-wave",
+      "file": "parts/hand-wave.png",
+      "width": 369,
+      "height": 318
+    },
+    {
+      "name": "head-neutral",
+      "file": "parts/head-neutral.png",
+      "width": 328,
+      "height": 318
+    },
+    {
+      "name": "shin-left",
+      "file": "parts/shin-left.png",
+      "width": 384,
+      "height": 327
+    },
+    {
+      "name": "shin-right",
+      "file": "parts/shin-right.png",
+      "width": 384,
+      "height": 326
+    },
+    {
+      "name": "thigh-left",
+      "file": "parts/thigh-left.png",
+      "width": 384,
+      "height": 341
+    },
+    {
+      "name": "thigh-right",
+      "file": "parts/thigh-right.png",
+      "width": 368,
+      "height": 341
+    },
+    {
+      "name": "torso",
+      "file": "parts/torso.png",
+      "width": 383,
+      "height": 321
+    },
+    {
+      "name": "upper-arm-left",
+      "file": "parts/upper-arm-left.png",
+      "width": 383,
+      "height": 332
+    },
+    {
+      "name": "upper-arm-right",
+      "file": "parts/upper-arm-right.png",
+      "width": 369,
+      "height": 333
+    }
+  ],
+  "expressions": [
+    {
+      "name": "confused",
+      "file": "expressions/confused.png",
+      "width": 512,
+      "height": 512
+    },
+    {
+      "name": "happy",
+      "file": "expressions/happy.png",
+      "width": 512,
+      "height": 512
+    },
+    {
+      "name": "neutral",
+      "file": "expressions/neutral.png",
+      "width": 512,
+      "height": 512
+    },
+    {
+      "name": "surprised",
+      "file": "expressions/surprised.png",
+      "width": 512,
+      "height": 512
+    },
+    {
+      "name": "talking",
+      "file": "expressions/talking.png",
+      "width": 512,
+      "height": 512
+    },
+    {
+      "name": "thinking",
+      "file": "expressions/thinking.png",
+      "width": 512,
+      "height": 512
+    }
+  ]
+}

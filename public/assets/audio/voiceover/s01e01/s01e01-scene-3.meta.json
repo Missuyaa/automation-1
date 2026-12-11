@@ -1,0 +1,13 @@
+{
+  "hash": "9dbd408df2d362686ad03fb59b3d207dc8164482a33cc8cd3198ff102873bb04",
+  "ok": true,
+  "tier": "nina",
+  "model": "arbotts_v2_nina_fp32.onnx",
+  "lang": "id",
+  "speed": 0.97,
+  "sampling_rate": 22050,
+  "duration_sec": 10.552,
+  "latency_ms": 943.4,
+  "out": "C:\\first-video\\public\\assets\\audio\\voiceover\\s01e01\\s01e01-scene-3.wav",
+  "generatedAt": "2026-12-11T06:05:00.288Z"
+}

@@ -1,0 +1,45 @@
+{
+  "season": "s02",
+  "seriesName": "Lalisya dan Kawan-Kawan",
+  "seasonTitle": "Misteri Otak dan Indra",
+  "channel": "Maksudnya Gimana Sih",
+  "sourceKit": "public/assets/MGS_Season2_CharacterKit",
+  "assets": [
+    {
+      "id": "lalisya-cutout-kit",
+      "type": "character-rig",
+      "character": "Lalisya",
+      "localPath": "public/assets/s02/characters/lalisya/",
+      "filesCount": 18,
+      "license": "Original project asset (MGS_Season2_CharacterKit)",
+      "attribution": "Original Season 2 Character Kit — Maksudnya Gimana Sih",
+      "episodeUsage": ["S02-CharacterRigDemo", "S02E01", "S02E02", "S02E03", "S02E04", "S02E05"]
+    },
+    {
+      "id": "supporting-cast-rigs",
+      "type": "vector-cutout-rig",
+      "characters": ["Bimo", "Rara", "Dito"],
+      "referenceSource": "public/assets/MGS_Season2_CharacterKit/references/cast-concept.png",
+      "license": "Original project asset",
+      "attribution": "Based on cast-concept.png — Maksudnya Gimana Sih",
+      "episodeUsage": ["S02-CharacterRigDemo", "S02E01", "S02E02", "S02E03", "S02E04", "S02E05"]
+    },
+    {
+      "id": "s02-environments-props",
+      "type": "illustrated-2d-svg",
+      "locations": ["bedroom", "living-room", "kitchen", "front-yard", "residential-street", "playground", "covered-area"],
+      "license": "Original project asset",
+      "attribution": "Original illustrated 2D environment components — Maksudnya Gimana Sih",
+      "episodeUsage": ["S02E01", "S02E02", "S02E03", "S02E04", "S02E05"]
+    },
+    {
+      "id": "s02-narration-nina",
+      "type": "tts-audio",
+      "provider": "ArboTTS Nina (FP32, Indonesian)",
+      "localPath": "public/assets/audio/voiceover/s02e01..s02e05/",
+      "license": "Local ArboTTS synthesis (disclosure included in YouTube metadata)",
+      "attribution": "Narasi Bahasa Indonesia: ArboTTS Nina",
+      "episodeUsage": ["S02E01", "S02E02", "S02E03", "S02E04", "S02E05"]
+    }
+  ]
+}

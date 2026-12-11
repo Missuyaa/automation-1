@@ -6,10 +6,11 @@ import http from "node:http";
 import path from "node:path";
 import { google } from "googleapis";
 
-// Minimum required YouTube scopes for upload + playlist management + channel verification
+// Minimum required YouTube scopes for upload + caption upload + playlist management + deletion
 const SCOPES = [
   "https://www.googleapis.com/auth/youtube.upload",
   "https://www.googleapis.com/auth/youtube",
+  "https://www.googleapis.com/auth/youtube.force-ssl",
 ];
 
 interface ClientSecrets {
@@ -99,11 +100,16 @@ export async function authorizeInteractive(): Promise<void> {
 
   if (fs.existsSync(tokenPath)) {
     const existing = JSON.parse(fs.readFileSync(tokenPath, "utf-8"));
-    oauth2Client.setCredentials(existing);
-    if (existing.refresh_token) {
+    const scopeStr = String(existing.scope || "");
+    const hasCaptionScope = scopeStr.includes("youtube.force-ssl");
+    if (existing.refresh_token && hasCaptionScope) {
+      oauth2Client.setCredentials(existing);
       const ch = await verifyChannel(oauth2Client);
       console.log(`✅ Existing OAuth token valid for channel: ${ch.title} (${ch.id})`);
       return;
+    }
+    if (!hasCaptionScope) {
+      console.log("🔐 Existing OAuth token lacks caption scope (youtube.force-ssl). Re-authorizing...");
     }
   }
 

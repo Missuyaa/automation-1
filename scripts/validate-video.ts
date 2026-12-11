@@ -4,7 +4,7 @@ import type { EpisodeData } from "../src/types/episode";
 
 const ROOT = process.cwd();
 const EPISODES_DIR = path.join(ROOT, "content", "seasons", "s01");
-const OUTPUT_DIR = path.join(ROOT, "output", "s01");
+const OUTPUT_DIR = path.join(ROOT, "output", "s01-revised");
 const ASSET_MANIFEST_PATH = path.join(ROOT, "public", "assets", "asset-manifest.json");
 
 interface ValidationResult {
@@ -34,11 +34,11 @@ function main() {
     const metaPath = path.join(epDir, `${ep.id}-metadata.json`);
     const factPath = path.join(epDir, `${ep.id}-fact-check.json`);
 
-    // Strictly verify actual narration audio files exist for all scenes
+    // Strictly verify actual Indonesian WAV narration audio files exist for all scenes
     const missingNarration = ep.scenes.filter((s) => {
-      if (!s.audioFile) return true;
+      if (!s.audioFile || !s.audioFile.endsWith(".wav")) return true;
       const abs = path.join(ROOT, "public", s.audioFile);
-      return !fs.existsSync(abs) || fs.statSync(abs).size < 2000;
+      return !fs.existsSync(abs) || fs.statSync(abs).size < 8000;
     });
     const narrationReady = missingNarration.length === 0;
 

@@ -6,7 +6,7 @@ import type { EpisodeData } from "../src/types/episode";
 
 const ROOT = process.cwd();
 const EPISODES_DIR = path.join(ROOT, "content", "seasons", "s01");
-const OUTPUT_DIR = path.join(ROOT, "output", "s01");
+const OUTPUT_DIR = path.join(ROOT, "output", "s01-revised");
 
 function formatSrtTime(ms: number): string {
   const clamped = Math.max(0, Math.round(ms));

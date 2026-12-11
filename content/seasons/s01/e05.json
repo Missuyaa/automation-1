@@ -8,7 +8,7 @@
   "seasonTitle": "Mengungkap Rahasia Alam Semesta",
   "editorialTitle": "Seberapa Kecil Kita di Alam Semesta?",
   "youtubeTitle": "Seberapa Kecil Kita di Alam Semesta? #FaktaSemesta #Shorts",
-  "youtubeDescriptionSummary": "Bumi dan delapan planet hanyalah bagian sangat kecil di dalam Galaksi Bima Sakti yang membentang sekitar 100.000 tahun cahaya lebih. Bahkan Tata Surya kita juga mengorbit pusat galaksi selama ratusan juta tahun.",
+  "youtubeDescriptionSummary": "Bumi bersama tujuh planet lainnya hanyalah bagian sangat kecil di dalam Galaksi Bima Sakti yang membentang sekitar 100.000 tahun cahaya lebih. Bahkan Tata Surya kita juga mengorbit pusat galaksi selama ratusan juta tahun.",
   "tags": [
     "Fakta Semesta",
     "Bima Sakti",
@@ -25,7 +25,7 @@
     "#AlamSemesta",
     "#Shorts"
   ],
-  "durationSec": 43.52,
+  "durationSec": 45.8,
   "fps": 30,
   "width": 1080,
   "height": 1920,
@@ -63,7 +63,7 @@
       "title": "Hook — Zoom Out dari Bumi",
       "type": "hook",
       "startSec": 0,
-      "endSec": 6.03,
+      "endSec": 6.42,
       "voiceOver": "Kalau Bumi terlihat begitu besar, bayangkan betapa kecilnya planet kita dibandingkan dengan galaksi.",
       "voiceOverEn": "If Earth looks huge to us, imagine how tiny our planet is compared to an entire galaxy.",
       "phrases": [
@@ -90,14 +90,14 @@
           "volume": 0.4
         }
       ],
-      "audioFile": "assets/audio/voiceover/s01e05/s01e05-scene-1.mp3"
+      "audioFile": "assets/audio/voiceover/s01e05/s01e05-scene-1.wav"
     },
     {
       "id": "s01e05-scene-2",
       "title": "Solar System — Satu dari Miliaran Bintang",
       "type": "explanation",
-      "startSec": 6.03,
-      "endSec": 14.8,
+      "startSec": 6.42,
+      "endSec": 16.29,
       "voiceOver": "Bumi mengelilingi Matahari bersama tujuh planet lainnya. Namun, Matahari hanyalah satu dari sangat banyak bintang yang berada di galaksi Bima Sakti.",
       "voiceOverEn": "Earth orbits the Sun alongside seven other planets. Yet the Sun is just one of countless stars inside the Milky Way galaxy.",
       "phrases": [
@@ -124,14 +124,14 @@
           "volume": 0.45
         }
       ],
-      "audioFile": "assets/audio/voiceover/s01e05/s01e05-scene-2.mp3"
+      "audioFile": "assets/audio/voiceover/s01e05/s01e05-scene-2.wav"
     },
     {
       "id": "s01e05-scene-3",
       "title": "Milky Way — 100.000 Tahun Cahaya",
       "type": "demonstration",
-      "startSec": 14.8,
-      "endSec": 25.15,
+      "startSec": 16.29,
+      "endSec": 27.04,
       "voiceOver": "Cakram Bima Sakti membentang sekitar seratus ribu tahun cahaya atau lebih. Tahun cahaya bukan satuan waktu, melainkan jarak yang ditempuh cahaya selama satu tahun.",
       "voiceOverEn": "The Milky Way disk spans roughly one hundred thousand light-years or more. A light-year is not a unit of time, but the distance light travels in one year.",
       "phrases": [
@@ -163,14 +163,14 @@
           "volume": 0.5
         }
       ],
-      "audioFile": "assets/audio/voiceover/s01e05/s01e05-scene-3.mp3"
+      "audioFile": "assets/audio/voiceover/s01e05/s01e05-scene-3.wav"
     },
     {
       "id": "s01e05-scene-4",
       "title": "Another Orbit — Mengorbit Pusat Galaksi",
       "type": "answer",
-      "startSec": 25.15,
-      "endSec": 35.6,
+      "startSec": 27.04,
+      "endSec": 37.21,
       "voiceOver": "Ternyata, bukan hanya Bumi yang mengorbit Matahari. Tata surya kita juga mengelilingi pusat galaksi, dan satu putarannya membutuhkan ratusan juta tahun.",
       "voiceOverEn": "It turns out Earth isn't the only thing in orbit. Our entire solar system orbits the galactic center, taking hundreds of millions of years for a single revolution.",
       "phrases": [
@@ -201,14 +201,14 @@
           "volume": 0.45
         }
       ],
-      "audioFile": "assets/audio/voiceover/s01e05/s01e05-scene-4.mp3"
+      "audioFile": "assets/audio/voiceover/s01e05/s01e05-scene-4.wav"
     },
     {
       "id": "s01e05-scene-5",
       "title": "Season Finale — Fakta Semesta S01",
       "type": "finale",
-      "startSec": 35.6,
-      "endSec": 43.22,
+      "startSec": 37.21,
+      "endSec": 45.5,
       "voiceOver": "Dan Bima Sakti hanyalah satu dari begitu banyak galaksi di alam semesta. Perjalanan kita baru saja dimulai.",
       "voiceOverEn": "And the Milky Way is just one of countless galaxies across the universe. Our journey has only just begun.",
       "phrases": [
@@ -235,7 +235,7 @@
           "volume": 0.55
         }
       ],
-      "audioFile": "assets/audio/voiceover/s01e05/s01e05-scene-5.mp3"
+      "audioFile": "assets/audio/voiceover/s01e05/s01e05-scene-5.wav"
     }
   ],
   "thumbnailSceneIndex": 2,
@@ -243,668 +243,688 @@
   "captions": [
     {
       "text": "Kalau",
-      "startMs": 0,
-      "endMs": 272,
-      "timestampMs": 136,
+      "startMs": 80,
+      "endMs": 420,
+      "timestampMs": 250,
       "confidence": 1
     },
     {
       "text": " Bumi",
-      "startMs": 272,
-      "endMs": 499,
-      "timestampMs": 386,
+      "startMs": 420,
+      "endMs": 703,
+      "timestampMs": 562,
       "confidence": 1
     },
     {
       "text": " terlihat",
-      "startMs": 499,
-      "endMs": 908,
-      "timestampMs": 704,
+      "startMs": 703,
+      "endMs": 1212,
+      "timestampMs": 958,
       "confidence": 1
     },
     {
       "text": " begitu",
-      "startMs": 908,
-      "endMs": 1226,
-      "timestampMs": 1067,
+      "startMs": 1212,
+      "endMs": 1608,
+      "timestampMs": 1410,
       "confidence": 1
     },
     {
       "text": " besar,",
-      "startMs": 1226,
-      "endMs": 1544,
-      "timestampMs": 1385,
-      "confidence": 1,
-      "pageBreakAfter": true
+      "startMs": 1608,
+      "endMs": 2004,
+      "timestampMs": 1806,
+      "confidence": 1
     },
     {
-      "text": "bayangkan",
-      "startMs": 1602,
-      "endMs": 2174,
-      "timestampMs": 1888,
+      "text": " bayangkan",
+      "startMs": 2004,
+      "endMs": 2570,
+      "timestampMs": 2287,
       "confidence": 1
     },
     {
       "text": " betapa",
-      "startMs": 2174,
-      "endMs": 2574,
-      "timestampMs": 2374,
-      "confidence": 1
-    },
-    {
-      "text": " kecilnya",
-      "startMs": 2574,
-      "endMs": 3089,
-      "timestampMs": 2832,
-      "confidence": 1
-    },
-    {
-      "text": " planet",
-      "startMs": 3089,
-      "endMs": 3489,
-      "timestampMs": 3289,
-      "confidence": 1
-    },
-    {
-      "text": " kita",
-      "startMs": 3489,
-      "endMs": 3775,
-      "timestampMs": 3632,
-      "confidence": 1
-    },
-    {
-      "text": " dibandingkan",
-      "startMs": 3775,
-      "endMs": 4518,
-      "timestampMs": 4147,
-      "confidence": 1
-    },
-    {
-      "text": " dengan",
-      "startMs": 4518,
-      "endMs": 4918,
-      "timestampMs": 4718,
+      "startMs": 2570,
+      "endMs": 2966,
+      "timestampMs": 2768,
       "confidence": 1,
       "pageBreakAfter": true
     },
     {
-      "text": "galaksi.",
-      "startMs": 4918,
-      "endMs": 5433,
-      "timestampMs": 5176,
+      "text": "kecilnya",
+      "startMs": 2966,
+      "endMs": 3475,
+      "timestampMs": 3221,
+      "confidence": 1
+    },
+    {
+      "text": " planet",
+      "startMs": 3475,
+      "endMs": 3871,
+      "timestampMs": 3673,
+      "confidence": 1
+    },
+    {
+      "text": " kita",
+      "startMs": 3871,
+      "endMs": 4154,
+      "timestampMs": 4013,
+      "confidence": 1
+    },
+    {
+      "text": " dibandingkan",
+      "startMs": 4154,
+      "endMs": 4890,
+      "timestampMs": 4522,
+      "confidence": 1
+    },
+    {
+      "text": " dengan",
+      "startMs": 4890,
+      "endMs": 5286,
+      "timestampMs": 5088,
+      "confidence": 1
+    },
+    {
+      "text": " galaksi.",
+      "startMs": 5286,
+      "endMs": 5795,
+      "timestampMs": 5541,
       "confidence": 1,
       "pageBreakAfter": true
     },
     {
       "text": "Bumi",
-      "startMs": 6030,
-      "endMs": 6332,
-      "timestampMs": 6181,
+      "startMs": 6500,
+      "endMs": 6806,
+      "timestampMs": 6653,
       "confidence": 1
     },
     {
       "text": " mengelilingi",
-      "startMs": 6332,
-      "endMs": 7118,
-      "timestampMs": 6725,
+      "startMs": 6806,
+      "endMs": 7602,
+      "timestampMs": 7204,
       "confidence": 1
     },
     {
       "text": " Matahari",
-      "startMs": 7118,
-      "endMs": 7662,
-      "timestampMs": 7390,
+      "startMs": 7602,
+      "endMs": 8153,
+      "timestampMs": 7878,
       "confidence": 1
     },
     {
       "text": " bersama",
-      "startMs": 7662,
-      "endMs": 8146,
-      "timestampMs": 7904,
+      "startMs": 8153,
+      "endMs": 8643,
+      "timestampMs": 8398,
       "confidence": 1
     },
     {
       "text": " tujuh",
-      "startMs": 8146,
-      "endMs": 8509,
-      "timestampMs": 8328,
+      "startMs": 8643,
+      "endMs": 9010,
+      "timestampMs": 8827,
       "confidence": 1
     },
     {
       "text": " planet",
-      "startMs": 8509,
-      "endMs": 8932,
-      "timestampMs": 8721,
+      "startMs": 9010,
+      "endMs": 9439,
+      "timestampMs": 9225,
       "confidence": 1
     },
     {
       "text": " lainnya.",
-      "startMs": 8932,
-      "endMs": 9478,
-      "timestampMs": 9205,
+      "startMs": 9439,
+      "endMs": 9990,
+      "timestampMs": 9715,
       "confidence": 1,
       "pageBreakAfter": true
     },
     {
       "text": "Namun,",
-      "startMs": 9803,
-      "endMs": 10188,
-      "timestampMs": 9996,
+      "startMs": 9990,
+      "endMs": 10421,
+      "timestampMs": 10206,
       "confidence": 1
     },
     {
       "text": " Matahari",
-      "startMs": 10188,
-      "endMs": 10683,
-      "timestampMs": 10436,
+      "startMs": 10421,
+      "endMs": 10976,
+      "timestampMs": 10699,
       "confidence": 1
     },
     {
       "text": " hanyalah",
-      "startMs": 10683,
-      "endMs": 11178,
-      "timestampMs": 10931,
+      "startMs": 10976,
+      "endMs": 11531,
+      "timestampMs": 11254,
       "confidence": 1
     },
     {
       "text": " satu",
-      "startMs": 11178,
-      "endMs": 11453,
-      "timestampMs": 11316,
+      "startMs": 11531,
+      "endMs": 11839,
+      "timestampMs": 11685,
       "confidence": 1
     },
     {
       "text": " dari",
-      "startMs": 11453,
-      "endMs": 11728,
-      "timestampMs": 11591,
+      "startMs": 11839,
+      "endMs": 12147,
+      "timestampMs": 11993,
       "confidence": 1
     },
     {
       "text": " sangat",
-      "startMs": 11728,
-      "endMs": 12113,
-      "timestampMs": 11921,
+      "startMs": 12147,
+      "endMs": 12578,
+      "timestampMs": 12363,
       "confidence": 1
     },
     {
       "text": " banyak",
-      "startMs": 12113,
-      "endMs": 12498,
-      "timestampMs": 12306,
+      "startMs": 12578,
+      "endMs": 13009,
+      "timestampMs": 12794,
       "confidence": 1,
       "pageBreakAfter": true
     },
     {
       "text": "bintang",
-      "startMs": 12498,
-      "endMs": 12938,
-      "timestampMs": 12718,
+      "startMs": 13009,
+      "endMs": 13502,
+      "timestampMs": 13256,
+      "confidence": 1
+    },
+    {
+      "text": " yang",
+      "startMs": 13502,
+      "endMs": 13810,
+      "timestampMs": 13656,
+      "confidence": 1
+    },
+    {
+      "text": " berada",
+      "startMs": 13810,
+      "endMs": 14241,
+      "timestampMs": 14026,
       "confidence": 1
     },
     {
       "text": " di",
-      "startMs": 12938,
-      "endMs": 13103,
-      "timestampMs": 13021,
+      "startMs": 14241,
+      "endMs": 14426,
+      "timestampMs": 14334,
       "confidence": 1
     },
     {
       "text": " galaksi",
-      "startMs": 13103,
-      "endMs": 13543,
-      "timestampMs": 13323,
+      "startMs": 14426,
+      "endMs": 14919,
+      "timestampMs": 14673,
       "confidence": 1
     },
     {
       "text": " Bima",
-      "startMs": 13543,
-      "endMs": 13818,
-      "timestampMs": 13681,
+      "startMs": 14919,
+      "endMs": 15227,
+      "timestampMs": 15073,
       "confidence": 1
     },
     {
       "text": " Sakti.",
-      "startMs": 13818,
-      "endMs": 14203,
-      "timestampMs": 14011,
+      "startMs": 15227,
+      "endMs": 15661,
+      "timestampMs": 15444,
       "confidence": 1,
       "pageBreakAfter": true
     },
     {
       "text": "Cakram",
-      "startMs": 14800,
-      "endMs": 15249,
-      "timestampMs": 15025,
+      "startMs": 16370,
+      "endMs": 16798,
+      "timestampMs": 16584,
       "confidence": 1
     },
     {
       "text": " Bima",
-      "startMs": 15249,
-      "endMs": 15570,
-      "timestampMs": 15410,
+      "startMs": 16798,
+      "endMs": 17104,
+      "timestampMs": 16951,
       "confidence": 1
     },
     {
       "text": " Sakti",
-      "startMs": 15570,
-      "endMs": 15955,
-      "timestampMs": 15763,
+      "startMs": 17104,
+      "endMs": 17471,
+      "timestampMs": 17288,
       "confidence": 1
     },
     {
       "text": " membentang",
-      "startMs": 15955,
-      "endMs": 16661,
-      "timestampMs": 16308,
+      "startMs": 17471,
+      "endMs": 18144,
+      "timestampMs": 17808,
       "confidence": 1
     },
     {
       "text": " sekitar",
-      "startMs": 16661,
-      "endMs": 17174,
-      "timestampMs": 16918,
+      "startMs": 18144,
+      "endMs": 18633,
+      "timestampMs": 18389,
       "confidence": 1
     },
     {
-      "text": " 100.000",
-      "startMs": 17174,
-      "endMs": 17687,
-      "timestampMs": 17431,
+      "text": " seratus",
+      "startMs": 18633,
+      "endMs": 19122,
+      "timestampMs": 18878,
       "confidence": 1
     },
     {
-      "text": " tahun",
-      "startMs": 17687,
-      "endMs": 18072,
-      "timestampMs": 17880,
+      "text": " ribu",
+      "startMs": 19122,
+      "endMs": 19428,
+      "timestampMs": 19275,
       "confidence": 1,
       "pageBreakAfter": true
     },
     {
-      "text": "cahaya",
-      "startMs": 18072,
-      "endMs": 18521,
-      "timestampMs": 18297,
+      "text": "tahun",
+      "startMs": 19428,
+      "endMs": 19795,
+      "timestampMs": 19612,
+      "confidence": 1
+    },
+    {
+      "text": " cahaya",
+      "startMs": 19795,
+      "endMs": 20223,
+      "timestampMs": 20009,
       "confidence": 1
     },
     {
       "text": " atau",
-      "startMs": 18521,
-      "endMs": 18842,
-      "timestampMs": 18682,
+      "startMs": 20223,
+      "endMs": 20529,
+      "timestampMs": 20376,
       "confidence": 1
     },
     {
       "text": " lebih.",
-      "startMs": 18842,
-      "endMs": 19293,
-      "timestampMs": 19068,
+      "startMs": 20529,
+      "endMs": 20958,
+      "timestampMs": 20744,
       "confidence": 1,
       "pageBreakAfter": true
     },
     {
       "text": "Tahun",
-      "startMs": 19804,
-      "endMs": 20124,
-      "timestampMs": 19964,
+      "startMs": 20958,
+      "endMs": 21326,
+      "timestampMs": 21142,
       "confidence": 1
     },
     {
       "text": " cahaya",
-      "startMs": 20124,
-      "endMs": 20497,
-      "timestampMs": 20311,
+      "startMs": 21326,
+      "endMs": 21755,
+      "timestampMs": 21541,
       "confidence": 1
     },
     {
       "text": " bukan",
-      "startMs": 20497,
-      "endMs": 20817,
-      "timestampMs": 20657,
+      "startMs": 21755,
+      "endMs": 22123,
+      "timestampMs": 21939,
       "confidence": 1
     },
     {
       "text": " satuan",
-      "startMs": 20817,
-      "endMs": 21190,
-      "timestampMs": 21004,
+      "startMs": 22123,
+      "endMs": 22552,
+      "timestampMs": 22338,
       "confidence": 1
     },
     {
       "text": " waktu,",
-      "startMs": 21190,
-      "endMs": 21563,
-      "timestampMs": 21377,
+      "startMs": 22552,
+      "endMs": 22981,
+      "timestampMs": 22767,
       "confidence": 1
     },
     {
       "text": " melainkan",
-      "startMs": 21563,
-      "endMs": 22096,
-      "timestampMs": 21830,
+      "startMs": 22981,
+      "endMs": 23594,
+      "timestampMs": 23288,
       "confidence": 1
     },
     {
       "text": " jarak",
-      "startMs": 22096,
-      "endMs": 22416,
-      "timestampMs": 22256,
+      "startMs": 23594,
+      "endMs": 23962,
+      "timestampMs": 23778,
       "confidence": 1,
       "pageBreakAfter": true
     },
     {
       "text": "yang",
-      "startMs": 22416,
-      "endMs": 22683,
-      "timestampMs": 22550,
+      "startMs": 23962,
+      "endMs": 24268,
+      "timestampMs": 24115,
       "confidence": 1
     },
     {
       "text": " ditempuh",
-      "startMs": 22683,
-      "endMs": 23163,
-      "timestampMs": 22923,
+      "startMs": 24268,
+      "endMs": 24820,
+      "timestampMs": 24544,
       "confidence": 1
     },
     {
       "text": " cahaya",
-      "startMs": 23163,
-      "endMs": 23536,
-      "timestampMs": 23350,
+      "startMs": 24820,
+      "endMs": 25249,
+      "timestampMs": 25035,
       "confidence": 1
     },
     {
       "text": " selama",
-      "startMs": 23536,
-      "endMs": 23909,
-      "timestampMs": 23723,
+      "startMs": 25249,
+      "endMs": 25678,
+      "timestampMs": 25464,
       "confidence": 1
     },
     {
       "text": " satu",
-      "startMs": 23909,
-      "endMs": 24176,
-      "timestampMs": 24043,
+      "startMs": 25678,
+      "endMs": 25984,
+      "timestampMs": 25831,
       "confidence": 1
     },
     {
       "text": " tahun.",
-      "startMs": 24176,
-      "endMs": 24552,
-      "timestampMs": 24364,
+      "startMs": 25984,
+      "endMs": 26413,
+      "timestampMs": 26199,
       "confidence": 1,
       "pageBreakAfter": true
     },
     {
       "text": "Ternyata,",
-      "startMs": 25150,
-      "endMs": 25641,
-      "timestampMs": 25396,
+      "startMs": 27120,
+      "endMs": 27735,
+      "timestampMs": 27428,
       "confidence": 1
     },
     {
       "text": " bukan",
-      "startMs": 25641,
-      "endMs": 25936,
-      "timestampMs": 25789,
+      "startMs": 27735,
+      "endMs": 28104,
+      "timestampMs": 27920,
       "confidence": 1
     },
     {
       "text": " hanya",
-      "startMs": 25936,
-      "endMs": 26231,
-      "timestampMs": 26084,
+      "startMs": 28104,
+      "endMs": 28473,
+      "timestampMs": 28289,
       "confidence": 1
     },
     {
       "text": " Bumi",
-      "startMs": 26231,
-      "endMs": 26477,
-      "timestampMs": 26354,
+      "startMs": 28473,
+      "endMs": 28780,
+      "timestampMs": 28627,
       "confidence": 1
     },
     {
       "text": " yang",
-      "startMs": 26477,
-      "endMs": 26723,
-      "timestampMs": 26600,
+      "startMs": 28780,
+      "endMs": 29087,
+      "timestampMs": 28934,
       "confidence": 1
     },
     {
       "text": " mengorbit",
-      "startMs": 26723,
-      "endMs": 27214,
-      "timestampMs": 26969,
+      "startMs": 29087,
+      "endMs": 29702,
+      "timestampMs": 29395,
       "confidence": 1
     },
     {
       "text": " Matahari.",
-      "startMs": 27214,
-      "endMs": 27704,
-      "timestampMs": 27459,
+      "startMs": 29702,
+      "endMs": 30316,
+      "timestampMs": 30009,
       "confidence": 1,
       "pageBreakAfter": true
     },
     {
       "text": "Tata",
-      "startMs": 28087,
-      "endMs": 28432,
-      "timestampMs": 28260,
+      "startMs": 30316,
+      "endMs": 30626,
+      "timestampMs": 30471,
       "confidence": 1
     },
     {
       "text": " surya",
-      "startMs": 28432,
-      "endMs": 28846,
-      "timestampMs": 28639,
+      "startMs": 30626,
+      "endMs": 30998,
+      "timestampMs": 30812,
       "confidence": 1
     },
     {
       "text": " kita",
-      "startMs": 28846,
-      "endMs": 29191,
-      "timestampMs": 29019,
+      "startMs": 30998,
+      "endMs": 31308,
+      "timestampMs": 31153,
       "confidence": 1
     },
     {
       "text": " juga",
-      "startMs": 29191,
-      "endMs": 29536,
-      "timestampMs": 29364,
+      "startMs": 31308,
+      "endMs": 31618,
+      "timestampMs": 31463,
       "confidence": 1
     },
     {
       "text": " mengelilingi",
-      "startMs": 29536,
-      "endMs": 30434,
-      "timestampMs": 29985,
+      "startMs": 31618,
+      "endMs": 32425,
+      "timestampMs": 32022,
       "confidence": 1
     },
     {
       "text": " pusat",
-      "startMs": 30434,
-      "endMs": 30848,
-      "timestampMs": 30641,
+      "startMs": 32425,
+      "endMs": 32797,
+      "timestampMs": 32611,
       "confidence": 1
     },
     {
       "text": " galaksi,",
-      "startMs": 30848,
-      "endMs": 31470,
-      "timestampMs": 31159,
+      "startMs": 32797,
+      "endMs": 33355,
+      "timestampMs": 33076,
       "confidence": 1,
       "pageBreakAfter": true
     },
     {
-      "text": "membutuhkan",
-      "startMs": 31470,
-      "endMs": 32299,
-      "timestampMs": 31885,
-      "confidence": 1
-    },
-    {
-      "text": " ratusan",
-      "startMs": 32299,
-      "endMs": 32852,
-      "timestampMs": 32576,
-      "confidence": 1
-    },
-    {
-      "text": " juta",
-      "startMs": 32852,
-      "endMs": 33197,
-      "timestampMs": 33025,
-      "confidence": 1
-    },
-    {
-      "text": " tahun",
-      "startMs": 33197,
-      "endMs": 33611,
-      "timestampMs": 33404,
-      "confidence": 1
-    },
-    {
-      "text": " untuk",
-      "startMs": 33611,
-      "endMs": 34025,
-      "timestampMs": 33818,
+      "text": "dan",
+      "startMs": 33355,
+      "endMs": 33603,
+      "timestampMs": 33479,
       "confidence": 1
     },
     {
       "text": " satu",
-      "startMs": 34025,
-      "endMs": 34370,
-      "timestampMs": 34198,
+      "startMs": 33603,
+      "endMs": 33913,
+      "timestampMs": 33758,
       "confidence": 1
     },
     {
-      "text": " putaran.",
-      "startMs": 34370,
-      "endMs": 34995,
-      "timestampMs": 34683,
+      "text": " putarannya",
+      "startMs": 33913,
+      "endMs": 34596,
+      "timestampMs": 34255,
+      "confidence": 1
+    },
+    {
+      "text": " membutuhkan",
+      "startMs": 34596,
+      "endMs": 35341,
+      "timestampMs": 34969,
+      "confidence": 1
+    },
+    {
+      "text": " ratusan",
+      "startMs": 35341,
+      "endMs": 35837,
+      "timestampMs": 35589,
+      "confidence": 1
+    },
+    {
+      "text": " juta",
+      "startMs": 35837,
+      "endMs": 36147,
+      "timestampMs": 35992,
+      "confidence": 1
+    },
+    {
+      "text": " tahun.",
+      "startMs": 36147,
+      "endMs": 36583,
+      "timestampMs": 36365,
       "confidence": 1,
       "pageBreakAfter": true
     },
     {
       "text": "Dan",
-      "startMs": 35600,
-      "endMs": 35815,
-      "timestampMs": 35708,
+      "startMs": 37290,
+      "endMs": 37548,
+      "timestampMs": 37419,
       "confidence": 1
     },
     {
       "text": " Bima",
-      "startMs": 35815,
-      "endMs": 36084,
-      "timestampMs": 35950,
+      "startMs": 37548,
+      "endMs": 37871,
+      "timestampMs": 37710,
       "confidence": 1
     },
     {
       "text": " Sakti",
-      "startMs": 36084,
-      "endMs": 36407,
-      "timestampMs": 36246,
+      "startMs": 37871,
+      "endMs": 38258,
+      "timestampMs": 38065,
       "confidence": 1
     },
     {
       "text": " hanyalah",
-      "startMs": 36407,
-      "endMs": 36891,
-      "timestampMs": 36649,
+      "startMs": 38258,
+      "endMs": 38839,
+      "timestampMs": 38549,
       "confidence": 1
     },
     {
       "text": " satu",
-      "startMs": 36891,
-      "endMs": 37160,
-      "timestampMs": 37026,
+      "startMs": 38839,
+      "endMs": 39162,
+      "timestampMs": 39001,
       "confidence": 1
     },
     {
       "text": " dari",
-      "startMs": 37160,
-      "endMs": 37429,
-      "timestampMs": 37295,
+      "startMs": 39162,
+      "endMs": 39485,
+      "timestampMs": 39324,
       "confidence": 1
     },
     {
       "text": " begitu",
-      "startMs": 37429,
-      "endMs": 37805,
-      "timestampMs": 37617,
+      "startMs": 39485,
+      "endMs": 39937,
+      "timestampMs": 39711,
       "confidence": 1,
       "pageBreakAfter": true
     },
     {
       "text": "banyak",
-      "startMs": 37805,
-      "endMs": 38181,
-      "timestampMs": 37993,
+      "startMs": 39937,
+      "endMs": 40389,
+      "timestampMs": 40163,
       "confidence": 1
     },
     {
       "text": " galaksi",
-      "startMs": 38181,
-      "endMs": 38611,
-      "timestampMs": 38396,
+      "startMs": 40389,
+      "endMs": 40905,
+      "timestampMs": 40647,
       "confidence": 1
     },
     {
       "text": " di",
-      "startMs": 38611,
-      "endMs": 38772,
-      "timestampMs": 38692,
+      "startMs": 40905,
+      "endMs": 41099,
+      "timestampMs": 41002,
       "confidence": 1
     },
     {
       "text": " alam",
-      "startMs": 38772,
-      "endMs": 39041,
-      "timestampMs": 38907,
+      "startMs": 41099,
+      "endMs": 41422,
+      "timestampMs": 41261,
       "confidence": 1
     },
     {
       "text": " semesta.",
-      "startMs": 39041,
-      "endMs": 39524,
-      "timestampMs": 39283,
+      "startMs": 41422,
+      "endMs": 41999,
+      "timestampMs": 41711,
       "confidence": 1,
       "pageBreakAfter": true
     },
     {
       "text": "Perjalanan",
-      "startMs": 39849,
-      "endMs": 40469,
-      "timestampMs": 40159,
+      "startMs": 41999,
+      "endMs": 42698,
+      "timestampMs": 42349,
       "confidence": 1
     },
     {
       "text": " kita",
-      "startMs": 40469,
-      "endMs": 40751,
-      "timestampMs": 40610,
+      "startMs": 42698,
+      "endMs": 43016,
+      "timestampMs": 42857,
       "confidence": 1
     },
     {
       "text": " baru",
-      "startMs": 40751,
-      "endMs": 41033,
-      "timestampMs": 40892,
+      "startMs": 43016,
+      "endMs": 43334,
+      "timestampMs": 43175,
       "confidence": 1
     },
     {
       "text": " saja",
-      "startMs": 41033,
-      "endMs": 41315,
-      "timestampMs": 41174,
+      "startMs": 43334,
+      "endMs": 43652,
+      "timestampMs": 43493,
       "confidence": 1
     },
     {
       "text": " dimulai.",
-      "startMs": 41315,
-      "endMs": 41823,
-      "timestampMs": 41569,
+      "startMs": 43652,
+      "endMs": 44222,
+      "timestampMs": 43937,
       "confidence": 1,
       "pageBreakAfter": true
     }

@@ -54,12 +54,13 @@ function main() {
 
   const pipeline: Array<{ name: string; cmd: string; skip?: boolean }> = [
     { name: "2. Prepare Missing Assets", cmd: "npm run assets:prepare" },
-    { name: "3-4. Generate Narration & Speech Timestamps", cmd: "npm run voice:generate" },
-    { name: "5. Synchronize Subtitles", cmd: "npm run captions:generate" },
-    { name: "6-7. Render Outdated/Missing Videos", cmd: "npm run render:s01" },
-    { name: "8. Validate All Outputs (QA)", cmd: "npm run validate:s01" },
+    { name: "3. Verify/Setup Local ArboTTS Nina", cmd: "npm run tts:setup" },
+    { name: "4. Generate Indonesian Narration & Timestamps", cmd: "npm run voice:generate" },
+    { name: "5. Synchronize Indonesian Subtitles", cmd: "npm run captions:generate" },
+    { name: "6-7. Render Revised Indonesian Videos", cmd: "npm run render:s01" },
+    { name: "8. Validate All Outputs (QA)", cmd: "npm run qa:s01" },
     { name: "9. Verify YouTube OAuth", cmd: "npm run youtube:auth", skip: localOnly },
-    { name: "10-11. Upload Validated Videos Privately & Update Playlist", cmd: "npm run upload:s01", skip: localOnly },
+    { name: "10. Update YouTube Descriptions", cmd: "npm run youtube:metadata:s01", skip: localOnly },
   ];
 
   for (const step of pipeline) {

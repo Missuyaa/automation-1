@@ -1,0 +1,13 @@
+{
+  "hash": "4ec21c55548abc3de4865670cc87adf67df4ea8ae4ff2f9788e7eb9f32aad5b6",
+  "ok": true,
+  "tier": "nina",
+  "model": "arbotts_v2_nina_fp32.onnx",
+  "lang": "id",
+  "speed": 0.97,
+  "sampling_rate": 22050,
+  "duration_sec": 6.999,
+  "latency_ms": 760.1,
+  "out": "C:\\first-video\\public\\assets\\audio\\voiceover\\s02e05\\s02e05-s1.wav",
+  "generatedAt": "2026-12-11T07:43:12.244Z"
+}

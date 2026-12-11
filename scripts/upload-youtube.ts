@@ -7,7 +7,7 @@ import { createOAuthClient, getTokenPath, verifyChannel } from "./youtube-auth";
 
 const ROOT = process.cwd();
 const EPISODES_DIR = path.join(ROOT, "content", "seasons", "s01");
-const OUTPUT_DIR = path.join(ROOT, "output", "s01");
+const OUTPUT_DIR = path.join(ROOT, "output", "s01-revised");
 const HISTORY_PATH = path.join(ROOT, "credentials", "upload-history.json");
 
 interface UploadHistoryEntry {
@@ -87,9 +87,9 @@ function hasValidNarration(epNumber: number): boolean {
   if (!fs.existsSync(epPath)) return false;
   const ep = JSON.parse(fs.readFileSync(epPath, "utf-8")) as EpisodeData;
   return ep.scenes.every((s) => {
-    if (!s.audioFile) return false;
+    if (!s.audioFile || !s.audioFile.endsWith(".wav")) return false;
     const abs = path.join(ROOT, "public", s.audioFile);
-    return fs.existsSync(abs) && fs.statSync(abs).size > 2000;
+    return fs.existsSync(abs) && fs.statSync(abs).size > 8000;
   });
 }
 
