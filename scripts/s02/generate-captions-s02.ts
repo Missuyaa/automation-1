@@ -1,7 +1,7 @@
 import type { Caption } from "@remotion/captions";
 import fs from "node:fs";
 import path from "node:path";
-import type { S02EpisodeData } from "../../src/s02/types";
+import type { S02EpisodeData } from "../../src/shared/types/episode";
 
 const ROOT = process.cwd();
 const EPISODES_DIR = path.join(ROOT, "content", "seasons", "s02");

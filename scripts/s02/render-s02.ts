@@ -2,11 +2,12 @@ import "dotenv/config";
 import { execSync } from "node:child_process";
 import fs from "node:fs";
 import path from "node:path";
-import type { S02EpisodeData } from "../../src/s02/types";
+import type { S02EpisodeData } from "../../src/shared/types/episode";
 
 const ROOT = process.cwd();
 const EPISODES_DIR = path.join(ROOT, "content", "seasons", "s02");
 const OUTPUT_DIR = path.join(ROOT, "output", "s02");
+const VIDEOS_OUT_DIR = path.join(ROOT, "output", "videos", "s02");
 
 function buildCleanYouTubeDescription(ep: S02EpisodeData): string {
   const lines = [
@@ -100,8 +101,10 @@ function main() {
 
     const epDir = path.join(OUTPUT_DIR, `e0${ep.episodeNumber}`);
     fs.mkdirSync(epDir, { recursive: true });
+    fs.mkdirSync(VIDEOS_OUT_DIR, { recursive: true });
 
     const videoPath = path.join(epDir, ep.outputFilename);
+    const cleanVideoPath = path.join(VIDEOS_OUT_DIR, ep.outputFilename);
     const thumbPath = path.join(epDir, `${ep.id}-thumbnail.png`);
 
     const videoReady = fs.existsSync(videoPath) && fs.statSync(videoPath).size > 50000;
@@ -145,11 +148,12 @@ function main() {
       execSync(stillCmd, { stdio: "inherit" });
     }
 
-    writeMetadataAndFactCheck(ep, epDir, videoPath, thumbPath);
+    fs.copyFileSync(videoPath, cleanVideoPath);
+    writeMetadataAndFactCheck(ep, epDir, cleanVideoPath, thumbPath);
     playlistItems.push({
       episodeId: ep.id,
       title: ep.youtubeTitle,
-      videoFile: path.relative(ROOT, videoPath).replace(/\\/g, "/"),
+      videoFile: path.relative(ROOT, cleanVideoPath).replace(/\\/g, "/"),
       srtFile: path.relative(ROOT, path.join(epDir, `${ep.id}.srt`)).replace(/\\/g, "/"),
       thumbnailFile: path.relative(ROOT, thumbPath).replace(/\\/g, "/"),
     });

@@ -1,0 +1,614 @@
+{
+  "id": "S03E02",
+  "season": "s03",
+  "episodeNumber": 2,
+  "slug": "kenapa-minyak-susah-dibersihkan-pakai-air",
+  "outputFilename": "S03E02-Kenapa-Minyak-Susah-Dibersihkan-Pakai-Air.mp4",
+  "seriesName": "Lalisya dan Kawan-Kawan",
+  "seasonTitle": "Misteri di Balik Keseharian",
+  "editorialTitle": "Kenapa Minyak Susah Dibersihkan Pakai Air?",
+  "youtubeTitle": "Kenapa Minyak Susah Dibersihkan Pakai Air? | Lalisya dan Kawan-Kawan",
+  "youtubeDescriptionSummary": "Piring Bimo tetap licin meski dibilas air berkali-kali! Lalisya menjelaskan cara kerja molekul surfaktan pada sabun cuci piring.",
+  "tags": [
+    "surfaktan",
+    "sabun",
+    "minyak dan air",
+    "kimia sehari-hari",
+    "lalisya"
+  ],
+  "hashtags": [
+    "#MaksudnyaGimanaSih",
+    "#LalisyaDanKawanKawan",
+    "#SainsSehariHari",
+    "#Shorts"
+  ],
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "sources": [
+    "https://www.acs.org/education/whatischemistry/adventures-in-chemistry/experiments/oil-and-water.html"
+  ],
+  "factChecks": [
+    {
+      "claim": "Molekul sabun (surfaktan) memiliki bagian hidrofilik yang berinteraksi dengan air dan bagian hidrofobik yang menempel pada minyak.",
+      "valueOrMetric": "Struktur amfifilik surfaktan",
+      "sourceUrl": "https://www.acs.org/education/whatischemistry/adventures-in-chemistry/experiments/oil-and-water.html",
+      "verificationStatus": "verified",
+      "notes": "Confirmed by American Chemical Society educational resources."
+    }
+  ],
+  "format": "MGSStoryboardRevision-1",
+  "sourceEpisode": "content/seasons/s03/e02.json",
+  "status": "STORYBOARD_DRAFT_REQUIRES_RENDERER_INTEGRATION",
+  "timingPolicy": "Planning durations only. Regenerate ArboTTS Nina audio, measure actual WAV durations, align beats and captions, then compute startSec/endSec/durationSec. Do not reuse stale generated timing or treat this storyboard as a drop-in runtime JSON.",
+  "plannedDurationSec": 61.5,
+  "cameraPolicy": "Actual camera-specific compositions. POV shows teal sleeves and hands only; medium shows body in correct relation to sink; macro has object and physical contact in frame.",
+  "scenes": [
+    {
+      "id": "s03e02-s1",
+      "title": "Kok masih berminyak?",
+      "narrativeStage": "unexpected-event",
+      "location": "kitchen-sink",
+      "camera": "first-person-pov",
+      "speaker": "bimo",
+      "dialogue": "Loh! Udah aku bilas berkali-kali, kok piringnya masih berminyak?",
+      "onScreenTitle": "Kok masih berminyak?",
+      "educationalVisual": "none",
+      "characters": [
+        {
+          "id": "bimo",
+          "action": "rinsePlate",
+          "expression": "confused"
+        }
+      ],
+      "props": [
+        "sink",
+        "faucet",
+        "water-stream",
+        "drain",
+        "dirty-plate",
+        "oil-residue"
+      ],
+      "initialObjectState": {
+        "faucet": "on",
+        "plate": "oily; held over basin",
+        "oilResidue": "visible yellow translucent patches"
+      },
+      "beats": [
+        {
+          "cue": "before dialogue",
+          "action": "POV mata Bimo melihat kedua lengan baju teal dan tangan memegang piring di dalam/di atas bak wastafel. Keran mengalir tepat mengenai permukaan piring. Bimo memiringkan piring dua kali.",
+          "visibleResult": "Air mengalir mengikuti permukaan piring dan masuk ke bak; lapisan minyak masih terlihat.",
+          "qa": "Keran, piring, tangan, bak dan aliran air berada pada satu perspektif. Tidak ada air keluar dari tubuh."
+        },
+        {
+          "cue": "Loh! Udah aku bilas berkali-kali",
+          "action": "Perbesar piring dengan kamera, jari tetap menggenggam tepi. Bimo mematikan keran.",
+          "visibleResult": "Sisa minyak mengilap kontras dengan bagian piring bersih.",
+          "qa": "Tidak menyembunyikan minyak di balik tangan atau caption."
+        },
+        {
+          "cue": "kok piringnya masih berminyak?",
+          "action": "Bimo menunjuk/menunjukkan bagian yang berminyak.",
+          "visibleResult": "Area noda terlihat jelas sebelum cut.",
+          "qa": "POV tidak menampilkan tubuh Bimo di tengah bak."
+        }
+      ],
+      "finalObjectState": {
+        "faucet": "off",
+        "plate": "wet, still visibly oily"
+      },
+      "soundEffects": [
+        "running-water",
+        "faucet-off"
+      ],
+      "planningDurationSec": 7,
+      "transitionToNext": "cut"
+    },
+    {
+      "id": "s03e02-s2",
+      "title": "Coba pakai sabun!",
+      "narrativeStage": "investigation",
+      "location": "kitchen-sink",
+      "camera": "over-the-shoulder-to-two-shot",
+      "speaker": "lalisya",
+      "dialogue": "Coba pakai sedikit sabun cuci piring, Bimo!",
+      "onScreenTitle": "Coba pakai sabun!",
+      "educationalVisual": "none",
+      "characters": [
+        {
+          "id": "bimo",
+          "action": "receiveObject",
+          "expression": "curious"
+        },
+        {
+          "id": "lalisya",
+          "action": "handingObject",
+          "expression": "happy"
+        }
+      ],
+      "props": [
+        "dirty-plate",
+        "soap-bottle",
+        "sponge",
+        "counter"
+      ],
+      "initialObjectState": {
+        "plate": "wet, oily; resting on counter beside sink",
+        "soapBottle": "held by lalisya",
+        "sponge": "on counter"
+      },
+      "beats": [
+        {
+          "cue": "before dialogue",
+          "action": "Cut ke angle 3/4 dapur, Bimo berdiri di depan bak, Lalisya masuk mendekat. Piring kotor tampak di atas counter.",
+          "visibleResult": "Kedua tokoh dan letak barang jelas.",
+          "qa": "Kaki karakter menapak lantai, bukan di depan/di dalam bak."
+        },
+        {
+          "cue": "Coba pakai sedikit sabun cuci piring",
+          "action": "Lalisya menyerahkan botol; Bimo menerima ketika genggaman bertemu, Lalisya melepas.",
+          "visibleResult": "Kepemilikan botol beralih sekali, bukan duplikasi.",
+          "qa": "Kontak jari dan botol jelas."
+        }
+      ],
+      "finalObjectState": {
+        "plate": "still oily",
+        "soapBottle": "held by bimo",
+        "sponge": "within reach"
+      },
+      "soundEffects": [
+        "bottle-pickup"
+      ],
+      "planningDurationSec": 5,
+      "transitionToNext": "cut"
+    },
+    {
+      "id": "s03e02-s3",
+      "title": "Sabun dan spons",
+      "narrativeStage": "experiment",
+      "location": "kitchen-sink",
+      "camera": "first-person-pov",
+      "speaker": "bimo",
+      "dialogue": "Aku kasih sabun ke spons, terus kugosok pelan. Kok minyaknya mulai terangkat?",
+      "onScreenTitle": "Sabun dan spons",
+      "educationalVisual": "none",
+      "characters": [
+        {
+          "id": "bimo",
+          "action": "applySoapAndScrub",
+          "expression": "curious"
+        }
+      ],
+      "props": [
+        "soap-bottle",
+        "sponge",
+        "dirty-plate",
+        "soap-foam",
+        "oil-residue"
+      ],
+      "initialObjectState": {
+        "plate": "oily, supported in basin",
+        "faucet": "off",
+        "sponge": "damp, without soap"
+      },
+      "beats": [
+        {
+          "cue": "Aku kasih sabun ke spons",
+          "action": "Insert dari atas: tangan menekan botol dan sedikit sabun jatuh tepat ke spons. Letakkan botol di counter.",
+          "visibleResult": "Sabun terlihat pada permukaan spons.",
+          "qa": "Tidak membuat sabun keluar tanpa menekan botol."
+        },
+        {
+          "cue": "terus kugosok pelan",
+          "action": "POV tangan kiri memegang piring, tangan kanan menempelkan spons ke lapisan minyak. Gerakkan spons secara melingkar.",
+          "visibleResult": "Busa dan minyak terdispersi muncul mengikuti jalur spons. Area yang belum digosok masih berminyak.",
+          "qa": "Spons benar-benar kontak, tidak melayang; jari dan pergelangan mengikuti pose."
+        },
+        {
+          "cue": "Kok minyaknya mulai terangkat?",
+          "action": "Close-up area yang telah digosok dan area yang belum digosok.",
+          "visibleResult": "Tampak perbedaan sebelum/sesudah digosok.",
+          "qa": "Jangan menyatakan piring sudah bersih sebelum pembilasan."
+        }
+      ],
+      "finalObjectState": {
+        "plate": "partially scrubbed; oily emulsion and foam visible",
+        "soapBottle": "on counter"
+      },
+      "soundEffects": [
+        "bottle-squeeze",
+        "sponge-scrub"
+      ],
+      "planningDurationSec": 7,
+      "transitionToNext": "cut"
+    },
+    {
+      "id": "s03e02-s4",
+      "title": "Bilas sampai bersih",
+      "narrativeStage": "discovery",
+      "location": "kitchen-sink",
+      "camera": "first-person-pov-macro",
+      "speaker": "bimo",
+      "dialogue": "Wah, pas dibilas lagi, minyak dan busanya ikut pergi! Kenapa bisa begitu?",
+      "onScreenTitle": "Bilas sampai bersih",
+      "educationalVisual": "none",
+      "characters": [
+        {
+          "id": "bimo",
+          "action": "rinsePlate",
+          "expression": "surprised"
+        }
+      ],
+      "props": [
+        "sink",
+        "faucet",
+        "water-stream",
+        "plate",
+        "soap-foam",
+        "oil-dispersion",
+        "drain"
+      ],
+      "initialObjectState": {
+        "plate": "oily emulsion and foam; held over basin",
+        "faucet": "off"
+      },
+      "beats": [
+        {
+          "cue": "Wah, pas dibilas lagi",
+          "action": "Bimo membuka keran, lalu menahan piring pada kemiringan yang tepat di bawah aliran.",
+          "visibleResult": "Air mengenai piring, busa mengalir sesuai gravitasi ke drain.",
+          "qa": "Aliran air berasal dari mulut keran dan berakhir di bak."
+        },
+        {
+          "cue": "minyak dan busanya ikut pergi",
+          "action": "Animasi sisa minyak dan busa berkurang secara bertahap; pertahankan beberapa tetes air bening di piring bersih.",
+          "visibleResult": "Piring tampak jelas lebih bersih, bukan berubah secara tiba-tiba.",
+          "qa": "Tidak ada reset noda atau duplikat piring antar cut."
+        },
+        {
+          "cue": "Kenapa bisa begitu?",
+          "action": "Tahan shot pada piring bersih; Bimo mematikan keran.",
+          "visibleResult": "Hasil akhir tertahan cukup lama agar penonton dapat membandingkan.",
+          "qa": "Piring tetap basah secara wajar; bersih tidak berarti kering."
+        }
+      ],
+      "finalObjectState": {
+        "plate": "rinsed, visually clean; no foam",
+        "faucet": "off"
+      },
+      "soundEffects": [
+        "running-water",
+        "faucet-off"
+      ],
+      "planningDurationSec": 6,
+      "transitionToNext": "cut"
+    },
+    {
+      "id": "s03e02-s5",
+      "title": "Maksudnya Gimana Sih?",
+      "narrativeStage": "question",
+      "location": "kitchen-sink",
+      "camera": "reaction-closeup",
+      "speaker": "lalisya",
+      "dialogue": "Maksudnya gimana sih? Mari kita bahas!",
+      "onScreenTitle": "Maksudnya Gimana Sih?",
+      "educationalVisual": "none",
+      "characters": [
+        {
+          "id": "lalisya",
+          "action": "point",
+          "expression": "curious"
+        },
+        {
+          "id": "bimo",
+          "action": "listening",
+          "expression": "happy"
+        }
+      ],
+      "props": [
+        "clean-plate"
+      ],
+      "initialObjectState": {
+        "plate": "rinsed clean, on counter"
+      },
+      "beats": [
+        {
+          "cue": "Maksudnya gimana sih?",
+          "action": "Cut dari POV ke medium-close Lalisya di samping Bimo. Lalisya melihat kamera, memberi gestur penasaran.",
+          "visibleResult": "Catchphrase jelas dan ekspresi Lalisya terbaca.",
+          "qa": "Hanya Lalisya melakukan lip-sync."
+        },
+        {
+          "cue": "Mari kita bahas!",
+          "action": "Transisi ringan menuju meja percobaan.",
+          "visibleResult": "Branding singkat tidak membuang waktu.",
+          "qa": "Tidak ada dialog terpotong."
+        }
+      ],
+      "finalObjectState": {
+        "plate": "rinsed clean, on counter"
+      },
+      "soundEffects": [
+        "soft-transition"
+      ],
+      "planningDurationSec": 3.5,
+      "transitionToNext": "cut"
+    },
+    {
+      "id": "s03e02-s6",
+      "title": "Air dan minyak",
+      "narrativeStage": "experiment",
+      "location": "dining-room",
+      "camera": "top-down-experiment",
+      "speaker": "lalisya",
+      "dialogue": "Coba lihat dua gelas ini. Air dan minyak sulit bercampur. Kalau ditambah sabun, minyak bisa tersebar menjadi tetesan kecil.",
+      "onScreenTitle": "Air dan minyak",
+      "educationalVisual": "surfactant-mix",
+      "characters": [
+        {
+          "id": "lalisya",
+          "action": "prepareExperiment",
+          "expression": "curious"
+        },
+        {
+          "id": "bimo",
+          "action": "observe",
+          "expression": "curious"
+        }
+      ],
+      "props": [
+        "table",
+        "two-transparent-cups",
+        "water",
+        "cooking-oil",
+        "soap-bottle",
+        "two-stirrers"
+      ],
+      "initialObjectState": {
+        "cupA": "water + oil; no detergent",
+        "cupB": "water + oil; no detergent"
+      },
+      "beats": [
+        {
+          "cue": "Coba lihat dua gelas ini",
+          "action": "Top-down meja datar: dua wadah serupa berlabel Air + Minyak dan Air + Minyak + Sabun. Awalnya sama; masukkan sabun hanya ke wadah B.",
+          "visibleResult": "Lapisan minyak tampak di atas permukaan awal kedua gelas.",
+          "qa": "Kedua wadah punya volume awal sebanding."
+        },
+        {
+          "cue": "Air dan minyak sulit bercampur",
+          "action": "Aduk keduanya secara sebanding; gunakan time-lapse berlabel bila mempercepat pengendapan.",
+          "visibleResult": "A kembali relatif terpisah.",
+          "qa": "Jangan menyatakan A tidak dapat terdispersi sesaat."
+        },
+        {
+          "cue": "minyak bisa tersebar menjadi tetesan kecil",
+          "action": "Close-up wadah B setelah pengadukan, tunjukkan minyak terdispersi menjadi tetesan kecil.",
+          "visibleResult": "Perbedaan A dan B terbaca, minyak tidak menghilang secara ajaib.",
+          "qa": "Jangan menggambar angka konsentrasi atau hasil pengukuran palsu."
+        }
+      ],
+      "finalObjectState": {
+        "cupA": "mostly separated after stirring",
+        "cupB": "oil dispersed into smaller droplets with detergent"
+      },
+      "soundEffects": [
+        "liquid-pour",
+        "stirring"
+      ],
+      "planningDurationSec": 9,
+      "transitionToNext": "cut"
+    },
+    {
+      "id": "s03e02-s7",
+      "title": "Dua bagian molekul sabun",
+      "narrativeStage": "explanation",
+      "location": "visualization-space",
+      "camera": "scientific-macro",
+      "speaker": "lalisya",
+      "dialogue": "Sabun mengandung surfaktan. Molekulnya punya kepala yang berinteraksi dengan air dan ekor yang berinteraksi dengan minyak.",
+      "onScreenTitle": "Dua bagian molekul sabun",
+      "educationalVisual": "surfactant-molecular",
+      "characters": [
+        {
+          "id": "lalisya",
+          "action": "narrate",
+          "expression": "happy"
+        }
+      ],
+      "props": [
+        "water-molecules",
+        "oil-droplet",
+        "surfactant-molecules"
+      ],
+      "initialObjectState": {
+        "oil": "large droplet",
+        "surfactant": "separate molecules"
+      },
+      "beats": [
+        {
+          "cue": "Sabun mengandung surfaktan",
+          "action": "Macro diagram sederhana: satu molekul sabun, kepala dan ekor diberi label.",
+          "visibleResult": "Label Kepala: suka air, Ekor: berinteraksi dengan minyak.",
+          "qa": "Label mengarah ke bagian yang benar."
+        },
+        {
+          "cue": "kepala yang berinteraksi dengan air",
+          "action": "Kepala hidrofilik menghadap fase air.",
+          "visibleResult": "Kepala terlihat berinteraksi dengan lingkungan air.",
+          "qa": "Tidak menukar label dan warna."
+        },
+        {
+          "cue": "ekor yang berinteraksi dengan minyak",
+          "action": "Ekor hidrofobik mengarah ke bagian minyak; animasikan beberapa molekul mengelilingi tetesan minyak.",
+          "visibleResult": "Tetesan minyak terselimuti; kepala menunjuk keluar ke air.",
+          "qa": "Model merupakan ilustrasi sederhana, bukan pandangan mikroskop yang sebenarnya."
+        }
+      ],
+      "finalObjectState": {
+        "oil": "small droplet surrounded by surfactant"
+      },
+      "soundEffects": [
+        "data-reveal"
+      ],
+      "planningDurationSec": 8,
+      "transitionToNext": "cut"
+    },
+    {
+      "id": "s03e02-s8",
+      "title": "Minyak ikut terbawa",
+      "narrativeStage": "explanation",
+      "location": "visualization-space",
+      "camera": "scientific-to-live-action-match-cut",
+      "speaker": "lalisya",
+      "dialogue": "Saat kita menggosok dan membilas, surfaktan membantu minyak terdispersi sehingga air bisa membawanya pergi.",
+      "onScreenTitle": "Minyak ikut terbawa",
+      "educationalVisual": "surfactant-molecular",
+      "characters": [
+        {
+          "id": "lalisya",
+          "action": "narrate",
+          "expression": "happy"
+        }
+      ],
+      "props": [
+        "oil-droplets",
+        "surfactant-molecules",
+        "water-flow",
+        "plate"
+      ],
+      "initialObjectState": {
+        "oil": "dispersed smaller droplets"
+      },
+      "beats": [
+        {
+          "cue": "Saat kita menggosok dan membilas",
+          "action": "Tampilkan model tetesan minyak terdispersi dalam air, lalu match cut kembali ke close-up pembilasan piring yang telah ditampilkan.",
+          "visibleResult": "Diagram dan hasil fisik terhubung.",
+          "qa": "Tidak menambahkan minyak baru ke piring bersih; replay diberi label Ilustrasi proses jika dibutuhkan."
+        },
+        {
+          "cue": "air bisa membawanya pergi",
+          "action": "Tampilkan aliran menuju drain.",
+          "visibleResult": "Minyak keluar dari piring bersama air bilasan.",
+          "qa": "Tidak mengklaim sabun melarutkan semua minyak secara ajaib."
+        }
+      ],
+      "finalObjectState": {
+        "plate": "clean after rinsing"
+      },
+      "soundEffects": [
+        "soft-transition",
+        "running-water"
+      ],
+      "planningDurationSec": 6,
+      "transitionToNext": "cut"
+    },
+    {
+      "id": "s03e02-s9",
+      "title": "Piring jadi bersih!",
+      "narrativeStage": "discovery",
+      "location": "kitchen-sink",
+      "camera": "two-shot-medium-then-insert",
+      "speaker": "bimo",
+      "dialogue": "Oh, jadi sabun membantu air mengangkat minyak! Piringnya bersih sekarang.",
+      "onScreenTitle": "Piring jadi bersih!",
+      "educationalVisual": "none",
+      "characters": [
+        {
+          "id": "lalisya",
+          "action": "listening",
+          "expression": "happy"
+        },
+        {
+          "id": "bimo",
+          "action": "showCleanPlate",
+          "expression": "happy"
+        }
+      ],
+      "props": [
+        "clean-plate",
+        "counter"
+      ],
+      "initialObjectState": {
+        "plate": "clean, wet on counter"
+      },
+      "beats": [
+        {
+          "cue": "Oh, jadi sabun membantu air mengangkat minyak!",
+          "action": "Bimo mengangkat piring bersih ke arah Lalisya, Lalisya mengangguk.",
+          "visibleResult": "Piring jelas tanpa noda, jari memegang tepi.",
+          "qa": "Bimo tidak sekadar melambaikan tangan."
+        },
+        {
+          "cue": "Piringnya bersih sekarang",
+          "action": "Insert piring bersih, lalu Bimo meletakkannya di rak atau counter.",
+          "visibleResult": "Objek benar-benar menunjukkan hasil akhir.",
+          "qa": "Jangan memunculkan kembali noda minyak."
+        }
+      ],
+      "finalObjectState": {
+        "plate": "clean, held securely then placed on rack"
+      },
+      "soundEffects": [
+        "plate-placement"
+      ],
+      "planningDurationSec": 5,
+      "transitionToNext": "cut"
+    },
+    {
+      "id": "s03e02-s10",
+      "title": "Selanjutnya: Rahasia Popcorn!",
+      "narrativeStage": "teaser",
+      "location": "living-room",
+      "camera": "medium-to-object-closeup",
+      "speaker": "lalisya",
+      "dialogue": "Nah, pernah kepikiran nggak kenapa jagung keras bisa berubah jadi popcorn?",
+      "onScreenTitle": "Selanjutnya: Rahasia Popcorn!",
+      "educationalVisual": "none",
+      "characters": [
+        {
+          "id": "lalisya",
+          "action": "examine",
+          "expression": "curious"
+        },
+        {
+          "id": "dito",
+          "action": "showPopcorn",
+          "expression": "happy"
+        }
+      ],
+      "props": [
+        "raw-popcorn-kernels",
+        "popcorn-bowl"
+      ],
+      "initialObjectState": {
+        "kernels": "in small bowl",
+        "popcorn": "in larger bowl"
+      },
+      "beats": [
+        {
+          "cue": "Nah, pernah kepikiran nggak",
+          "action": "Cut ke ruang tamu. Dito menunjukkan dua wadah, biji jagung keras dan popcorn matang.",
+          "visibleResult": "Keduanya hadir dalam shot dan dapat dibedakan.",
+          "qa": "Bukan hanya karakter membawa mangkuk popcorn."
+        },
+        {
+          "cue": "kenapa jagung keras bisa berubah jadi popcorn?",
+          "action": "Close-up perbandingan ukuran/bentuk biji dan popcorn.",
+          "visibleResult": "Teaser visual menimbulkan pertanyaan.",
+          "qa": "Tidak memperlihatkan anak menangani alat panas."
+        }
+      ],
+      "finalObjectState": {
+        "kernels": "visible beside popcorn"
+      },
+      "soundEffects": [
+        "soft-transition"
+      ],
+      "planningDurationSec": 5,
+      "transitionToNext": "cut"
+    }
+  ]
+}

@@ -10,15 +10,23 @@ import s02e02Data from "../content/seasons/s02/e02.json";
 import s02e03Data from "../content/seasons/s02/e03.json";
 import s02e04Data from "../content/seasons/s02/e04.json";
 import s02e05Data from "../content/seasons/s02/e05.json";
+import s03e01Data from "../content/seasons/s03/e01.json";
+import s03e02Data from "../content/seasons/s03/e02.json";
+import s03e03Data from "../content/seasons/s03/e03.json";
+import s03e04Data from "../content/seasons/s03/e04.json";
+import s03e05Data from "../content/seasons/s03/e05.json";
 import { S01E01Bumi, type EpisodeProps } from "./compositions/S01E01Bumi";
 import { S01E02Bulan } from "./compositions/S01E02Bulan";
 import { S01E03Matahari } from "./compositions/S01E03Matahari";
 import { S01E04Planet } from "./compositions/S01E04Planet";
 import { S01E05BimaSakti } from "./compositions/S01E05BimaSakti";
 import { S02E01, S02E02, S02E03, S02E04, S02E05, type S02EpisodeProps } from "./s02/compositions/S02Episodes";
-import type { S02EpisodeData } from "./s02/types";
-import { S02LalisyaVectorDesignV4 } from "./s02/v4/S02LalisyaVectorDesignV4";
-import { S02LalisyaVectorDemoV4 } from "./s02/v4/S02LalisyaVectorDemoV4";
+import { S03E01, S03E02, S03E03, S03E04, S03E05 } from "./s03/compositions/S03Episodes";
+import {
+  PILOT_DURATION_SEC,
+  S02ChibiInteractionPilot,
+} from "./s02/pilot/S02ChibiInteractionPilot";
+import type { S02EpisodeData } from "./shared/types/episode";
 
 const calculateEpisodeMetadata: CalculateMetadataFunction<EpisodeProps> = ({
   props,
@@ -37,7 +45,9 @@ const calculateS02Metadata: CalculateMetadataFunction<S02EpisodeProps> = ({
   props,
 }) => {
   const fps = props.episode?.fps ?? 30;
-  const durationSec = props.episode?.durationSec ?? 55;
+  const baseSec = props.episode?.durationSec ?? 55;
+  const durationSec =
+    props.episode?.id === "S02E01" ? baseSec + PILOT_DURATION_SEC : baseSec;
   return {
     fps,
     width: props.episode?.width ?? 1080,
@@ -103,17 +113,9 @@ export const RemotionRoot: React.FC = () => {
       </Folder>
       <Folder name="Lalisya-S02">
         <Composition
-          id="S02-LalisyaVectorDesign-V4"
-          component={S02LalisyaVectorDesignV4}
-          durationInFrames={30}
-          fps={30}
-          width={1080}
-          height={1920}
-        />
-        <Composition
-          id="S02-LalisyaVectorDemo-V4"
-          component={S02LalisyaVectorDemoV4}
-          durationInFrames={750}
+          id="S02-ChibiInteractionPilot"
+          component={S02ChibiInteractionPilot}
+          durationInFrames={Math.ceil(PILOT_DURATION_SEC * 30)}
           fps={30}
           width={1080}
           height={1920}
@@ -167,6 +169,58 @@ export const RemotionRoot: React.FC = () => {
           height={1920}
           calculateMetadata={calculateS02Metadata}
           defaultProps={{ episode: s02e05Data as S02EpisodeData }}
+        />
+      </Folder>
+      <Folder name="Lalisya-S03">
+        <Composition
+          id="S03E01"
+          component={S03E01}
+          durationInFrames={1740}
+          fps={30}
+          width={1080}
+          height={1920}
+          calculateMetadata={calculateS02Metadata}
+          defaultProps={{ episode: s03e01Data as S02EpisodeData }}
+        />
+        <Composition
+          id="S03E02"
+          component={S03E02}
+          durationInFrames={1740}
+          fps={30}
+          width={1080}
+          height={1920}
+          calculateMetadata={calculateS02Metadata}
+          defaultProps={{ episode: s03e02Data as S02EpisodeData }}
+        />
+        <Composition
+          id="S03E03"
+          component={S03E03}
+          durationInFrames={1740}
+          fps={30}
+          width={1080}
+          height={1920}
+          calculateMetadata={calculateS02Metadata}
+          defaultProps={{ episode: s03e03Data as S02EpisodeData }}
+        />
+        <Composition
+          id="S03E04"
+          component={S03E04}
+          durationInFrames={1740}
+          fps={30}
+          width={1080}
+          height={1920}
+          calculateMetadata={calculateS02Metadata}
+          defaultProps={{ episode: s03e04Data as S02EpisodeData }}
+        />
+        <Composition
+          id="S03E05"
+          component={S03E05}
+          durationInFrames={1740}
+          fps={30}
+          width={1080}
+          height={1920}
+          calculateMetadata={calculateS02Metadata}
+          defaultProps={{ episode: s03e05Data as S02EpisodeData }}
         />
       </Folder>
     </>

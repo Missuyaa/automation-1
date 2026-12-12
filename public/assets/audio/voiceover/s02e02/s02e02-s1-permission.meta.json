@@ -1,0 +1,13 @@
+{
+  "hash": "58f06384c76c94014d58a3ff14845aa70ec909c3bab726433ceb69c947e54569",
+  "ok": true,
+  "tier": "nina",
+  "model": "arbotts_v2_nina_fp32.onnx",
+  "lang": "id",
+  "speed": 0.97,
+  "sampling_rate": 22050,
+  "duration_sec": 3.111,
+  "latency_ms": 716.9,
+  "out": "C:\\first-video\\public\\assets\\audio\\voiceover\\s02e02\\s02e02-s1-permission.wav",
+  "generatedAt": "2026-12-11T13:52:54.320Z"
+}

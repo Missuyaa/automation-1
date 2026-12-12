@@ -55,7 +55,9 @@
     "captions:s02": "tsx scripts/s02/generate-captions-s02.ts",
     "render:s02": "tsx scripts/s02/render-s02.ts",
     "qa:s02": "npm run lint && tsx scripts/s02/validate-s02.ts",
-    "production:s02": "tsx scripts/s02/production-s02.ts"
+    "production:s02": "tsx scripts/s02/production-s02.ts",
+    "upload:s02": "tsx scripts/s02/upload-s02.ts",
+    "voice:s03": "tsx scripts/s02/generate-voice-s02.ts --season s03"
   },
   "allowScripts": {
     "esbuild": false

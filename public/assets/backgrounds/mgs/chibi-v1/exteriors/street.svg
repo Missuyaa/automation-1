@@ -1,0 +1,88 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="1920" viewBox="0 0 1080 1920">
+  <defs>
+    <linearGradient id="chibiStreetSky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#8FD3FA" />
+      <stop offset="65%" stop-color="#CBEBFC" />
+      <stop offset="100%" stop-color="#EBF8FF" />
+    </linearGradient>
+    <linearGradient id="chibiSidewalk" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#F2E9D5" />
+      <stop offset="100%" stop-color="#E2D6BA" />
+    </linearGradient>
+  </defs>
+
+  <!-- Sky -->
+  <rect width="1080" height="1280" fill="url(#chibiStreetSky)" />
+
+  <!-- Soft Cel-Shaded Clouds -->
+  <g>
+    <path d="M80 250 C80 212, 128 190, 166 206 C186 172, 246 174, 268 208 C302 204, 328 228, 324 256 C324 276, 300 286, 276 286 L114 286 C90 286, 80 272, 80 250 Z" fill="#FFFFFF" />
+    <path d="M710 210 C710 176, 752 156, 786 170 C806 140, 860 144, 878 176 C912 174, 938 198, 932 222 C932 240, 912 248, 888 248 L742 248 C720 248, 710 234, 710 210 Z" fill="#FFFFFF" />
+  </g>
+
+  <!-- Tropical Background Trees -->
+  <g stroke="#5A7A4E" stroke-width="2.5">
+    <circle cx="120" cy="650" r="155" fill="#63BF63" />
+    <circle cx="45" cy="720" r="120" fill="#4DA653" />
+    <circle cx="965" cy="640" r="150" fill="#63BF63" />
+    <path d="M790 770 C815 620, 915 535, 1040 530 C975 610, 945 700, 940 800 Z" fill="#73C96B" />
+  </g>
+
+  <!-- Residential Indonesian Houses & Yard Walls along the Street -->
+  <g stroke="#7C5E4E" stroke-width="3" stroke-linejoin="round">
+    <!-- Left House -->
+    <rect x="-20" y="745" width="470" height="480" fill="#FFF7E2" />
+    <polygon points="-50,755 75,545 430,545 485,755" fill="#D96B43" />
+    <polygon points="-50,755 75,545 430,545 485,755 445,755 405,580 95,580 -10,755" fill="#C45832" stroke="none" />
+    <line x1="25" y1="635" x2="455" y2="635" stroke="#A64624" stroke-width="2.5" />
+    <line x1="-15" y1="710" x2="470" y2="710" stroke="#A64624" stroke-width="2.5" />
+    <rect x="115" y="835" width="130" height="150" rx="6" fill="#9BD7F5" stroke="#B87344" stroke-width="8" />
+    <line x1="180" y1="835" x2="180" y2="985" stroke="#B87344" stroke-width="5" />
+
+    <!-- Right House -->
+    <rect x="520" y="720" width="580" height="505" fill="#FDF2D6" />
+    <polygon points="485,730 610,505 1030,505 1120,730" fill="#D96B43" />
+    <polygon points="485,730 610,505 1030,505 1120,730 1075,730 1005,545 635,545 530,730" fill="#C45832" stroke="none" />
+    <line x1="560" y1="595" x2="1065" y2="595" stroke="#A64624" stroke-width="2.5" />
+    <line x1="510" y1="675" x2="1100" y2="675" stroke="#A64624" stroke-width="2.5" />
+    <!-- Wooden Door & Window -->
+    <rect x="615" y="845" width="125" height="320" rx="6" fill="#C67D4B" />
+    <rect x="815" y="845" width="145" height="160" rx="6" fill="#9BD7F5" stroke="#B87344" stroke-width="8" />
+    <line x1="887.5" y1="845" x2="887.5" y2="1005" stroke="#B87344" stroke-width="5" />
+
+    <!-- Low Neighborhood Perimeter Fence -->
+    <rect x="0" y="1090" width="1080" height="190" fill="#F3E6C8" />
+    <rect x="0" y="1078" width="1080" height="20" fill="#D9C8A3" />
+    <!-- Fence Pillars -->
+    <rect x="290" y="1045" width="48" height="235" fill="#EAE0C8" />
+    <rect x="740" y="1045" width="48" height="235" fill="#EAE0C8" />
+  </g>
+
+  <!-- Tropical Shrubs & Potted Plants along Fence -->
+  <g stroke="#5A7A4E" stroke-width="2.5">
+    <ellipse cx="145" cy="1235" rx="95" ry="48" fill="#67BF63" />
+    <ellipse cx="455" cy="1245" rx="78" ry="40" fill="#5CB85C" />
+    <ellipse cx="945" cy="1235" rx="95" ry="48" fill="#67BF63" />
+    <circle cx="120" cy="1220" r="8" fill="#FACC15" stroke="#B45309" stroke-width="2" />
+    <circle cx="925" cy="1218" r="8" fill="#FB7185" stroke="#9F1239" stroke-width="2" />
+  </g>
+
+  <!-- Paved Sidewalk Ground Plane (Characters stand around y = 1480) -->
+  <rect x="0" y="1280" width="1080" height="270" fill="url(#chibiSidewalk)" />
+  <line x1="0" y1="1280" x2="1080" y2="1280" stroke="#A6987D" stroke-width="3" />
+  <line x1="0" y1="1420" x2="1080" y2="1420" stroke="#D1C4A5" stroke-width="2.5" opacity="0.7" />
+  <line x1="270" y1="1280" x2="220" y2="1550" stroke="#D1C4A5" stroke-width="2.5" opacity="0.65" />
+  <line x1="540" y1="1280" x2="540" y2="1550" stroke="#D1C4A5" stroke-width="2.5" opacity="0.65" />
+  <line x1="810" y1="1280" x2="860" y2="1550" stroke="#D1C4A5" stroke-width="2.5" opacity="0.65" />
+
+  <!-- Sidewalk Curb & Clean Asphalt Street (y = 1550..1920) -->
+  <rect x="0" y="1540" width="1080" height="26" fill="#CBD5E1" stroke="#7C5E4E" stroke-width="2.5" />
+  <rect x="0" y="1566" width="1080" height="354" fill="#94A3B8" />
+  <rect x="0" y="1566" width="1080" height="22" fill="#7E8FA6" />
+
+  <!-- Consistent Warm Sunlight Rays across Sidewalk -->
+  <g opacity="0.16">
+    <polygon points="620,0 820,0 380,1920 120,1920" fill="#FEF08A" />
+    <polygon points="880,0 1060,0 680,1920 460,1920" fill="#FEF08A" />
+  </g>
+</svg>

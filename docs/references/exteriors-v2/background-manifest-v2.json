@@ -1,0 +1,34 @@
+[
+  {
+    "id": "neighborhood",
+    "path": "assets/backgrounds/mgs/exteriors-v2/neighborhood.webp",
+    "width": 1080,
+    "height": 1920,
+    "origin": "Original AI-generated raster illustration, converted to 9:16 WebP",
+    "prompt": "Use case: illustration-story. Original, production-ready 2D animation background plate for an Indonesian educational chibi cartoon, vertical 9:16 composition. Fresh art direction: hand-painted animation environment, soft gouache textures, precise architectural perspective, refined thin outlines selectively applied, richly observed material details and foliage, appealing cel-shaded depth, warm tropical colors, morning natural light. Sophisticated storybook animation background, NOT flat geometric SVG shapes, not photorealistic, not 3D render. Maintain calm colors behind the future character overlays. No humans, no characters, no animals, no lettering, no logos, no watermark. Use the entire vertical canvas with meaningful detail and a clearly visible open walkable foreground at the bottom 30-35%, suitable for compositing animated chibi characters. Keep consistent eye level, believable perspective and floor contact. Scene: Residential neighborhood viewed from across a small paved local street at a slight three-quarter angle, warmly detailed modest Indonesian tropical houses with terracotta tiled roofs, cream and pale sage stucco, shaded porches, gates, garden walls, lush greenery and ornamental potted plants. Visible asphalt and sidewalk running across the lower foreground, realistic curb, a narrow gutter, paving joints, road surface texture, shadows from trees. Avoid simplistic triangular house icons. No moving objects or vehicles."
+  },
+  {
+    "id": "street",
+    "path": "assets/backgrounds/mgs/exteriors-v2/street.webp",
+    "width": 1080,
+    "height": 1920,
+    "origin": "Original AI-generated raster illustration, converted to 9:16 WebP",
+    "prompt": "Use case: illustration-story. Original, production-ready 2D animation background plate for an Indonesian educational chibi cartoon, vertical 9:16 composition. Fresh art direction: hand-painted animation environment, soft gouache textures, precise architectural perspective, refined thin outlines selectively applied, richly observed material details and foliage, appealing cel-shaded depth, warm tropical colors, morning natural light. Sophisticated storybook animation background, NOT flat geometric SVG shapes, not photorealistic, not 3D render. Maintain calm colors behind the future character overlays. No humans, no characters, no animals, no lettering, no logos, no watermark. Use the entire vertical canvas with meaningful detail and a clearly visible open walkable foreground at the bottom 30-35%, suitable for compositing animated chibi characters. Keep consistent eye level, believable perspective and floor contact. Scene: Eye-level view looking down a quiet paved Indonesian neighborhood street in one-point perspective, rows of varied modest tropical houses on both sides with authentic roof tiles, shaded porches and front gardens, sidewalk and subtle drainage channels, gentle bend in road in distance, leafy trees, soft dappled sunlight. Asphalt road with believable texture and width enters lower foreground, ample open walkable sidewalk/road surface for characters. No cars, no traffic, no people."
+  },
+  {
+    "id": "garden",
+    "path": "assets/backgrounds/mgs/exteriors-v2/garden.webp",
+    "width": 1080,
+    "height": 1920,
+    "origin": "Original AI-generated raster illustration, converted to 9:16 WebP",
+    "prompt": "Use case: illustration-story. Original, production-ready 2D animation background plate for an Indonesian educational chibi cartoon, vertical 9:16 composition. Fresh art direction: hand-painted animation environment, soft gouache textures, precise architectural perspective, refined thin outlines selectively applied, richly observed material details and foliage, appealing cel-shaded depth, warm tropical colors, morning natural light. Sophisticated storybook animation background, NOT flat geometric SVG shapes, not photorealistic, not 3D render. Maintain calm colors behind the future character overlays. No humans, no characters, no animals, no lettering, no logos, no watermark. Use the entire vertical canvas with meaningful detail and a clearly visible open walkable foreground at the bottom 30-35%, suitable for compositing animated chibi characters. Keep consistent eye level, believable perspective and floor contact. Scene: Private Indonesian house front yard, viewed at eye level from within the yard. Tasteful cream house facade with terracotta roof, detailed wooden door, window shutters, planting beds on sides and lush leafy tropical foliage, subtle floor tiles, soft shadows. Open level paved courtyard in the center and lower foreground for animated character interaction; no table, furniture or props in the open staging area."
+  },
+  {
+    "id": "terrace",
+    "path": "assets/backgrounds/mgs/exteriors-v2/terrace.webp",
+    "width": 1080,
+    "height": 1920,
+    "origin": "Original AI-generated raster illustration, converted to 9:16 WebP",
+    "prompt": "Use case: illustration-story. Original, production-ready 2D animation background plate for an Indonesian educational chibi cartoon, vertical 9:16 composition. Fresh art direction: hand-painted animation environment, soft gouache textures, precise architectural perspective, refined thin outlines selectively applied, richly observed material details and foliage, appealing cel-shaded depth, warm tropical colors, morning natural light. Sophisticated storybook animation background, NOT flat geometric SVG shapes, not photorealistic, not 3D render. Maintain calm colors behind the future character overlays. No humans, no characters, no animals, no lettering, no logos, no watermark. Use the entire vertical canvas with meaningful detail and a clearly visible open walkable foreground at the bottom 30-35%, suitable for compositing animated chibi characters. Keep consistent eye level, believable perspective and floor contact. Scene: Covered terrace of the same kind of Indonesian tropical family home, shaded by roof with simple rafters and wooden posts, cream plaster walls and a side window, plants near both edges, view outward onto a lush garden and neighboring rooftops, carefully painted tile floor with perspective joins. Open flat foreground for characters and interactive furniture added later, no table or chairs in the center."
+  }
+]

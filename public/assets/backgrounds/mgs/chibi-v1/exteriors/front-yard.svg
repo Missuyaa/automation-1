@@ -1,0 +1,136 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="1920" viewBox="0 0 1080 1920">
+  <defs>
+    <linearGradient id="chibiSky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#93D5FA" />
+      <stop offset="65%" stop-color="#CBEBFC" />
+      <stop offset="100%" stop-color="#EBF8FF" />
+    </linearGradient>
+    <linearGradient id="chibiYardFloor" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#EDE4CE" />
+      <stop offset="100%" stop-color="#DDD0B3" />
+    </linearGradient>
+  </defs>
+
+  <!-- Sky -->
+  <rect width="1080" height="1320" fill="url(#chibiSky)" />
+
+  <!-- Soft Cel-Shaded Clouds (no heavy outlines) -->
+  <g>
+    <path d="M90 270 C90 230, 140 208, 178 225 C198 188, 260 190, 282 225 C318 220, 345 245, 340 275 C340 295, 315 305, 290 305 L125 305 C100 305, 90 290, 90 270 Z" fill="#FFFFFF" />
+    <path d="M115 292 L315 292 C328 292, 336 286, 338 278 C332 298, 312 305, 290 305 L125 305 C108 305, 98 298, 94 288 C100 291, 108 292, 115 292 Z" fill="#DCEFFC" />
+
+    <path d="M680 215 C680 182, 722 162, 756 176 C776 144, 830 148, 848 180 C882 178, 908 202, 902 226 C902 244, 882 252, 858 252 L712 252 C690 252, 680 238, 680 215 Z" fill="#FFFFFF" />
+  </g>
+
+  <!-- Distant Tropical Trees (soft background layer) -->
+  <g opacity="0.92">
+    <!-- Left banana / palm foliage -->
+    <path d="M-20 790 C-10 660, 75 560, 195 545 C140 620, 115 710, 110 810 Z" fill="#5CB85C" stroke="#5A7A4E" stroke-width="2.5" />
+    <path d="M35 810 C55 685, 145 605, 255 600 C195 665, 170 735, 165 820 Z" fill="#73C96B" stroke="#5A7A4E" stroke-width="2.5" />
+    <!-- Right mango/tropical canopy -->
+    <circle cx="965" cy="610" r="145" fill="#63BF63" stroke="#5A7A4E" stroke-width="2.5" />
+    <circle cx="1030" cy="665" r="115" fill="#4DA653" stroke="#5A7A4E" stroke-width="2.5" />
+  </g>
+
+  <!-- Indonesian House Body & Terrace -->
+  <g stroke="#7C5E4E" stroke-width="3" stroke-linejoin="round">
+    <!-- Main House Wall -->
+    <rect x="135" y="685" width="810" height="585" fill="#FFF7E2" />
+    <!-- Under-eave cel shadow -->
+    <rect x="135" y="685" width="810" height="44" fill="#E9D8B4" stroke="none" />
+
+    <!-- Terracotta Tiled Roof (Genteng) -->
+    <polygon points="70,700 220,445 860,445 1010,700" fill="#D96B43" />
+    <!-- Cel-shaded roof shadow & tile bands -->
+    <polygon points="70,700 220,445 860,445 1010,700 965,700 835,485 245,485 115,700" fill="#C45832" stroke="none" />
+    <line x1="175" y1="525" x2="905" y2="525" stroke="#A64624" stroke-width="2.5" />
+    <line x1="130" y1="600" x2="950" y2="600" stroke="#A64624" stroke-width="2.5" />
+    <line x1="92" y1="670" x2="988" y2="670" stroke="#A64624" stroke-width="2.5" />
+    <!-- Roof ridge cap -->
+    <rect x="210" y="432" width="660" height="22" rx="10" fill="#EA8A65" />
+
+    <!-- Covered Terrace Porch (Teras) -->
+    <rect x="175" y="820" width="730" height="450" fill="#FDF2D6" />
+    <!-- Terrace recessed shadow -->
+    <rect x="175" y="820" width="730" height="32" fill="#E6D2AB" stroke="none" />
+
+    <!-- Wooden Front Door -->
+    <rect x="465" y="905" width="150" height="365" rx="6" fill="#C67D4B" />
+    <rect x="485" y="930" width="110" height="120" rx="4" fill="#B06839" stroke-width="2" />
+    <rect x="485" y="1075" width="110" height="145" rx="4" fill="#B06839" stroke-width="2" />
+    <circle cx="595" cy="1095" r="7" fill="#FACC15" stroke-width="2" />
+
+    <!-- Left & Right Indonesian Shuttered Windows -->
+    <g>
+      <rect x="255" y="925" width="145" height="175" rx="6" fill="#9BD7F5" />
+      <rect x="255" y="925" width="145" height="175" rx="6" fill="none" stroke="#B87344" stroke-width="10" />
+      <line x1="327.5" y1="925" x2="327.5" y2="1100" stroke="#B87344" stroke-width="6" />
+      <line x1="255" y1="1012" x2="400" y2="1012" stroke="#B87344" stroke-width="6" />
+      <!-- Window highlight -->
+      <polygon points="270,942 312,942 280,1000 270,1000" fill="#DDF3FF" stroke="none" />
+    </g>
+    <g>
+      <rect x="680" y="925" width="145" height="175" rx="6" fill="#9BD7F5" />
+      <rect x="680" y="925" width="145" height="175" rx="6" fill="none" stroke="#B87344" stroke-width="10" />
+      <line x1="752.5" y1="925" x2="752.5" y2="1100" stroke="#B87344" stroke-width="6" />
+      <line x1="680" y1="1012" x2="825" y2="1012" stroke="#B87344" stroke-width="6" />
+      <polygon points="695,942 737,942 705,1000 695,1000" fill="#DDF3FF" stroke="none" />
+    </g>
+
+    <!-- Terrace Pillars -->
+    <rect x="165" y="815" width="44" height="455" fill="#F6E5BC" />
+    <rect x="871" y="815" width="44" height="455" fill="#F6E5BC" />
+    <rect x="155" y="1225" width="64" height="45" rx="4" fill="#D6C6A5" />
+    <rect x="861" y="1225" width="64" height="45" rx="4" fill="#D6C6A5" />
+
+    <!-- Terrace Step -->
+    <rect x="120" y="1270" width="840" height="45" rx="6" fill="#D4C7AC" />
+    <rect x="120" y="1302" width="840" height="13" fill="#BBAE93" stroke="none" />
+  </g>
+
+  <!-- Low Garden Walls (Left & Right) -->
+  <g stroke="#7C5E4E" stroke-width="2.8" stroke-linejoin="round">
+    <rect x="0" y="1145" width="125" height="170" fill="#F3E6C8" />
+    <rect x="0" y="1135" width="132" height="18" rx="4" fill="#D9C8A3" />
+    <rect x="955" y="1145" width="125" height="170" fill="#F3E6C8" />
+    <rect x="948" y="1135" width="132" height="18" rx="4" fill="#D9C8A3" />
+  </g>
+
+  <!-- Tropical Potted Plants & Garden Shrubs (Cel-Shaded) -->
+  <g stroke="#5A7A4E" stroke-width="2.5" stroke-linejoin="round">
+    <!-- Left shrub cluster -->
+    <ellipse cx="75" cy="1270" rx="75" ry="48" fill="#67BF63" />
+    <ellipse cx="32" cy="1290" rx="52" ry="38" fill="#4FA851" />
+    <!-- Yellow hibiscus / frangipani accents -->
+    <circle cx="55" cy="1252" r="9" fill="#FACC15" stroke="#B45309" stroke-width="2" />
+    <circle cx="98" cy="1268" r="8" fill="#FDE047" stroke="#B45309" stroke-width="2" />
+
+    <!-- Right terracotta pot + tropical leaves -->
+    <path d="M902 1170 C875 1120, 895 1075, 945 1095 C955 1055, 1005 1065, 1000 1110 C1040 1105, 1055 1155, 1010 1180 Z" fill="#5CB85C" />
+    <polygon points="915,1175 995,1175 982,1265 928,1265" fill="#C96F48" stroke="#7C5E4E" />
+    <rect x="907" y="1165" width="96" height="16" rx="5" fill="#DA825B" stroke="#7C5E4E" />
+
+    <!-- Right low shrub -->
+    <ellipse cx="1015" cy="1282" rx="68" ry="42" fill="#67BF63" />
+    <circle cx="990" cy="1272" r="8" fill="#FB7185" stroke="#9F1239" stroke-width="2" />
+  </g>
+
+  <!-- Open Paved Front Yard Floor (y = 1315..1920) -->
+  <rect x="0" y="1315" width="1080" height="605" fill="url(#chibiYardFloor)" />
+  <line x1="0" y1="1315" x2="1080" y2="1315" stroke="#A6987D" stroke-width="3" />
+
+  <!-- Subtle Cel-Shaded Paving Bands & Side Grass Strips -->
+  <g>
+    <!-- Soft grass edges framing the bottom corners without cluttering character feet -->
+    <polygon points="0,1315 115,1315 65,1920 0,1920" fill="#77C363" />
+    <polygon points="965,1315 1080,1315 1080,1920 1015,1920" fill="#77C363" />
+    <line x1="115" y1="1315" x2="65" y2="1920" stroke="#5E9E4D" stroke-width="2.5" />
+    <line x1="965" y1="1315" x2="1015" y2="1920" stroke="#5E9E4D" stroke-width="2.5" />
+
+    <!-- Subtle paving stone lines -->
+    <line x1="98" y1="1495" x2="982" y2="1495" stroke="#CBBFA3" stroke-width="2.5" opacity="0.7" />
+    <line x1="80" y1="1685" x2="1000" y2="1685" stroke="#CBBFA3" stroke-width="2.5" opacity="0.6" />
+    <!-- Soft house shadow cast onto terrace floor -->
+    <rect x="120" y="1315" width="840" height="24" fill="#C9BC9F" opacity="0.6" />
+  </g>
+</svg>

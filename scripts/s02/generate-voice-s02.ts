@@ -4,10 +4,12 @@ import { execFileSync } from "node:child_process";
 import crypto from "node:crypto";
 import fs from "node:fs";
 import path from "node:path";
-import type { S02EpisodeData } from "../../src/s02/types";
+import type { S02EpisodeData } from "../../src/shared/types/episode";
 
 const ROOT = process.cwd();
-const EPISODES_DIR = path.join(ROOT, "content", "seasons", "s02");
+const seasonIdx = process.argv.indexOf("--season");
+const SEASON = seasonIdx >= 0 && process.argv[seasonIdx + 1] ? process.argv[seasonIdx + 1] : "s02";
+const EPISODES_DIR = path.join(ROOT, "content", "seasons", SEASON);
 const VOICE_PUBLIC_DIR = path.join(ROOT, "public", "assets", "audio", "voiceover");
 const VENV_PYTHON =
   process.platform === "win32"
