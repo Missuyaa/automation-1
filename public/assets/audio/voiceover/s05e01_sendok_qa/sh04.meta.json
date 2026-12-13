@@ -1,0 +1,12 @@
+{
+  "hash": "0c14c0168eb013ee860c1806b3610694966d27dcf5a63c7aa7f38bc1be9318ee",
+  "ok": true,
+  "tier": "nina",
+  "model": "arbotts_v2_nina_fp32.onnx",
+  "lang": "id",
+  "speed": 0.97,
+  "sampling_rate": 22050,
+  "duration_sec": 6.175,
+  "latency_ms": 773.3,
+  "out": "C:\\first-video\\public\\assets\\audio\\voiceover\\s05e01_sendok_qa\\sh04.wav"
+}

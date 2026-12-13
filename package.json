@@ -15,12 +15,14 @@
     "@remotion/media": "4.0.549",
     "@remotion/shapes": "4.0.549",
     "@remotion/transitions": "4.0.549",
+    "@types/three": "^0.187.0",
     "dotenv": "^18.0.10",
     "googleapis": "^191.0.0",
     "lucide-react": "^1.89.0",
     "react": "19.3.1",
     "react-dom": "19.3.1",
     "remotion": "4.0.549",
+    "three": "^0.187.0",
     "zod": "4.6.7"
   },
   "devDependencies": {

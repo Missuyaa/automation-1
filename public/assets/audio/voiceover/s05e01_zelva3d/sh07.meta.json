@@ -1,0 +1,12 @@
+{
+  "hash": "00566e46053b16c178b9c485f4ee6f3a2467630941384935a61a172189009f37",
+  "ok": true,
+  "tier": "nina",
+  "model": "arbotts_v2_nina_fp32.onnx",
+  "lang": "id",
+  "speed": 0.97,
+  "sampling_rate": 22050,
+  "duration_sec": 2.882,
+  "latency_ms": 476.7,
+  "out": "C:\\first-video\\public\\assets\\audio\\voiceover\\s05e01_zelva3d\\sh07.wav"
+}

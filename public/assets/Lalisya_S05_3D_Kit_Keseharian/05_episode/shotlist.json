@@ -1,0 +1,324 @@
+{
+  "season": "s05",
+  "theme": "Keseharian Lalisya",
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "episodes": [
+    {
+      "id": "S05E01",
+      "title": "Satu Sandal ke Mana?",
+      "locationReference": "referensi_asli/lokasi/teras.webp",
+      "continuity": "Bangku kayu, keset, dan sepasang sandal biru. Satu sandal segaris dengan kaki bangku dari sudut berdiri. Pertahankan posisi sandal sampai benar-benar diambil.",
+      "shots": [
+        {
+          "id": "S05E01_SH01",
+          "startFrame": 0,
+          "endFrameExclusive": 60,
+          "pov": "POV berdiri",
+          "action": "Satu sandal di depan bangku. Kaki bangku menutup sandal kedua. Kaki telanjang Lalisya berhenti sebelum menginjaknya.",
+          "dialogue": "",
+          "clipFilename": "S05E01_SH01.mp4"
+        },
+        {
+          "id": "S05E01_SH02",
+          "startFrame": 60,
+          "endFrameExclusive": 150,
+          "pov": "Medium tiga perempat",
+          "action": "Tatap sandal, lalu tatap keset. Lalisya mundur setapak sambil memutar kepala ke pintu.",
+          "dialogue": "Tadi aku taruhnya berdua, kok.",
+          "clipFilename": "S05E01_SH02.mp4"
+        },
+        {
+          "id": "S05E01_SH03",
+          "startFrame": 150,
+          "endFrameExclusive": 255,
+          "pov": "Close-up",
+          "action": "Lalisya mengangkat alis dan bergerak mulai jongkok. Jeda sebelum kamera turun.",
+          "dialogue": "Maksudnya gimana, sih?",
+          "clipFilename": "S05E01_SH03.mp4"
+        },
+        {
+          "id": "S05E01_SH04",
+          "startFrame": 255,
+          "endFrameExclusive": 375,
+          "pov": "POV dekat lantai",
+          "action": "Turun ke sejajar lantai dan geser kamera sedikit. Sandal kedua terlihat di belakang kaki bangku.",
+          "dialogue": "Oh. Di balik situ!",
+          "clipFilename": "S05E01_SH04.mp4"
+        },
+        {
+          "id": "S05E01_SH05",
+          "startFrame": 375,
+          "endFrameExclusive": 525,
+          "pov": "Insert tangan dan sandal",
+          "action": "Ambil sandal kedua dan letakkan sejajar. Potong ketika kedua telapak masuk ke sandal.",
+          "dialogue": "",
+          "clipFilename": "S05E01_SH05.mp4"
+        },
+        {
+          "id": "S05E01_SH06",
+          "startFrame": 525,
+          "endFrameExclusive": 660,
+          "pov": "Medium dari sisi teras",
+          "action": "Lalisya menoleh ke bangku sekali lagi sambil melangkah pergi. Tahan sebentar pada bangku sebelum cut akhir.",
+          "dialogue": "Besok aku taruh di depan bangku aja.",
+          "clipFilename": "S05E01_SH06.mp4"
+        }
+      ],
+      "durationInFrames": 660
+    },
+    {
+      "id": "S05E02",
+      "title": "Jepitan Terakhir",
+      "locationReference": "referensi_asli/lokasi/laundry.webp",
+      "continuity": "Letakkan tali jemur di area beratap dekat ruang laundry. Siapkan kaus kuning dengan satu jepitan biru dan handuk kecil di sisi kiri dengan dua jepitan biru pada tali yang sama. Kaus terbawa angin pelan sehingga ujungnya naik turun.",
+      "shots": [
+        {
+          "id": "S05E02_SH01",
+          "startFrame": 0,
+          "endFrameExclusive": 60,
+          "pov": "Insert sejajar tali jemur",
+          "action": "Sudut kaus kuning tanpa jepitan terlepas dan turun. Satu jepitan yang sudah terpasang menahan sisi lain.",
+          "dialogue": "",
+          "clipFilename": "S05E02_SH01.mp4"
+        },
+        {
+          "id": "S05E02_SH02",
+          "startFrame": 60,
+          "endFrameExclusive": 159,
+          "pov": "Medium dari sisi bak",
+          "action": "Lalisya meraba dasar keranjang jepitan dengan satu tangan. Ia lalu melirik kaus.",
+          "dialogue": "Tinggal satu ujung, tapi jepitannya habis.",
+          "clipFilename": "S05E02_SH02.mp4"
+        },
+        {
+          "id": "S05E02_SH03",
+          "startFrame": 159,
+          "endFrameExclusive": 258,
+          "pov": "POV menyusuri tali",
+          "action": "Tatapan menyusuri tali sampai ke handuk kecil yang punya dua jepitan. Beri jeda saat menemukannya.",
+          "dialogue": "Handuk kecilnya punya dua.",
+          "clipFilename": "S05E02_SH03.mp4"
+        },
+        {
+          "id": "S05E02_SH04",
+          "startFrame": 258,
+          "endFrameExclusive": 396,
+          "pov": "Insert tangan",
+          "action": "Lebarkan pegangan handuk pada jepitan kiri agar handuk tetap menggantung stabil. Potong ke tangan mengambil jepitan kanan.",
+          "dialogue": "",
+          "clipFilename": "S05E02_SH04.mp4"
+        },
+        {
+          "id": "S05E02_SH05",
+          "startFrame": 396,
+          "endFrameExclusive": 561,
+          "pov": "Medium sejajar kaus",
+          "action": "Lalisya menjepit sisi bebas kaus. Ia mengikuti gerak kain dengan raut serius, lalu lega saat kaus tetap menempel.",
+          "dialogue": "Nah, sekarang gantian.",
+          "clipFilename": "S05E02_SH05.mp4"
+        },
+        {
+          "id": "S05E02_SH06",
+          "startFrame": 561,
+          "endFrameExclusive": 690,
+          "pov": "Wide tali jemur",
+          "action": "Kaus dan handuk bergerak ringan tertiup angin. Lalisya mengangkat keranjang kosong dan masuk rumah.",
+          "dialogue": "Selesai!",
+          "clipFilename": "S05E02_SH06.mp4"
+        }
+      ],
+      "durationInFrames": 690
+    },
+    {
+      "id": "S05E03",
+      "title": "Kursiku Dipakai",
+      "locationReference": "referensi_asli/lokasi/ruang-keluarga.webp",
+      "continuity": "Satu kursi rotan pendek dengan bantal, karpet, buku gambar dan seekor kucing belang krem. Pertahankan pola bulu, posisi kucing dan bantal. Akting kucing cukup kedip, angkat kepala, dan gerak ekor.",
+      "shots": [
+        {
+          "id": "S05E03_SH01",
+          "startFrame": 0,
+          "endFrameExclusive": 69,
+          "pov": "Insert dari samping kursi",
+          "action": "Tangan Lalisya hampir menyentuh bantal. Ekor kucing muncul dari sisi bantal. Tangan berhenti.",
+          "dialogue": "",
+          "clipFilename": "S05E03_SH01.mp4"
+        },
+        {
+          "id": "S05E03_SH02",
+          "startFrame": 69,
+          "endFrameExclusive": 162,
+          "pov": "Medium 3/4",
+          "action": "Lalisya mengintip kursi sambil memegang buku gambar. Kucing membuka mata sedikit.",
+          "dialogue": "Oh, ada yang duluan.",
+          "clipFilename": "S05E03_SH02.mp4"
+        },
+        {
+          "id": "S05E03_SH03",
+          "startFrame": 162,
+          "endFrameExclusive": 264,
+          "pov": "POV Lalisya",
+          "action": "Kucing mengangkat kepala seperlunya lalu melipat kaki kembali. Kamera tetap setinggi Lalisya.",
+          "dialogue": "Boleh pinjam kursinya sebentar?",
+          "clipFilename": "S05E03_SH03.mp4"
+        },
+        {
+          "id": "S05E03_SH04",
+          "startFrame": 264,
+          "endFrameExclusive": 405,
+          "pov": "Medium dari sisi karpet",
+          "action": "Kucing tetap di kursi. Lalisya menurunkan buku ke karpet, lalu duduk bersila.",
+          "dialogue": "Oke. Aku duduk di sini.",
+          "clipFilename": "S05E03_SH04.mp4"
+        },
+        {
+          "id": "S05E03_SH05",
+          "startFrame": 405,
+          "endFrameExclusive": 564,
+          "pov": "Insert buku gambar",
+          "action": "Pakai tekstur goresan sederhana untuk memperlihatkan sketsa kucing meringkuk. Jaga tangan di ujung gambar.",
+          "dialogue": "",
+          "clipFilename": "S05E03_SH05.mp4"
+        },
+        {
+          "id": "S05E03_SH06",
+          "startFrame": 564,
+          "endFrameExclusive": 705,
+          "pov": "Wide rendah",
+          "action": "Lalisya mengangkat buku sedikit ke arah kursi dan tersenyum. Kucing kembali menutup mata.",
+          "dialogue": "Sekalian jadi modelku, ya.",
+          "clipFilename": "S05E03_SH06.mp4"
+        }
+      ],
+      "durationInFrames": 705
+    },
+    {
+      "id": "S05E04",
+      "title": "Payung Sudah Siap",
+      "locationReference": "referensi_asli/lokasi/teras.webp",
+      "continuity": "Payung lipat di dalam pintu, sandal, dan ubin teras. Pada awal adegan tetes hujan terlihat di bagian halaman yang terbuka. Tetapkan posisi pintu dan arah cahaya; hujan mulai reda pada pertengahan cerita.",
+      "shots": [
+        {
+          "id": "S05E04_SH01",
+          "startFrame": 0,
+          "endFrameExclusive": 66,
+          "pov": "Insert ujung teras",
+          "action": "Tetes hujan mengenai bagian ubin yang terbuka. Kaki Lalisya berhenti di batas teras yang kering.",
+          "dialogue": "",
+          "clipFilename": "S05E04_SH01.mp4"
+        },
+        {
+          "id": "S05E04_SH02",
+          "startFrame": 66,
+          "endFrameExclusive": 165,
+          "pov": "Medium dari samping pintu",
+          "action": "Lalisya melirik halaman dan langsung berbalik masuk.",
+          "dialogue": "Sebentar. Ambil payung dulu.",
+          "clipFilename": "S05E04_SH02.mp4"
+        },
+        {
+          "id": "S05E04_SH03",
+          "startFrame": 165,
+          "endFrameExclusive": 291,
+          "pov": "Dari balik bahu",
+          "action": "Tangan mengambil payung lipat dari dekat pintu. Lalisya berjalan kembali ke teras dengan payung masih tertutup.",
+          "dialogue": "",
+          "clipFilename": "S05E04_SH03.mp4"
+        },
+        {
+          "id": "S05E04_SH04",
+          "startFrame": 291,
+          "endFrameExclusive": 420,
+          "pov": "POV ke halaman",
+          "action": "Tetes terakhir berhenti menyentuh ubin. Sinar muncul tipis di permukaan basah.",
+          "dialogue": "Eh? Udah reda?",
+          "clipFilename": "S05E04_SH04.mp4"
+        },
+        {
+          "id": "S05E04_SH05",
+          "startFrame": 420,
+          "endFrameExclusive": 570,
+          "pov": "Medium dari sisi halaman",
+          "action": "Lalisya memandang payung, berpikir sebentar dan menyampirkannya di lengan.",
+          "dialogue": "Ya udah. Aku bawa aja.",
+          "clipFilename": "S05E04_SH05.mp4"
+        },
+        {
+          "id": "S05E04_SH06",
+          "startFrame": 570,
+          "endFrameExclusive": 720,
+          "pov": "Dari belakang",
+          "action": "Lalisya keluar lewat jalur depan teras. Satu tetes sisa air jatuh dari ujung atap ke lantai di belakangnya. Ia menoleh dan lanjut jalan.",
+          "dialogue": "Siapa tahu hujan lagi.",
+          "clipFilename": "S05E04_SH06.mp4"
+        }
+      ],
+      "durationInFrames": 720
+    },
+    {
+      "id": "S05E05",
+      "title": "Meja Sudah Rapi",
+      "locationReference": "referensi_asli/lokasi/ruang-belajar.webp",
+      "continuity": "Meja kayu, buku tulis, penghapus, kotak pensil kosong, dan satu pensil. Pensil terlihat terselip di belakang telinga pada shot pertanyaan; framing awal menutup sisi telinga itu.",
+      "shots": [
+        {
+          "id": "S05E05_SH01",
+          "startFrame": 0,
+          "endFrameExclusive": 60,
+          "pov": "Top-down sebagian meja",
+          "action": "Lalisya meratakan tumpukan buku, menggeser penghapus dan membuka kotak pensil. Kotaknya kosong.",
+          "dialogue": "",
+          "clipFilename": "S05E05_SH01.mp4"
+        },
+        {
+          "id": "S05E05_SH02",
+          "startFrame": 60,
+          "endFrameExclusive": 153,
+          "pov": "Medium tiga perempat",
+          "action": "Ia memeriksa kotak lagi. Pensil tampak sedikit di balik telinga, cukup terlihat oleh penonton.",
+          "dialogue": "Lho, tadi pensilku ada.",
+          "clipFilename": "S05E05_SH02.mp4"
+        },
+        {
+          "id": "S05E05_SH03",
+          "startFrame": 153,
+          "endFrameExclusive": 273,
+          "pov": "POV cepat ke meja dan lantai",
+          "action": "Pandangan menyapu sisi meja dan di bawah kursi. Gunakan dua cut pendek dengan orientasi meja yang sama.",
+          "dialogue": "",
+          "clipFilename": "S05E05_SH03.mp4"
+        },
+        {
+          "id": "S05E05_SH04",
+          "startFrame": 273,
+          "endFrameExclusive": 408,
+          "pov": "Close-up sisi kepala",
+          "action": "Lalisya menyelipkan rambut di balik telinga. Ujung jari menyentuh pensil. Beri reaksi kecil sebelum ia mengambilnya.",
+          "dialogue": "Oh. Ikut pindah ke sini.",
+          "clipFilename": "S05E05_SH04.mp4"
+        },
+        {
+          "id": "S05E05_SH05",
+          "startFrame": 408,
+          "endFrameExclusive": 561,
+          "pov": "Insert buku terbuka",
+          "action": "Pensil menyentuh halaman dan membuat garis pertama. Gambar garis di Remotion bila kontak generatif meleset.",
+          "dialogue": "",
+          "clipFilename": "S05E05_SH05.mp4"
+        },
+        {
+          "id": "S05E05_SH06",
+          "startFrame": 561,
+          "endFrameExclusive": 702,
+          "pov": "Medium dari depan meja",
+          "action": "Lalisya mulai menulis. Ia mengecek telinga satunya sebentar, lalu tertawa kecil.",
+          "dialogue": "Yang ini aman.",
+          "clipFilename": "S05E05_SH06.mp4"
+        }
+      ],
+      "durationInFrames": 702
+    }
+  ]
+}

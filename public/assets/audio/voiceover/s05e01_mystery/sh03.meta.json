@@ -1,0 +1,12 @@
+{
+  "hash": "898497ecaeaca7dec68c351d5ac9dc89da2aeaca3014e6e536782806243bbfd9",
+  "ok": true,
+  "tier": "nina",
+  "model": "arbotts_v2_nina_fp32.onnx",
+  "lang": "id",
+  "speed": 0.97,
+  "sampling_rate": 22050,
+  "duration_sec": 3.228,
+  "latency_ms": 638.6,
+  "out": "C:\\first-video\\public\\assets\\audio\\voiceover\\s05e01_mystery\\sh03.wav"
+}

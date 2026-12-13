@@ -1,0 +1,13 @@
+# Prompt Antigravity · S05 Keseharian Lalisya
+
+Kerjakan S05 di proyek Remotion first-video. Periksa struktur data episode, audio Nina, caption, dan registrasi Composition yang dipakai proyek. Gunakan naskah paket dan shotlist.json sebagai data editorial. Tambahkan komposisi dan aset dengan jalur khusus S05. Pertahankan hasil S01–S04.
+
+## Buat gambar dan klip dari aset asli
+
+1. Pakai referensi_asli/karakter/turnaround-asli.png dan ekspresi-asli.png untuk membuat satu referensi desain Lalisya versi animasi 3D. Pertahankan rambut bob cokelat tua, jepit segitiga kuning di kanan anatomis, sweater biru dan celana navy. Gunakan proporsi anak usia sekolah, mata ekspresif, kain matte, tekstur halus, dan cahaya lembut. Untuk shot di dalam rumah atau sebelum memakai sandal, ikuti catatan kostum di naskah.
+2. Buat gambar awal baru untuk tiap shot dari referensi identitas 3D yang sama, gambar lokasi asli dan deskripsi shot. Buat gambar akhir saat perubahan pose atau posisi benda menentukan alur. Terjemahkan latar asli menjadi ruang 3D yang konsisten. Tetapkan sumbu kamera, lokasi benda, serta arah cahaya. Aset episode kucing cukup satu desain kucing belang krem yang konsisten.
+3. Gunakan Seedance yang sudah tersedia dan diotorisasi di lingkungan ini untuk mengubah gambar menjadi klip pendek. Pakai satu aksi utama per klip. Buat gerak Lalisya berurutan: mata menemukan benda, kepala mengikuti, lalu tangan merespons. Pakai gerak sekunder yang masuk akal seperti kain jemuran bergoyang, kedip, atau ekor bergerak sedikit. Jaga ekspresi tetap natural. Untuk tangan atau kontak benda yang berubah bentuk, pecah menjadi insert singkat dan gunakan layer Remotion bila perlu. Jika akses Seedance belum tersedia, siapkan job per shot berisi prompt dan referensi yang siap diimpor, lalu pakai animatic untuk memeriksa alur.
+4. Susun klip dalam Remotion pada 1080 × 1920 dan 30 fps. Di Remotion, atur cut, gerak kamera sederhana bila dibutuhkan, detail visual yang harus presisi, voice-over Nina, dan caption Indonesia. Matikan audio bawaan klip. Bawa preferensi S04 untuk suara Nina tanpa efek tambahan sebagai default. Sinkronkan caption ke WAV nyata.
+5. Render E01 dulu. Pakai timeline untuk memeriksa apakah penonton sudah melihat masalah pada dua detik pertama dan memahami reveal saat kamera turun. Cek slide kaki, jari, arah tatapan, lokasi jepit, dan konsistensi dua sandal. Lanjut E02–E05 setelah pilot siap. Catat shot yang masih animatic serta nama file render yang sudah selesai.
+
+Gunakan 05_episode/shotlist.json sebagai sumber waktu awal. Sesuaikan panjang dialog dan batas frame sesudah WAV Nina tersedia. Bedakan klip final dan animatic melalui nama keluaran.

@@ -92,7 +92,7 @@ export interface S02Scene {
   /** Per-frame normalized RMS speech energy (0..1 at 30fps) measured from WAV */
   speechEnvelope?: number[];
   sfxCues?: Array<{
-    sfx: "whoosh" | "data-reveal" | "impact" | "interface" | "riser" | "final-transition";
+    sfx: string;
     offsetSec: number;
     volume?: number;
   }>;

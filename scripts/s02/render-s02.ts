@@ -19,8 +19,6 @@ function buildCleanYouTubeDescription(ep: S02EpisodeData): string {
     "Referensi Ilmiah:",
     ...ep.sources.map((s) => `- ${s}`),
     "",
-    "Narasi Bahasa Indonesia dibuat secara lokal menggunakan ArboTTS Nina.",
-    "",
     ep.hashtags.join(" "),
   ];
   return lines.join("\n");
@@ -120,6 +118,10 @@ function main() {
         videoPath,
         "--codec=h264",
         "--audio-codec=aac",
+        "--image-format=png",
+        "--crf=14",
+        "--x264-preset=slow",
+        "--pixel-format=yuv420p",
         `--concurrency=${concurrency}`,
         licenseFlag,
       ]

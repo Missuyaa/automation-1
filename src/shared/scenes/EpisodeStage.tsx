@@ -70,11 +70,19 @@ function mapExpression(expr: string): ChibiExpression {
  * 80% Third-Person / 20% First-Person & Scientific Hybrid Scene Renderer.
  * Ensures full-body characters, catchphrase gesture + branded transition, and beat-matched actions.
  */
+export type SceneOverrideRenderer = (params: {
+  episodeId: string;
+  scene: S02Scene;
+  sceneDurationFrames: number;
+  speechEnergy: number;
+}) => React.ReactNode | null;
+
 const HybridSceneRenderer: React.FC<{
   episodeId: string;
   scene: S02Scene;
   sceneDurationFrames: number;
-}> = ({ episodeId, scene, sceneDurationFrames }) => {
+  renderSceneOverride?: SceneOverrideRenderer;
+}> = ({ episodeId, scene, sceneDurationFrames, renderSceneOverride }) => {
   const frame = useCurrentFrame();
   const { fps } = useVideoConfig();
 
@@ -109,17 +117,26 @@ const HybridSceneRenderer: React.FC<{
         ? "establishing"
         : "medium";
 
+  // S03E02 Sink POV & Surfactant Explainer should NOT override the shared catchphrase opening
   const isSinkPov =
+    !isCatchphrase &&
     episodeId === "S03E02" &&
     (scene.id === "s03e02-s1" || scene.id === "s03e02-s3" || scene.id === "s03e02-s4");
 
   const isSurfactantExplainer =
+    !isCatchphrase &&
     episodeId === "S03E02" &&
     (scene.id === "s03e02-s6" || scene.id === "s03e02-s7" || scene.id === "s03e02-s8");
 
+  const overrideNode = renderSceneOverride
+    ? renderSceneOverride({ episodeId, scene, sceneDurationFrames, speechEnergy })
+    : null;
+
   return (
     <AbsoluteFill style={{ overflow: "hidden" }}>
-      {isSinkPov ? (
+      {overrideNode ? (
+        overrideNode
+      ) : isSinkPov ? (
         <KitchenSinkPov
           stage={
             scene.id === "s03e02-s1"
@@ -191,6 +208,19 @@ const HybridSceneRenderer: React.FC<{
                 ch.id === "lalisya"
               );
               let poseState = interpolateChibiPose(poseId, poseId, 1);
+
+              // Pilot opening gesture timing: confused turn (0..0.32s) -> catchphrase camera point (0.32s..end)
+              if (isCatchphrase && isSitting && ch.id === "lalisya") {
+                const turnBlend = interpolate(localSec, [0.05, 0.35], [0, 1], {
+                  extrapolateLeft: "clamp",
+                  extrapolateRight: "clamp",
+                });
+                poseState = interpolateChibiPose(
+                  "sitting_confused_turn",
+                  "sitting_catchphrase_camera",
+                  turnBlend
+                );
+              }
 
               // Coordinated two-character contact interaction (e.g., Bimo gently tickling Lalisya's forearm)
               const lalisyaPlacement = scene.characters.find((c) => c.id === "lalisya");
@@ -623,7 +653,10 @@ const CaptionsOverlay: React.FC<{ episode: S02EpisodeData }> = ({ episode }) => 
   );
 };
 
-export const EpisodeStage: React.FC<{ episode: S02EpisodeData }> = ({ episode }) => {
+export const EpisodeStage: React.FC<{
+  episode: S02EpisodeData;
+  renderSceneOverride?: SceneOverrideRenderer;
+}> = ({ episode, renderSceneOverride }) => {
   const { fps } = useVideoConfig();
 
   return (
@@ -639,6 +672,7 @@ export const EpisodeStage: React.FC<{ episode: S02EpisodeData }> = ({ episode })
               episodeId={episode.id}
               scene={scene}
               sceneDurationFrames={durationInFrames}
+              renderSceneOverride={renderSceneOverride}
             />
           </Sequence>
         );

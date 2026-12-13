@@ -1,0 +1,12 @@
+{
+  "hash": "c5f56db5982a7b9a0376a1001237bc2bbeda0268add41d9da61e8ccc09745a0c",
+  "ok": true,
+  "tier": "nina",
+  "model": "arbotts_v2_nina_fp32.onnx",
+  "lang": "id",
+  "speed": 0.97,
+  "sampling_rate": 22050,
+  "duration_sec": 2.375,
+  "latency_ms": 468.5,
+  "out": "C:\\first-video\\public\\assets\\audio\\voiceover\\s05e01_ladasabun\\sh10.wav"
+}

@@ -1,13 +1,13 @@
 {
-  "hash": "8df8869a60112e6fd00be861469039d7c8d1bae1a67a5254efce422a96f809f0",
+  "hash": "a286d87b4d9e4a2d7143f5e3860c94849eec784a1d2185650e217ab74e4ff88f",
   "ok": true,
   "tier": "nina",
   "model": "arbotts_v2_nina_fp32.onnx",
   "lang": "id",
   "speed": 0.97,
   "sampling_rate": 22050,
-  "duration_sec": 3.782,
-  "latency_ms": 775.5,
+  "duration_sec": 3.597,
+  "latency_ms": 449.3,
   "out": "C:\\first-video\\public\\assets\\audio\\voiceover\\s03e03\\s03e03-s1.wav",
-  "generatedAt": "2026-12-11T15:44:52.238Z"
+  "generatedAt": "2026-12-12T10:56:10.062Z"
 }
