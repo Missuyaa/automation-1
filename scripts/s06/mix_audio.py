@@ -1,13 +1,15 @@
 import json
 import os
 import subprocess
+import sys
 import tempfile
 import wave
 import numpy as np
 
 ROOT = os.getcwd()
-EP_PATH = os.path.join(ROOT, "content", "seasons", "s06", "e01.json")
-OUT_WAV = os.path.join(ROOT, "public", "assets", "audio", "s06e01_master.wav")
+EP_KEY = sys.argv[1] if len(sys.argv) > 1 else "e01"
+EP_PATH = os.path.join(ROOT, "content", "seasons", "s06", f"{EP_KEY}.json")
+OUT_WAV = os.path.join(ROOT, "public", "assets", "audio", f"s06{EP_KEY}_master.wav")
 FFMPEG_EXE = os.path.join(ROOT, "node_modules", "@remotion", "compositor-win32-x64-msvc", "ffmpeg.exe")
 TARGET_SR = 44100
 

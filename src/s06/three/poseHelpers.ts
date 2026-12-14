@@ -1,6 +1,6 @@
 import * as THREE from "three";
+import type { StickmanExpression } from "../engine/Character3DRig";
 import type { PenaltyWorld } from "./PenaltyWorld";
-import type { StickmanExpression, StickmanPoseState } from "./Stickman2DRig";
 
 function clamp01(v: number) {
   return Math.max(0, Math.min(1, v));
@@ -11,8 +11,7 @@ function lerp(a: number, b: number, t: number) {
 }
 
 /**
- * Grounded sidestep-walking goalkeeper along the goal line (x = 0 -> -1.95m, staying inside the 3.66m post).
- * When catching=true, brings BOTH gloves together at (-1.95, 0.78, 0.48) to catch and hold the ball.
+ * 3D diving/sidestepping goalkeeper along the goal line (x = 0 -> -1.95m).
  */
 export function poseKeeper2D(
   world: PenaltyWorld,
@@ -27,82 +26,68 @@ export function poseKeeper2D(
   const xPos = lerp(0, -1.95, t);
   const zPos = lerp(0, 0.25, t);
   world.keeper.group.position.set(xPos, 0, zPos);
+  world.keeper.group.rotation.y = 0; // faces +Z (toward penalty spot)
 
-  // Alternating sidestep stride cycle (2.5 steps across movement) with synchronized opposite arm swing!
-  const stepWave = Math.sin(t * Math.PI * 5);
-  const strideOpen = t > 0.02 && t < 0.98 ? stepWave * 0.36 : 0.14;
-  const stepBounce = t > 0.02 && t < 0.98 ? Math.abs(stepWave) * 0.12 : 0;
+  const diveArc = Math.sin(t * Math.PI) * 0.22;
+  const isDiving = t > 0.15;
 
-  // When catching the ball, both arms reach forward/left together to clasp the ball!
-  const leftArmAng = opts?.catching ? -0.95 : lerp(-0.45, -1.25, t) - strideOpen * 0.45;
-  const rightArmAng = opts?.catching ? -0.65 : lerp(0.45, 0.75, t) + strideOpen * 0.55;
-
-  const state: StickmanPoseState = {
-    crouch: opts?.crouchOverride ?? lerp(0.2, 0.32, t) + stepBounce,
-    leanDeg: opts?.catching ? 10 : lerp(0, 14, t),
-    leftArmAngle: leftArmAng,
-    leftElbowBend: opts?.catching ? -0.35 : lerp(0.45, 0.15, t),
-    rightArmAngle: rightArmAng,
-    rightElbowBend: opts?.catching ? 0.35 : lerp(-0.45, -0.3, t),
-    leftHipAngle: -0.16 - strideOpen,
-    leftKneeBend: 0.24 + stepBounce,
-    rightHipAngle: 0.16 + strideOpen * 0.8,
-    rightKneeBend: -0.22 - stepBounce * 0.5,
-    gloveClose: clamp01(gloveClose),
-    headTiltDeg: lerp(0, -6, t),
-    headTurn: opts?.headTurn ?? lerp(0, 0.45, t),
+  world.keeper.applyPose({
+    pelvisY:
+      (opts?.crouchOverride !== undefined ? 0.72 - opts.crouchOverride * 0.16 : lerp(0.68, 0.62, t)) +
+      diveArc,
+    torsoPitch: lerp(0.12, 0.2, t),
+    torsoRoll: isDiving ? lerp(0, 0.55, t) : 0, // leans toward -X (keeper's right)!
+    headPitch: -0.08,
+    headYaw: opts?.headTurn ?? lerp(0, 0.35, t),
+    leftShoulderZ: opts?.catching ? 1.05 : lerp(0.35, 1.35, t),
+    leftShoulderX: opts?.catching ? -0.95 : -0.45,
+    leftElbowX: opts?.catching ? -0.35 : -0.4,
+    rightShoulderZ: opts?.catching ? 0.55 : lerp(-0.35, 0.65, t),
+    rightShoulderX: opts?.catching ? -0.9 : opts?.brushKnee ? -0.8 : -0.35,
+    rightElbowX: opts?.brushKnee ? -0.9 : -0.45,
+    leftHipX: -0.25,
+    leftHipZ: lerp(0.08, 0.32, t),
+    leftKneeX: 0.45,
+    rightHipX: -0.18,
+    rightHipZ: lerp(-0.08, -0.38, t),
+    rightKneeX: 0.35,
     expression,
     lookX,
     lookY,
+    gloveClose,
     sweatDrop: expression === "shocked",
-  };
-
-  if (opts?.brushKnee && opts.brushKnee > 0) {
-    state.rightArmAngle = lerp(state.rightArmAngle, 0.35, opts.brushKnee);
-    state.rightElbowBend = lerp(state.rightElbowBend, -0.75, opts.brushKnee);
-  }
-
-  world.keeper.update(state, world.camera.position);
+  });
 }
 
 /**
- * Grounded penalty kicker:
- * - facingDir: +1 (facing front/right) or -1 (facing screen-left toward goal in side views SH06/SH07).
- * - simFrame -20..-5: approaches from behind (z = 13.6 -> 11.18) with alternating strides.
- * - simFrame -5: left plant foot plants firmly beside ball (z = 11.18).
- * - simFrame -5..0: right kicking leg swings forward to strike ball at simFrame = 0.
+ * 3D penalty kicker facing -Z (toward goal at z=0).
  */
 export function poseKicker2D(world: PenaltyWorld, simFrame: number, facingDir: -1 | 1 = 1) {
   const approachT = clamp01((simFrame + 20) / 15);
   const zPos = lerp(13.6, 11.18, approachT);
-  world.kicker.group.position.set(-0.18, 0, zPos);
+  world.kicker.group.position.set(-0.22, 0, zPos);
+  world.kicker.group.rotation.y = facingDir < 0 ? Math.PI - 0.12 : Math.PI; // faces -Z (toward goal at z=0)
 
-  const runStride = simFrame < -5 ? Math.sin(approachT * Math.PI * 3.5) * 0.36 * facingDir : 0;
+  const runStride = simFrame < -5 ? Math.sin(approachT * Math.PI * 3.5) * 0.45 : 0;
   const swingT = clamp01((simFrame + 5) / 6);
-  const kickAngle =
-    simFrame < -5 ? runStride : lerp(-0.68 * facingDir, 0.78 * facingDir, swingT);
+  const kickHipX = simFrame < -5 ? runStride : lerp(0.75, -0.95, swingT);
 
-  const state: StickmanPoseState = {
-    crouch: lerp(0.12, 0.22, approachT),
-    leanDeg: lerp(-3, 10, swingT) * facingDir,
-    // Opposite arm swings forward in sync with leg stride during run-up!
-    leftArmAngle: simFrame < -5 ? runStride * 0.9 : lerp(-0.35, -0.82, swingT) * facingDir,
-    leftElbowBend: 0.4 * facingDir,
-    rightArmAngle: simFrame < -5 ? -runStride * 0.9 : lerp(0.35, 0.75, swingT) * facingDir,
-    rightElbowBend: -0.4 * facingDir,
-    leftHipAngle: simFrame < -5 ? -runStride : 0.12 * facingDir,
-    leftKneeBend: simFrame < -5 ? 0.25 * facingDir : 0.14 * facingDir,
-    rightHipAngle: kickAngle,
-    rightKneeBend: simFrame < -1 ? 0.45 * facingDir : 0.08 * facingDir,
-    gloveClose: 0,
-    headTiltDeg: lerp(0, 5, swingT) * facingDir,
-    headTurn: facingDir < 0 ? -0.85 : 0.25,
+  world.kicker.applyPose({
+    pelvisY: lerp(0.72, 0.68, approachT),
+    torsoPitch: lerp(0.08, -0.12, swingT),
+    leftShoulderX: simFrame < -5 ? -runStride * 0.8 : lerp(-0.4, 0.5, swingT),
+    leftShoulderZ: 0.32,
+    leftElbowX: -0.45,
+    rightShoulderX: simFrame < -5 ? runStride * 0.8 : lerp(0.4, -0.6, swingT),
+    rightShoulderZ: -0.32,
+    rightElbowX: -0.45,
+    leftHipX: simFrame < -5 ? -runStride : -0.12,
+    leftKneeX: simFrame < -5 ? 0.3 : 0.18,
+    rightHipX: kickHipX,
+    rightKneeX: simFrame < -1 ? 0.55 : 0.1,
     expression: "focused",
-    lookX: 0.3 * facingDir,
-    lookY: 0.2,
-  };
-
-  world.kicker.update(state, world.camera.position);
+    lookY: 0.1,
+  });
 }
 
 export function updateNetRipple(world: PenaltyWorld, netImpact: number) {
@@ -123,16 +108,8 @@ export function updateNetRipple(world: PenaltyWorld, netImpact: number) {
   pos.needsUpdate = true;
 }
 
-/**
- * Position ball along the penalty trajectory:
- * - simFrame <= 0: stationary on penalty spot (0, 0.16, 11).
- * - caught=false: flies from (0, 0.16, 11) to (-3.05, 0.42, 0) at simFrame=15, then into net.
- * - caught=true: flies from (0, 0.16, 11) directly into keeper's gloves at (-1.95, 0.78, 0.48) at simFrame=15,
- *   and STAYS caught in the keeper's hands for simFrame >= 15!
- */
 export function updateBallForSim(world: PenaltyWorld, simFrame: number, caught: boolean) {
   const flightT = clamp01(simFrame / 15);
-  // Subtle parabolic arc so ball visibly rises slightly off the turf after kick
   const arcY = Math.sin(flightT * Math.PI) * 0.24;
 
   if (simFrame <= 0) {
@@ -147,31 +124,30 @@ export function updateBallForSim(world: PenaltyWorld, simFrame: number, caught: 
       world.ball.position.set(bx, by, bz);
       world.ball.rotation.set(-flightT * 10, flightT * 3, 0);
     } else {
-      // Held securely in keeper's blue gloves!
       world.ball.position.set(-1.95, 0.78, 0.48);
       world.ball.rotation.set(-10, 3, 0);
     }
     updateNetRipple(world, 0);
-  } else if (simFrame <= 15) {
-    const bx = lerp(0, -3.05, flightT);
-    const by = lerp(0.16, 0.42, flightT) + arcY;
-    const bz = lerp(11, 0, flightT);
-    world.ball.position.set(bx, by, bz);
-    world.ball.rotation.set(-flightT * 10, flightT * 3, 0);
-    updateNetRipple(world, 0);
   } else {
-    const netT = clamp01((simFrame - 15) / 7);
-    const bx = lerp(-3.05, -3.25, netT);
-    const by = lerp(0.42, 0.32, netT);
-    const bz = lerp(0, -1.8, netT);
-    world.ball.position.set(bx, by, bz);
-    world.ball.rotation.set(-10 - netT * 3, 3, 0);
-    updateNetRipple(world, Math.sin(netT * Math.PI * 0.8));
+    if (simFrame <= 15) {
+      const bx = lerp(0, -3.05, flightT);
+      const by = lerp(0.16, 0.42, flightT) + arcY;
+      const bz = lerp(11, 0, flightT);
+      world.ball.position.set(bx, by, bz);
+      world.ball.rotation.set(-flightT * 12, flightT * 4, 0);
+      updateNetRipple(world, 0);
+    } else {
+      const netT = clamp01((simFrame - 15) / 7);
+      world.ball.position.set(-3.05, lerp(0.42, 0.22, netT), lerp(0, -1.65, netT));
+      world.ball.rotation.set(-12 - netT * 3, 4, 0);
+      const rippleEnv = Math.sin(clamp01((simFrame - 17) / 8) * Math.PI);
+      updateNetRipple(world, rippleEnv);
+    }
   }
 
   world.ballShadow.position.set(world.ball.position.x, 0.015, world.ball.position.z);
-  const s = clamp01(1 - world.ball.position.y * 0.18);
-  world.ballShadow.scale.setScalar(s);
+  const hScale = Math.max(0.55, 1 - world.ball.position.y * 0.28);
+  world.ballShadow.scale.setScalar(hScale);
 }
 
 export function setCamera(
@@ -180,10 +156,8 @@ export function setCamera(
   target: [number, number, number],
   fov = 46
 ) {
+  camera.fov = fov;
   camera.position.set(pos[0], pos[1], pos[2]);
   camera.lookAt(target[0], target[1], target[2]);
-  if (camera.fov !== fov) {
-    camera.fov = fov;
-    camera.updateProjectionMatrix();
-  }
+  camera.updateProjectionMatrix();
 }

@@ -1,0 +1,712 @@
+{
+  "id": "S06E02",
+  "season": "s06",
+  "episodeNumber": 2,
+  "title": "Chat WA Masuk, Kok Fotonya Macet?",
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "durationInFrames": 1050,
+  "durationSec": 35,
+  "shots": [
+    {
+      "id": "SH01",
+      "shotIndex": 1,
+      "label": "Hook: Chat Masuk, Foto Muter",
+      "clipFile": "",
+      "clipReady": true,
+      "cameraShake": false,
+      "dialogue": "Chat-nya masuk. Fotonya masih muter.",
+      "startFrame": 0,
+      "endFrameExclusive": 95,
+      "durationFrames": 95,
+      "startSec": 0,
+      "endSec": 3.17,
+      "audioDelaySec": 0.08,
+      "audioFile": "assets/audio/voiceover/s06e02_whatsapp/sh01.wav",
+      "sfxFile": "assets/audio/sfx/interface.wav"
+    },
+    {
+      "id": "SH02",
+      "shotIndex": 2,
+      "label": "Medium Dua Ruang: HP yang Sama",
+      "clipFile": "",
+      "clipReady": true,
+      "cameraShake": false,
+      "dialogue": "Padahal dikirim dari HP yang sama.",
+      "startFrame": 95,
+      "endFrameExclusive": 175,
+      "durationFrames": 80,
+      "startSec": 3.17,
+      "endSec": 5.83,
+      "audioDelaySec": 0.08,
+      "audioFile": "assets/audio/voiceover/s06e02_whatsapp/sh02.wav",
+      "sfxFile": "assets/audio/sfx/s04/dry-tap.wav"
+    },
+    {
+      "id": "SH03",
+      "shotIndex": 3,
+      "label": "Push-in Portal: Maksudnya Gimana Sih",
+      "clipFile": "",
+      "clipReady": true,
+      "cameraShake": false,
+      "dialogue": "Maksudnya gimana sih, mari kita bahas.",
+      "startFrame": 175,
+      "endFrameExclusive": 270,
+      "durationFrames": 95,
+      "startSec": 5.83,
+      "endSec": 9,
+      "audioDelaySec": 0.08,
+      "audioFile": "assets/audio/voiceover/s06e02_whatsapp/sh03.wav",
+      "sfxFile": "assets/audio/sfx/riser.wav"
+    },
+    {
+      "id": "SH04",
+      "shotIndex": 4,
+      "label": "Wide Dunia Paket: Teks Langsung Melaju",
+      "clipFile": "",
+      "clipReady": true,
+      "cameraShake": false,
+      "dialogue": "Pesan teks bisa langsung melaju sebagai pesan biasa.",
+      "startFrame": 270,
+      "endFrameExclusive": 376,
+      "durationFrames": 106,
+      "startSec": 9,
+      "endSec": 12.53,
+      "audioDelaySec": 0.08,
+      "audioFile": "assets/audio/voiceover/s06e02_whatsapp/sh04.wav",
+      "sfxFile": "assets/audio/sound-effect/transition-whoosh.mp3"
+    },
+    {
+      "id": "SH05",
+      "shotIndex": 5,
+      "label": "Segel & Unggah Kotak Foto",
+      "clipFile": "",
+      "clipReady": true,
+      "cameraShake": false,
+      "dialogue": "Kalau foto, HP kamu mengunci filenya lalu mengunggahnya dulu.",
+      "startFrame": 376,
+      "endFrameExclusive": 510,
+      "durationFrames": 134,
+      "startSec": 12.53,
+      "endSec": 17,
+      "audioDelaySec": 0.08,
+      "audioFile": "assets/audio/voiceover/s06e02_whatsapp/sh05.wav",
+      "sfxFile": "assets/audio/sfx/s04/tape-slide.wav"
+    },
+    {
+      "id": "SH06",
+      "shotIndex": 6,
+      "label": "Simulasi Gangguan: Unggah Tersendat",
+      "clipFile": "",
+      "clipReady": true,
+      "cameraShake": false,
+      "dialogue": "Kalau unggahnya tersendat, chat bisa tetap jalan sementara foto belum sampai.",
+      "startFrame": 510,
+      "endFrameExclusive": 648,
+      "durationFrames": 138,
+      "startSec": 17,
+      "endSec": 21.6,
+      "audioDelaySec": 0.08,
+      "audioFile": "assets/audio/voiceover/s06e02_whatsapp/sh06.wav",
+      "sfxFile": "assets/audio/sfx/s04/tape-stop.wav"
+    },
+    {
+      "id": "SH07",
+      "shotIndex": 7,
+      "label": "Unggah Selesai & Kirim Kartu Petunjuk",
+      "clipFile": "",
+      "clipReady": true,
+      "cameraShake": false,
+      "dialogue": "Begitu unggahnya selesai, HP penerima dikirimi petunjuk untuk mengambil foto itu.",
+      "startFrame": 648,
+      "endFrameExclusive": 807,
+      "durationFrames": 159,
+      "startSec": 21.6,
+      "endSec": 26.9,
+      "audioDelaySec": 0.08,
+      "audioFile": "assets/audio/voiceover/s06e02_whatsapp/sh07.wav",
+      "sfxFile": "assets/audio/sfx/data-reveal.wav"
+    },
+    {
+      "id": "SH08",
+      "shotIndex": 8,
+      "label": "Ambil dari Penyimpanan & Buka di Penerima",
+      "clipFile": "",
+      "clipReady": true,
+      "cameraShake": false,
+      "dialogue": "HP penerima mengambil filenya, lalu membukanya di perangkatnya sendiri.",
+      "startFrame": 807,
+      "endFrameExclusive": 959,
+      "durationFrames": 152,
+      "startSec": 26.9,
+      "endSec": 31.97,
+      "audioDelaySec": 0.08,
+      "audioFile": "assets/audio/voiceover/s06e02_whatsapp/sh08.wav",
+      "sfxFile": "assets/audio/sound-effect/transition-whoosh.mp3"
+    },
+    {
+      "id": "SH09",
+      "shotIndex": 9,
+      "label": "Payoff: Foto Kucing Sampai & Hard Cut",
+      "clipFile": "",
+      "clipReady": true,
+      "cameraShake": false,
+      "dialogue": "Makanya chat bisa sampai duluan. Nah, kucingnya baru nyampe.",
+      "startFrame": 959,
+      "endFrameExclusive": 1050,
+      "durationFrames": 91,
+      "startSec": 31.97,
+      "endSec": 35,
+      "audioDelaySec": 0.08,
+      "audioFile": "assets/audio/voiceover/s06e02_whatsapp/sh09.wav",
+      "sfxFile": "assets/audio/sfx/interface.wav"
+    }
+  ],
+  "captions": [
+    {
+      "text": "Chat-nya",
+      "startMs": 100,
+      "endMs": 784,
+      "timestampMs": 442,
+      "confidence": 1
+    },
+    {
+      "text": " masuk.",
+      "startMs": 784,
+      "endMs": 1316,
+      "timestampMs": 1050,
+      "confidence": 1
+    },
+    {
+      "text": " Fotonya",
+      "startMs": 1316,
+      "endMs": 1924,
+      "timestampMs": 1620,
+      "confidence": 1,
+      "pageBreakAfter": true
+    },
+    {
+      "text": "masih",
+      "startMs": 1924,
+      "endMs": 2380,
+      "timestampMs": 2152,
+      "confidence": 1
+    },
+    {
+      "text": " muter.",
+      "startMs": 2380,
+      "endMs": 2893,
+      "timestampMs": 2637,
+      "confidence": 1,
+      "pageBreakAfter": true
+    },
+    {
+      "text": "Padahal",
+      "startMs": 3267,
+      "endMs": 3795,
+      "timestampMs": 3531,
+      "confidence": 1
+    },
+    {
+      "text": " dikirim",
+      "startMs": 3795,
+      "endMs": 4323,
+      "timestampMs": 4059,
+      "confidence": 1
+    },
+    {
+      "text": " dari",
+      "startMs": 4323,
+      "endMs": 4653,
+      "timestampMs": 4488,
+      "confidence": 1,
+      "pageBreakAfter": true
+    },
+    {
+      "text": "HP",
+      "startMs": 4653,
+      "endMs": 4851,
+      "timestampMs": 4752,
+      "confidence": 1
+    },
+    {
+      "text": " yang",
+      "startMs": 4851,
+      "endMs": 5181,
+      "timestampMs": 5016,
+      "confidence": 1
+    },
+    {
+      "text": " sama.",
+      "startMs": 5181,
+      "endMs": 5556,
+      "timestampMs": 5369,
+      "confidence": 1,
+      "pageBreakAfter": true
+    },
+    {
+      "text": "Maksudnya",
+      "startMs": 5933,
+      "endMs": 6659,
+      "timestampMs": 6296,
+      "confidence": 1
+    },
+    {
+      "text": " gimana",
+      "startMs": 6659,
+      "endMs": 7167,
+      "timestampMs": 6913,
+      "confidence": 1
+    },
+    {
+      "text": " sih,",
+      "startMs": 7167,
+      "endMs": 7530,
+      "timestampMs": 7349,
+      "confidence": 1,
+      "pageBreakAfter": true
+    },
+    {
+      "text": "mari",
+      "startMs": 7530,
+      "endMs": 7893,
+      "timestampMs": 7712,
+      "confidence": 1
+    },
+    {
+      "text": " kita",
+      "startMs": 7893,
+      "endMs": 8256,
+      "timestampMs": 8075,
+      "confidence": 1
+    },
+    {
+      "text": " bahas.",
+      "startMs": 8256,
+      "endMs": 8744,
+      "timestampMs": 8500,
+      "confidence": 1,
+      "pageBreakAfter": true
+    },
+    {
+      "text": "Pesan",
+      "startMs": 9100,
+      "endMs": 9459,
+      "timestampMs": 9280,
+      "confidence": 1
+    },
+    {
+      "text": " teks",
+      "startMs": 9459,
+      "endMs": 9758,
+      "timestampMs": 9609,
+      "confidence": 1
+    },
+    {
+      "text": " bisa",
+      "startMs": 9758,
+      "endMs": 10057,
+      "timestampMs": 9908,
+      "confidence": 1,
+      "pageBreakAfter": true
+    },
+    {
+      "text": "langsung",
+      "startMs": 10057,
+      "endMs": 10595,
+      "timestampMs": 10326,
+      "confidence": 1
+    },
+    {
+      "text": " melaju",
+      "startMs": 10595,
+      "endMs": 11013,
+      "timestampMs": 10804,
+      "confidence": 1
+    },
+    {
+      "text": " sebagai",
+      "startMs": 11013,
+      "endMs": 11491,
+      "timestampMs": 11252,
+      "confidence": 1,
+      "pageBreakAfter": true
+    },
+    {
+      "text": "pesan",
+      "startMs": 11491,
+      "endMs": 11850,
+      "timestampMs": 11671,
+      "confidence": 1
+    },
+    {
+      "text": " biasa.",
+      "startMs": 11850,
+      "endMs": 12248,
+      "timestampMs": 12049,
+      "confidence": 1,
+      "pageBreakAfter": true
+    },
+    {
+      "text": "Kalau",
+      "startMs": 12633,
+      "endMs": 13032,
+      "timestampMs": 12833,
+      "confidence": 1
+    },
+    {
+      "text": " foto,",
+      "startMs": 13032,
+      "endMs": 13431,
+      "timestampMs": 13232,
+      "confidence": 1
+    },
+    {
+      "text": " HP",
+      "startMs": 13431,
+      "endMs": 13630,
+      "timestampMs": 13531,
+      "confidence": 1,
+      "pageBreakAfter": true
+    },
+    {
+      "text": "kamu",
+      "startMs": 13630,
+      "endMs": 13962,
+      "timestampMs": 13796,
+      "confidence": 1
+    },
+    {
+      "text": " mengunci",
+      "startMs": 13962,
+      "endMs": 14560,
+      "timestampMs": 14261,
+      "confidence": 1
+    },
+    {
+      "text": " filenya",
+      "startMs": 14560,
+      "endMs": 15092,
+      "timestampMs": 14826,
+      "confidence": 1,
+      "pageBreakAfter": true
+    },
+    {
+      "text": "lalu",
+      "startMs": 15092,
+      "endMs": 15424,
+      "timestampMs": 15258,
+      "confidence": 1
+    },
+    {
+      "text": " mengunggahnya",
+      "startMs": 15424,
+      "endMs": 16354,
+      "timestampMs": 15889,
+      "confidence": 1
+    },
+    {
+      "text": " dulu.",
+      "startMs": 16354,
+      "endMs": 16733,
+      "timestampMs": 16544,
+      "confidence": 1,
+      "pageBreakAfter": true
+    },
+    {
+      "text": "Kalau",
+      "startMs": 17100,
+      "endMs": 17426,
+      "timestampMs": 17263,
+      "confidence": 1
+    },
+    {
+      "text": " unggahnya",
+      "startMs": 17426,
+      "endMs": 17969,
+      "timestampMs": 17698,
+      "confidence": 1
+    },
+    {
+      "text": " tersendat,",
+      "startMs": 17969,
+      "endMs": 18566,
+      "timestampMs": 18268,
+      "confidence": 1,
+      "pageBreakAfter": true
+    },
+    {
+      "text": "chat",
+      "startMs": 18566,
+      "endMs": 18838,
+      "timestampMs": 18702,
+      "confidence": 1
+    },
+    {
+      "text": " bisa",
+      "startMs": 18838,
+      "endMs": 19110,
+      "timestampMs": 18974,
+      "confidence": 1
+    },
+    {
+      "text": " tetap",
+      "startMs": 19110,
+      "endMs": 19436,
+      "timestampMs": 19273,
+      "confidence": 1,
+      "pageBreakAfter": true
+    },
+    {
+      "text": "jalan",
+      "startMs": 19436,
+      "endMs": 19762,
+      "timestampMs": 19599,
+      "confidence": 1
+    },
+    {
+      "text": " sementara",
+      "startMs": 19762,
+      "endMs": 20305,
+      "timestampMs": 20034,
+      "confidence": 1
+    },
+    {
+      "text": " foto",
+      "startMs": 20305,
+      "endMs": 20577,
+      "timestampMs": 20441,
+      "confidence": 1,
+      "pageBreakAfter": true
+    },
+    {
+      "text": "belum",
+      "startMs": 20577,
+      "endMs": 20903,
+      "timestampMs": 20740,
+      "confidence": 1
+    },
+    {
+      "text": " sampai.",
+      "startMs": 20903,
+      "endMs": 21316,
+      "timestampMs": 21110,
+      "confidence": 1,
+      "pageBreakAfter": true
+    },
+    {
+      "text": "Begitu",
+      "startMs": 21700,
+      "endMs": 22121,
+      "timestampMs": 21911,
+      "confidence": 1
+    },
+    {
+      "text": " unggahnya",
+      "startMs": 22121,
+      "endMs": 22722,
+      "timestampMs": 22422,
+      "confidence": 1
+    },
+    {
+      "text": " selesai,",
+      "startMs": 22722,
+      "endMs": 23263,
+      "timestampMs": 22993,
+      "confidence": 1,
+      "pageBreakAfter": true
+    },
+    {
+      "text": "HP",
+      "startMs": 23263,
+      "endMs": 23443,
+      "timestampMs": 23353,
+      "confidence": 1
+    },
+    {
+      "text": " penerima",
+      "startMs": 23443,
+      "endMs": 23984,
+      "timestampMs": 23714,
+      "confidence": 1
+    },
+    {
+      "text": " dikirimi",
+      "startMs": 23984,
+      "endMs": 24525,
+      "timestampMs": 24255,
+      "confidence": 1,
+      "pageBreakAfter": true
+    },
+    {
+      "text": "petunjuk",
+      "startMs": 24525,
+      "endMs": 25066,
+      "timestampMs": 24796,
+      "confidence": 1
+    },
+    {
+      "text": " untuk",
+      "startMs": 25066,
+      "endMs": 25427,
+      "timestampMs": 25247,
+      "confidence": 1
+    },
+    {
+      "text": " mengambil",
+      "startMs": 25427,
+      "endMs": 26028,
+      "timestampMs": 25728,
+      "confidence": 1,
+      "pageBreakAfter": true
+    },
+    {
+      "text": "foto",
+      "startMs": 26028,
+      "endMs": 26329,
+      "timestampMs": 26179,
+      "confidence": 1
+    },
+    {
+      "text": " itu.",
+      "startMs": 26329,
+      "endMs": 26612,
+      "timestampMs": 26471,
+      "confidence": 1,
+      "pageBreakAfter": true
+    },
+    {
+      "text": "HP",
+      "startMs": 27000,
+      "endMs": 27195,
+      "timestampMs": 27098,
+      "confidence": 1
+    },
+    {
+      "text": " penerima",
+      "startMs": 27195,
+      "endMs": 27780,
+      "timestampMs": 27488,
+      "confidence": 1
+    },
+    {
+      "text": " mengambil",
+      "startMs": 27780,
+      "endMs": 28430,
+      "timestampMs": 28105,
+      "confidence": 1,
+      "pageBreakAfter": true
+    },
+    {
+      "text": "filenya,",
+      "startMs": 28430,
+      "endMs": 29015,
+      "timestampMs": 28723,
+      "confidence": 1
+    },
+    {
+      "text": " lalu",
+      "startMs": 29015,
+      "endMs": 29340,
+      "timestampMs": 29178,
+      "confidence": 1
+    },
+    {
+      "text": " membukanya",
+      "startMs": 29340,
+      "endMs": 30055,
+      "timestampMs": 29698,
+      "confidence": 1,
+      "pageBreakAfter": true
+    },
+    {
+      "text": "di",
+      "startMs": 30055,
+      "endMs": 30250,
+      "timestampMs": 30153,
+      "confidence": 1
+    },
+    {
+      "text": " perangkatnya",
+      "startMs": 30250,
+      "endMs": 31094,
+      "timestampMs": 30672,
+      "confidence": 1
+    },
+    {
+      "text": " sendiri.",
+      "startMs": 31094,
+      "endMs": 31657,
+      "timestampMs": 31376,
+      "confidence": 1,
+      "pageBreakAfter": true
+    },
+    {
+      "text": "Makanya",
+      "startMs": 32067,
+      "endMs": 32624,
+      "timestampMs": 32346,
+      "confidence": 1
+    },
+    {
+      "text": " chat",
+      "startMs": 32624,
+      "endMs": 32972,
+      "timestampMs": 32798,
+      "confidence": 1
+    },
+    {
+      "text": " bisa",
+      "startMs": 32972,
+      "endMs": 33320,
+      "timestampMs": 33146,
+      "confidence": 1,
+      "pageBreakAfter": true
+    },
+    {
+      "text": "sampai",
+      "startMs": 33320,
+      "endMs": 33807,
+      "timestampMs": 33564,
+      "confidence": 1
+    },
+    {
+      "text": " duluan.",
+      "startMs": 33807,
+      "endMs": 34364,
+      "timestampMs": 34086,
+      "confidence": 1
+    },
+    {
+      "text": " Nah,",
+      "startMs": 34364,
+      "endMs": 34712,
+      "timestampMs": 34538,
+      "confidence": 1,
+      "pageBreakAfter": true
+    },
+    {
+      "text": "kucingnya",
+      "startMs": 34712,
+      "endMs": 35408,
+      "timestampMs": 35060,
+      "confidence": 1
+    },
+    {
+      "text": " baru",
+      "startMs": 35408,
+      "endMs": 35756,
+      "timestampMs": 35582,
+      "confidence": 1
+    },
+    {
+      "text": " nyampe.",
+      "startMs": 35756,
+      "endMs": 36293,
+      "timestampMs": 36025,
+      "confidence": 1,
+      "pageBreakAfter": true
+    }
+  ]
+}

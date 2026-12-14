@@ -6,7 +6,7 @@ import {
   staticFile,
   useCurrentFrame,
 } from "remotion";
-import { S05Captions } from "../../s05/components/S05Captions";
+import { SnappyCaptions } from "../components/SnappyCaptions";
 import type { S06EpisodeData, S06ShotData } from "../types";
 import { createPenaltyWorld, type PenaltyWorld } from "../three/PenaltyWorld";
 import {
@@ -359,7 +359,7 @@ export const S06E01Penalty: React.FC<S06E01PenaltyProps> = ({ episode }) => {
       )}
 
       {/* Word-highlighted lower-middle captions */}
-      <S05Captions captions={episode.captions} bottom={280} />
+      <SnappyCaptions captions={episode.captions} bottom={290} />
     </AbsoluteFill>
   );
 };

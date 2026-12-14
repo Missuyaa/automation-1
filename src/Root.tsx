@@ -23,9 +23,11 @@ import s04e05Data from "../content/seasons/s04/e05.json";
 import s05e01Data from "../content/seasons/s05/e01.json";
 import s05e02Data from "../content/seasons/s05/e02.json";
 import s06e01Data from "../content/seasons/s06/e01.json";
+import s06e02Data from "../content/seasons/s06/e02.json";
 import { S05ZelvaOwl3D, type S05ZelvaOwl3DProps } from "./s05/compositions/S05ZelvaOwl3D";
 import { S05Woodpecker } from "./s05/compositions/S05Woodpecker";
 import { S06E01Penalty, type S06E01PenaltyProps } from "./s06/compositions/S06E01Penalty";
+import { S06E02WhatsApp } from "./s06/compositions/S06E02WhatsApp";
 import type { S05EpisodeData } from "./s05/types";
 import type { S06EpisodeData } from "./s06/types";
 import { S01E01Bumi, type EpisodeProps } from "./compositions/S01E01Bumi";
@@ -347,6 +349,16 @@ export const RemotionRoot: React.FC = () => {
           height={1920}
           calculateMetadata={calculateS06Metadata}
           defaultProps={{ episode: s06e01Data as S06EpisodeData }}
+        />
+        <Composition
+          id="S06E02"
+          component={S06E02WhatsApp}
+          durationInFrames={1200}
+          fps={30}
+          width={1080}
+          height={1920}
+          calculateMetadata={calculateS06Metadata}
+          defaultProps={{ episode: s06e02Data as S06EpisodeData }}
         />
       </Folder>
     </>

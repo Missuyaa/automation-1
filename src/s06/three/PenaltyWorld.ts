@@ -3,7 +3,8 @@ import { EffectComposer } from "three/addons/postprocessing/EffectComposer.js";
 import { OutputPass } from "three/addons/postprocessing/OutputPass.js";
 import { RenderPass } from "three/addons/postprocessing/RenderPass.js";
 import { UnrealBloomPass } from "three/addons/postprocessing/UnrealBloomPass.js";
-import { createStickman2D, type Stickman2D } from "./Stickman2DRig";
+import { Character3DRig } from "../engine/Character3DRig";
+import { BurstVfx } from "../engine/VfxSystem";
 
 export interface PenaltyWorld {
   scene: THREE.Scene;
@@ -11,8 +12,9 @@ export interface PenaltyWorld {
   renderer: THREE.WebGLRenderer;
   composer: EffectComposer;
   render: () => void;
-  keeper: Stickman2D;
-  kicker: Stickman2D;
+  keeper: Character3DRig;
+  kicker: Character3DRig;
+  vfx: BurstVfx;
   ball: THREE.Mesh;
   ballShadow: THREE.Mesh;
   netMesh: THREE.Mesh;
@@ -345,24 +347,31 @@ export function createPenaltyWorld(width = 1080, height = 1920): PenaltyWorld {
     scene.add(bulb);
   }
 
-  // 2D-in-3D Stickman Characters
-  const keeper = createStickman2D({
-    role: "keeper",
+  // Full 3D Articulated Stickman Characters
+  const keeper = new Character3DRig({
     jerseyColor: "#1D4ED8",
     accentColor: "#FACC15",
     shoeColor: "#F8FAFC",
-    heightMeters: 1.85,
+    gloveColor: "#1D4ED8",
+    hasGloves: true,
+    headwear: "cap",
+    headwearColor: "#1D4ED8",
+    scale: 1.05,
   });
   scene.add(keeper.group);
 
-  const kicker = createStickman2D({
-    role: "kicker",
+  const kicker = new Character3DRig({
     jerseyColor: "#EA580C",
     accentColor: "#FFFFFF",
     shoeColor: "#F97316",
-    heightMeters: 1.85,
+    headwear: "cap",
+    headwearColor: "#EA580C",
+    scale: 1.05,
   });
   scene.add(kicker.group);
+
+  const vfx = new BurstVfx("#FACC15", 12, 0.06);
+  scene.add(vfx.group);
 
   // Soccer Ball with PBR sheen
   const ball = new THREE.Mesh(
@@ -413,6 +422,7 @@ export function createPenaltyWorld(width = 1080, height = 1920): PenaltyWorld {
     render: () => composer.render(),
     keeper,
     kicker,
+    vfx,
     ball,
     ballShadow,
     netMesh,
@@ -421,8 +431,6 @@ export function createPenaltyWorld(width = 1080, height = 1920): PenaltyWorld {
     rulerGroup,
     rulerBar,
     dispose: () => {
-      keeper.dispose();
-      kicker.dispose();
       envEquirect.dispose();
       envRT.dispose();
       pitchMap.dispose();

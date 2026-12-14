@@ -569,7 +569,7 @@ const ThreeZelvaForestWorld: React.FC<{ episode: OwlEpisodeData }> = ({ episode 
     renderer.setSize(width, height, false);
     renderer.setPixelRatio(1);
     renderer.shadowMap.enabled = true;
-    renderer.shadowMap.type = THREE.PCFSoftShadowMap;
+    renderer.shadowMap.type = THREE.PCFShadowMap;
     rendererRef.current = renderer;
     return () => {
       renderer.dispose();

@@ -1,0 +1,12 @@
+{
+  "hash": "ba707279a1b3c4d2748c4282433ecf73d976b9c0442b1505ec1269eae30215b6",
+  "ok": true,
+  "tier": "nina",
+  "model": "arbotts_v2_nina_fp32.onnx",
+  "lang": "id",
+  "speed": 0.97,
+  "sampling_rate": 22050,
+  "duration_sec": 4.261,
+  "latency_ms": 510.9,
+  "out": "C:\\first-video\\public\\assets\\audio\\voiceover\\s06e02_whatsapp\\sh06.wav"
+}
