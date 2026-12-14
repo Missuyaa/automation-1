@@ -1,0 +1,795 @@
+{
+  "id": "S05E02",
+  "season": "s05",
+  "episodeNumber": 2,
+  "title": "Anti Pusing Burung Pelatuk",
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "durationInFrames": 1262,
+  "durationSec": 42.07,
+  "shots": [
+    {
+      "id": "O01",
+      "shotIndex": 1,
+      "label": "Hook: 20x Per Detik Anti Pusing",
+      "clipFile": "",
+      "clipReady": false,
+      "cameraShake": false,
+      "dialogue": "Burung pelatuk mematuk pohon dua puluh kali per detik—setara tabrakan mobil—tapi otaknya nggak pernah pusing!",
+      "startFrame": 0,
+      "endFrameExclusive": 188,
+      "durationFrames": 188,
+      "startSec": 0,
+      "endSec": 6.27,
+      "audioDelaySec": 0.25,
+      "audioFile": "assets/audio/voiceover/s05e02_woodpecker/o01.wav",
+      "sfxFile": "assets/audio/sfx/whoosh.wav"
+    },
+    {
+      "id": "O02",
+      "shotIndex": 2,
+      "label": "Slogan & Pembuka Perbandingan",
+      "clipFile": "",
+      "clipReady": false,
+      "cameraShake": false,
+      "dialogue": "Maksudnya gimana sih? Mari kita bahas!",
+      "startFrame": 188,
+      "endFrameExclusive": 295,
+      "durationFrames": 107,
+      "startSec": 6.27,
+      "endSec": 9.83,
+      "audioDelaySec": 0.3,
+      "audioFile": "assets/audio/voiceover/s02e02/s02e02-catchphrase.wav",
+      "sfxFile": "assets/audio/sfx/riser.wav"
+    },
+    {
+      "id": "O03",
+      "shotIndex": 3,
+      "label": "Perbandingan Bersebelahan: Gelombang Kejut",
+      "clipFile": "",
+      "clipReady": false,
+      "cameraShake": false,
+      "dialogue": "Kalau burung biasa nekat mematuk sekeras itu, gelombang benturannya langsung menghantam otak dan bikin gegar!",
+      "startFrame": 295,
+      "endFrameExclusive": 500,
+      "durationFrames": 205,
+      "startSec": 9.83,
+      "endSec": 16.67,
+      "audioDelaySec": 0.2,
+      "audioFile": "assets/audio/voiceover/s05e02_woodpecker/o03.wav",
+      "sfxFile": "assets/audio/sfx/impact.wav"
+    },
+    {
+      "id": "O04",
+      "shotIndex": 4,
+      "label": "Rahasia 1: Tulang Spons Peredam",
+      "clipFile": "",
+      "clipReady": false,
+      "cameraShake": false,
+      "dialogue": "Rahasia pertama: tengkorak burung pelatuk punya tulang spons berongga kayak helm peredam benturan!",
+      "startFrame": 500,
+      "endFrameExclusive": 681,
+      "durationFrames": 181,
+      "startSec": 16.67,
+      "endSec": 22.7,
+      "audioDelaySec": 0.2,
+      "audioFile": "assets/audio/voiceover/s05e02_woodpecker/o04.wav",
+      "sfxFile": "assets/audio/sfx/data-reveal.wav"
+    },
+    {
+      "id": "O05",
+      "shotIndex": 5,
+      "label": "Rahasia 2: Sabuk Pengaman Tulang Lidah",
+      "clipFile": "",
+      "clipReady": false,
+      "cameraShake": false,
+      "dialogue": "Ditambah tulang lidahnya yang super panjang melingkar memeluk otak kayak sabuk pengaman!",
+      "startFrame": 681,
+      "endFrameExclusive": 840,
+      "durationFrames": 159,
+      "startSec": 22.7,
+      "endSec": 28,
+      "audioDelaySec": 0.2,
+      "audioFile": "assets/audio/voiceover/s05e02_woodpecker/o05.wav",
+      "sfxFile": "assets/audio/sfx/interface.wav"
+    },
+    {
+      "id": "O06",
+      "shotIndex": 6,
+      "label": "Melesat Naik Meninggalkan Burung Biasa",
+      "clipFile": "",
+      "clipReady": false,
+      "cameraShake": false,
+      "dialogue": "Hasilnya, burung pelatuk terus melesat naik mencari mangsa dengan presisi, meninggalkan burung biasa yang tumbang di bawah.",
+      "startFrame": 840,
+      "endFrameExclusive": 1080,
+      "durationFrames": 240,
+      "startSec": 28,
+      "endSec": 36,
+      "audioDelaySec": 0.2,
+      "audioFile": "assets/audio/voiceover/s05e02_woodpecker/o06.wav",
+      "sfxFile": "assets/audio/sfx/whoosh.wav"
+    },
+    {
+      "id": "O07",
+      "shotIndex": 7,
+      "label": "Payoff Akhir: Aman 100 Persen",
+      "clipFile": "",
+      "clipReady": false,
+      "cameraShake": false,
+      "dialogue": "Makanya meski kepalanya dihantam ribuan kali sehari… otaknya tetap aman seratus persen!",
+      "startFrame": 1080,
+      "endFrameExclusive": 1262,
+      "durationFrames": 182,
+      "startSec": 36,
+      "endSec": 42.07,
+      "audioDelaySec": 0.2,
+      "audioFile": "assets/audio/voiceover/s05e02_woodpecker/o07.wav",
+      "sfxFile": "assets/audio/sfx/final-transition.wav"
+    }
+  ],
+  "captions": [
+    {
+      "text": "Burung",
+      "startMs": 275,
+      "endMs": 632,
+      "timestampMs": 454,
+      "confidence": 1
+    },
+    {
+      "text": " pelatuk",
+      "startMs": 632,
+      "endMs": 1040,
+      "timestampMs": 836,
+      "confidence": 1
+    },
+    {
+      "text": " mematuk",
+      "startMs": 1040,
+      "endMs": 1448,
+      "timestampMs": 1244,
+      "confidence": 1,
+      "pageBreakAfter": true
+    },
+    {
+      "text": "pohon",
+      "startMs": 1448,
+      "endMs": 1754,
+      "timestampMs": 1601,
+      "confidence": 1
+    },
+    {
+      "text": " dua",
+      "startMs": 1754,
+      "endMs": 1958,
+      "timestampMs": 1856,
+      "confidence": 1
+    },
+    {
+      "text": " puluh",
+      "startMs": 1958,
+      "endMs": 2264,
+      "timestampMs": 2111,
+      "confidence": 1,
+      "pageBreakAfter": true
+    },
+    {
+      "text": "kali",
+      "startMs": 2264,
+      "endMs": 2519,
+      "timestampMs": 2392,
+      "confidence": 1
+    },
+    {
+      "text": " per",
+      "startMs": 2519,
+      "endMs": 2723,
+      "timestampMs": 2621,
+      "confidence": 1
+    },
+    {
+      "text": " detik—setara",
+      "startMs": 2723,
+      "endMs": 3386,
+      "timestampMs": 3055,
+      "confidence": 1,
+      "pageBreakAfter": true
+    },
+    {
+      "text": "tabrakan",
+      "startMs": 3386,
+      "endMs": 3845,
+      "timestampMs": 3616,
+      "confidence": 1
+    },
+    {
+      "text": " mobil—tapi",
+      "startMs": 3845,
+      "endMs": 4406,
+      "timestampMs": 4126,
+      "confidence": 1
+    },
+    {
+      "text": " otaknya",
+      "startMs": 4406,
+      "endMs": 4814,
+      "timestampMs": 4610,
+      "confidence": 1,
+      "pageBreakAfter": true
+    },
+    {
+      "text": "nggak",
+      "startMs": 4814,
+      "endMs": 5120,
+      "timestampMs": 4967,
+      "confidence": 1
+    },
+    {
+      "text": " pernah",
+      "startMs": 5120,
+      "endMs": 5477,
+      "timestampMs": 5299,
+      "confidence": 1
+    },
+    {
+      "text": " pusing!",
+      "startMs": 5477,
+      "endMs": 5862,
+      "timestampMs": 5670,
+      "confidence": 1,
+      "pageBreakAfter": true
+    },
+    {
+      "text": "Maksudnya",
+      "startMs": 6592,
+      "endMs": 7325,
+      "timestampMs": 6959,
+      "confidence": 1
+    },
+    {
+      "text": " gimana",
+      "startMs": 7325,
+      "endMs": 7838,
+      "timestampMs": 7582,
+      "confidence": 1
+    },
+    {
+      "text": " sih?",
+      "startMs": 7838,
+      "endMs": 8205,
+      "timestampMs": 8022,
+      "confidence": 1,
+      "pageBreakAfter": true
+    },
+    {
+      "text": "Mari",
+      "startMs": 8205,
+      "endMs": 8572,
+      "timestampMs": 8389,
+      "confidence": 1
+    },
+    {
+      "text": " kita",
+      "startMs": 8572,
+      "endMs": 8939,
+      "timestampMs": 8756,
+      "confidence": 1
+    },
+    {
+      "text": " bahas!",
+      "startMs": 8939,
+      "endMs": 9426,
+      "timestampMs": 9183,
+      "confidence": 1,
+      "pageBreakAfter": true
+    },
+    {
+      "text": "Kalau",
+      "startMs": 10058,
+      "endMs": 10398,
+      "timestampMs": 10228,
+      "confidence": 1
+    },
+    {
+      "text": " burung",
+      "startMs": 10398,
+      "endMs": 10795,
+      "timestampMs": 10597,
+      "confidence": 1
+    },
+    {
+      "text": " biasa",
+      "startMs": 10795,
+      "endMs": 11135,
+      "timestampMs": 10965,
+      "confidence": 1,
+      "pageBreakAfter": true
+    },
+    {
+      "text": "nekat",
+      "startMs": 11135,
+      "endMs": 11475,
+      "timestampMs": 11305,
+      "confidence": 1
+    },
+    {
+      "text": " mematuk",
+      "startMs": 11475,
+      "endMs": 11929,
+      "timestampMs": 11702,
+      "confidence": 1
+    },
+    {
+      "text": " sekeras",
+      "startMs": 11929,
+      "endMs": 12383,
+      "timestampMs": 12156,
+      "confidence": 1,
+      "pageBreakAfter": true
+    },
+    {
+      "text": "itu,",
+      "startMs": 12383,
+      "endMs": 12667,
+      "timestampMs": 12525,
+      "confidence": 1
+    },
+    {
+      "text": " gelombang",
+      "startMs": 12667,
+      "endMs": 13234,
+      "timestampMs": 12951,
+      "confidence": 1
+    },
+    {
+      "text": " benturannya",
+      "startMs": 13234,
+      "endMs": 13915,
+      "timestampMs": 13575,
+      "confidence": 1,
+      "pageBreakAfter": true
+    },
+    {
+      "text": "langsung",
+      "startMs": 13915,
+      "endMs": 14425,
+      "timestampMs": 14170,
+      "confidence": 1
+    },
+    {
+      "text": " menghantam",
+      "startMs": 14425,
+      "endMs": 15049,
+      "timestampMs": 14737,
+      "confidence": 1
+    },
+    {
+      "text": " otak",
+      "startMs": 15049,
+      "endMs": 15333,
+      "timestampMs": 15191,
+      "confidence": 1,
+      "pageBreakAfter": true
+    },
+    {
+      "text": "dan",
+      "startMs": 15333,
+      "endMs": 15560,
+      "timestampMs": 15447,
+      "confidence": 1
+    },
+    {
+      "text": " bikin",
+      "startMs": 15560,
+      "endMs": 15900,
+      "timestampMs": 15730,
+      "confidence": 1
+    },
+    {
+      "text": " gegar!",
+      "startMs": 15900,
+      "endMs": 16272,
+      "timestampMs": 16086,
+      "confidence": 1,
+      "pageBreakAfter": true
+    },
+    {
+      "text": "Rahasia",
+      "startMs": 16892,
+      "endMs": 17331,
+      "timestampMs": 17112,
+      "confidence": 1
+    },
+    {
+      "text": " pertama:",
+      "startMs": 17331,
+      "endMs": 17824,
+      "timestampMs": 17578,
+      "confidence": 1
+    },
+    {
+      "text": " tengkorak",
+      "startMs": 17824,
+      "endMs": 18372,
+      "timestampMs": 18098,
+      "confidence": 1,
+      "pageBreakAfter": true
+    },
+    {
+      "text": "burung",
+      "startMs": 18372,
+      "endMs": 18756,
+      "timestampMs": 18564,
+      "confidence": 1
+    },
+    {
+      "text": " pelatuk",
+      "startMs": 18756,
+      "endMs": 19195,
+      "timestampMs": 18976,
+      "confidence": 1
+    },
+    {
+      "text": " punya",
+      "startMs": 19195,
+      "endMs": 19524,
+      "timestampMs": 19360,
+      "confidence": 1,
+      "pageBreakAfter": true
+    },
+    {
+      "text": "tulang",
+      "startMs": 19524,
+      "endMs": 19908,
+      "timestampMs": 19716,
+      "confidence": 1
+    },
+    {
+      "text": " spons",
+      "startMs": 19908,
+      "endMs": 20237,
+      "timestampMs": 20073,
+      "confidence": 1
+    },
+    {
+      "text": " berongga",
+      "startMs": 20237,
+      "endMs": 20730,
+      "timestampMs": 20484,
+      "confidence": 1,
+      "pageBreakAfter": true
+    },
+    {
+      "text": "kayak",
+      "startMs": 20730,
+      "endMs": 21059,
+      "timestampMs": 20895,
+      "confidence": 1
+    },
+    {
+      "text": " helm",
+      "startMs": 21059,
+      "endMs": 21333,
+      "timestampMs": 21196,
+      "confidence": 1
+    },
+    {
+      "text": " peredam",
+      "startMs": 21333,
+      "endMs": 21772,
+      "timestampMs": 21553,
+      "confidence": 1,
+      "pageBreakAfter": true
+    },
+    {
+      "text": "benturan!",
+      "startMs": 21772,
+      "endMs": 22294,
+      "timestampMs": 22033,
+      "confidence": 1,
+      "pageBreakAfter": true
+    },
+    {
+      "text": "Ditambah",
+      "startMs": 22925,
+      "endMs": 23402,
+      "timestampMs": 23164,
+      "confidence": 1
+    },
+    {
+      "text": " tulang",
+      "startMs": 23402,
+      "endMs": 23773,
+      "timestampMs": 23588,
+      "confidence": 1
+    },
+    {
+      "text": " lidahnya",
+      "startMs": 23773,
+      "endMs": 24250,
+      "timestampMs": 24012,
+      "confidence": 1,
+      "pageBreakAfter": true
+    },
+    {
+      "text": "yang",
+      "startMs": 24250,
+      "endMs": 24515,
+      "timestampMs": 24383,
+      "confidence": 1
+    },
+    {
+      "text": " super",
+      "startMs": 24515,
+      "endMs": 24833,
+      "timestampMs": 24674,
+      "confidence": 1
+    },
+    {
+      "text": " panjang",
+      "startMs": 24833,
+      "endMs": 25257,
+      "timestampMs": 25045,
+      "confidence": 1,
+      "pageBreakAfter": true
+    },
+    {
+      "text": "melingkar",
+      "startMs": 25257,
+      "endMs": 25787,
+      "timestampMs": 25522,
+      "confidence": 1
+    },
+    {
+      "text": " memeluk",
+      "startMs": 25787,
+      "endMs": 26211,
+      "timestampMs": 25999,
+      "confidence": 1
+    },
+    {
+      "text": " otak",
+      "startMs": 26211,
+      "endMs": 26476,
+      "timestampMs": 26344,
+      "confidence": 1,
+      "pageBreakAfter": true
+    },
+    {
+      "text": "kayak",
+      "startMs": 26476,
+      "endMs": 26794,
+      "timestampMs": 26635,
+      "confidence": 1
+    },
+    {
+      "text": " sabuk",
+      "startMs": 26794,
+      "endMs": 27112,
+      "timestampMs": 26953,
+      "confidence": 1
+    },
+    {
+      "text": " pengaman!",
+      "startMs": 27112,
+      "endMs": 27618,
+      "timestampMs": 27365,
+      "confidence": 1,
+      "pageBreakAfter": true
+    },
+    {
+      "text": "Hasilnya,",
+      "startMs": 28225,
+      "endMs": 28823,
+      "timestampMs": 28524,
+      "confidence": 1
+    },
+    {
+      "text": " burung",
+      "startMs": 28823,
+      "endMs": 29241,
+      "timestampMs": 29032,
+      "confidence": 1
+    },
+    {
+      "text": " pelatuk",
+      "startMs": 29241,
+      "endMs": 29719,
+      "timestampMs": 29480,
+      "confidence": 1,
+      "pageBreakAfter": true
+    },
+    {
+      "text": "terus",
+      "startMs": 29719,
+      "endMs": 30078,
+      "timestampMs": 29899,
+      "confidence": 1
+    },
+    {
+      "text": " melesat",
+      "startMs": 30078,
+      "endMs": 30556,
+      "timestampMs": 30317,
+      "confidence": 1
+    },
+    {
+      "text": " naik",
+      "startMs": 30556,
+      "endMs": 30855,
+      "timestampMs": 30706,
+      "confidence": 1,
+      "pageBreakAfter": true
+    },
+    {
+      "text": "mencari",
+      "startMs": 30855,
+      "endMs": 31333,
+      "timestampMs": 31094,
+      "confidence": 1
+    },
+    {
+      "text": " mangsa",
+      "startMs": 31333,
+      "endMs": 31751,
+      "timestampMs": 31542,
+      "confidence": 1
+    },
+    {
+      "text": " dengan",
+      "startMs": 31751,
+      "endMs": 32169,
+      "timestampMs": 31960,
+      "confidence": 1,
+      "pageBreakAfter": true
+    },
+    {
+      "text": "presisi,",
+      "startMs": 32169,
+      "endMs": 32707,
+      "timestampMs": 32438,
+      "confidence": 1
+    },
+    {
+      "text": " meninggalkan",
+      "startMs": 32707,
+      "endMs": 33484,
+      "timestampMs": 33096,
+      "confidence": 1
+    },
+    {
+      "text": " burung",
+      "startMs": 33484,
+      "endMs": 33902,
+      "timestampMs": 33693,
+      "confidence": 1,
+      "pageBreakAfter": true
+    },
+    {
+      "text": "biasa",
+      "startMs": 33902,
+      "endMs": 34261,
+      "timestampMs": 34082,
+      "confidence": 1
+    },
+    {
+      "text": " yang",
+      "startMs": 34261,
+      "endMs": 34560,
+      "timestampMs": 34411,
+      "confidence": 1
+    },
+    {
+      "text": " tumbang",
+      "startMs": 34560,
+      "endMs": 35038,
+      "timestampMs": 34799,
+      "confidence": 1,
+      "pageBreakAfter": true
+    },
+    {
+      "text": "di",
+      "startMs": 35038,
+      "endMs": 35217,
+      "timestampMs": 35128,
+      "confidence": 1
+    },
+    {
+      "text": " bawah.",
+      "startMs": 35217,
+      "endMs": 35612,
+      "timestampMs": 35415,
+      "confidence": 1,
+      "pageBreakAfter": true
+    },
+    {
+      "text": "Makanya",
+      "startMs": 36225,
+      "endMs": 36672,
+      "timestampMs": 36449,
+      "confidence": 1
+    },
+    {
+      "text": " meski",
+      "startMs": 36672,
+      "endMs": 37007,
+      "timestampMs": 36840,
+      "confidence": 1
+    },
+    {
+      "text": " kepalanya",
+      "startMs": 37007,
+      "endMs": 37566,
+      "timestampMs": 37287,
+      "confidence": 1,
+      "pageBreakAfter": true
+    },
+    {
+      "text": "dihantam",
+      "startMs": 37566,
+      "endMs": 38069,
+      "timestampMs": 37818,
+      "confidence": 1
+    },
+    {
+      "text": " ribuan",
+      "startMs": 38069,
+      "endMs": 38460,
+      "timestampMs": 38265,
+      "confidence": 1
+    },
+    {
+      "text": " kali",
+      "startMs": 38460,
+      "endMs": 38739,
+      "timestampMs": 38600,
+      "confidence": 1,
+      "pageBreakAfter": true
+    },
+    {
+      "text": "sehari…",
+      "startMs": 38739,
+      "endMs": 39186,
+      "timestampMs": 38963,
+      "confidence": 1
+    },
+    {
+      "text": " otaknya",
+      "startMs": 39186,
+      "endMs": 39633,
+      "timestampMs": 39410,
+      "confidence": 1
+    },
+    {
+      "text": " tetap",
+      "startMs": 39633,
+      "endMs": 39968,
+      "timestampMs": 39801,
+      "confidence": 1,
+      "pageBreakAfter": true
+    },
+    {
+      "text": "aman",
+      "startMs": 39968,
+      "endMs": 40247,
+      "timestampMs": 40108,
+      "confidence": 1
+    },
+    {
+      "text": " seratus",
+      "startMs": 40247,
+      "endMs": 40694,
+      "timestampMs": 40471,
+      "confidence": 1
+    },
+    {
+      "text": " persen!",
+      "startMs": 40694,
+      "endMs": 41116,
+      "timestampMs": 40905,
+      "confidence": 1,
+      "pageBreakAfter": true
+    }
+  ]
+}

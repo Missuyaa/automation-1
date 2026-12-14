@@ -1,0 +1,12 @@
+{
+  "hash": "e9f9a071c307f0a0d61030c920d31cb9fffa1facc01df48c4b9c441701612d08",
+  "ok": true,
+  "tier": "nina",
+  "model": "arbotts_v2_nina_fp32.onnx",
+  "lang": "id",
+  "speed": 0.97,
+  "sampling_rate": 22050,
+  "duration_sec": 2.461,
+  "latency_ms": 395.6,
+  "out": "C:\\first-video\\public\\assets\\audio\\voiceover\\s06e01_stickman\\sh12.wav"
+}

@@ -1,0 +1,12 @@
+{
+  "hash": "182495bb445f137585db12a1a247b66de9e658708f0c9484094011e1570d7a98",
+  "ok": true,
+  "tier": "nina",
+  "model": "arbotts_v2_nina_fp32.onnx",
+  "lang": "id",
+  "speed": 0.97,
+  "sampling_rate": 22050,
+  "duration_sec": 5.642,
+  "latency_ms": 765.4,
+  "out": "C:\\first-video\\public\\assets\\audio\\voiceover\\s05e02_woodpecker\\o01.wav"
+}

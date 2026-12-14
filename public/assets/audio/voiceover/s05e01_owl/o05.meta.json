@@ -1,0 +1,12 @@
+{
+  "hash": "102162d0a0b57ef07229a7dca6011ea8d9cfeb2fb7445401563e428ff12f687a",
+  "ok": true,
+  "tier": "nina",
+  "model": "arbotts_v2_nina_fp32.onnx",
+  "lang": "id",
+  "speed": 0.97,
+  "sampling_rate": 22050,
+  "duration_sec": 5.306,
+  "latency_ms": 531.5,
+  "out": "C:\\first-video\\public\\assets\\audio\\voiceover\\s05e01_owl\\o05.wav"
+}

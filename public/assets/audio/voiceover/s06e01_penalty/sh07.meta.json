@@ -1,0 +1,12 @@
+{
+  "hash": "27b5ed33fe584933caf332075d3b2d726db9b5cce98682ec65f575566d0efd12",
+  "ok": true,
+  "tier": "nina",
+  "model": "arbotts_v2_nina_fp32.onnx",
+  "lang": "id",
+  "speed": 0.97,
+  "sampling_rate": 22050,
+  "duration_sec": 3.042,
+  "latency_ms": 493.8,
+  "out": "C:\\first-video\\public\\assets\\audio\\voiceover\\s06e01_penalty\\sh07.wav"
+}

@@ -21,8 +21,13 @@ import s04e03Data from "../content/seasons/s04/e03.json";
 import s04e04Data from "../content/seasons/s04/e04.json";
 import s04e05Data from "../content/seasons/s04/e05.json";
 import s05e01Data from "../content/seasons/s05/e01.json";
-import { S05ZelvaMystery, type S05ZelvaMysteryProps } from "./s05/compositions/S05ZelvaMystery";
-import type { MysteryEpisodeData } from "../scripts/s05/build-zelva-mystery";
+import s05e02Data from "../content/seasons/s05/e02.json";
+import s06e01Data from "../content/seasons/s06/e01.json";
+import { S05ZelvaOwl3D, type S05ZelvaOwl3DProps } from "./s05/compositions/S05ZelvaOwl3D";
+import { S05Woodpecker } from "./s05/compositions/S05Woodpecker";
+import { S06E01Penalty, type S06E01PenaltyProps } from "./s06/compositions/S06E01Penalty";
+import type { S05EpisodeData } from "./s05/types";
+import type { S06EpisodeData } from "./s06/types";
 import { S01E01Bumi, type EpisodeProps } from "./compositions/S01E01Bumi";
 import { S01E02Bulan } from "./compositions/S01E02Bulan";
 import { S01E03Matahari } from "./compositions/S01E03Matahari";
@@ -65,7 +70,20 @@ const calculateS02Metadata: CalculateMetadataFunction<S02EpisodeProps> = ({
   };
 };
 
-const calculateS05ZelvaMetadata: CalculateMetadataFunction<S05ZelvaMysteryProps> = ({
+const calculateS06Metadata: CalculateMetadataFunction<S06E01PenaltyProps> = ({
+  props,
+}) => {
+  const fps = props.episode?.fps ?? 30;
+  return {
+    fps,
+    width: props.episode?.width ?? 1080,
+    height: props.episode?.height ?? 1920,
+    durationInFrames:
+      props.episode?.durationInFrames ?? Math.ceil((props.episode?.durationSec ?? 40) * fps),
+  };
+};
+
+const calculateS05ZelvaMetadata: CalculateMetadataFunction<S05ZelvaOwl3DProps> = ({
   props,
 }) => {
   const fps = props.episode?.fps ?? 30;
@@ -300,13 +318,35 @@ export const RemotionRoot: React.FC = () => {
       <Folder name="Lalisya-S05">
         <Composition
           id="S05E01"
-          component={S05ZelvaMystery}
-          durationInFrames={1180}
+          component={S05ZelvaOwl3D}
+          durationInFrames={900}
           fps={30}
           width={1080}
           height={1920}
           calculateMetadata={calculateS05ZelvaMetadata}
-          defaultProps={{ episode: s05e01Data as MysteryEpisodeData }}
+          defaultProps={{ episode: s05e01Data as S05EpisodeData }}
+        />
+        <Composition
+          id="S05E02"
+          component={S05Woodpecker}
+          durationInFrames={1262}
+          fps={30}
+          width={1080}
+          height={1920}
+          calculateMetadata={calculateS05ZelvaMetadata}
+          defaultProps={{ episode: s05e02Data as S05EpisodeData }}
+        />
+      </Folder>
+      <Folder name="Stickman-S06">
+        <Composition
+          id="S06E01"
+          component={S06E01Penalty}
+          durationInFrames={1135}
+          fps={30}
+          width={1080}
+          height={1920}
+          calculateMetadata={calculateS06Metadata}
+          defaultProps={{ episode: s06e01Data as S06EpisodeData }}
         />
       </Folder>
     </>

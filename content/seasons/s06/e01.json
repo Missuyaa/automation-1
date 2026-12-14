@@ -1,0 +1,750 @@
+{
+  "id": "S06E01",
+  "season": "s06",
+  "episodeNumber": 1,
+  "title": "Kiper Sudah Benar Arah. Kok Masih Gol?",
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "durationInFrames": 1135,
+  "durationSec": 37.83,
+  "shots": [
+    {
+      "id": "SH01",
+      "shotIndex": 1,
+      "label": "Hook: Lompat ke Sudut Benar",
+      "clipFile": "",
+      "clipReady": true,
+      "cameraShake": false,
+      "dialogue": "Lompatnya udah ke sudut yang benar.",
+      "startFrame": 0,
+      "endFrameExclusive": 75,
+      "durationFrames": 75,
+      "startSec": 0,
+      "endSec": 2.5,
+      "audioDelaySec": 0.1,
+      "audioFile": "assets/audio/voiceover/s06e01_stickman/sh01.wav",
+      "sfxFile": "assets/audio/sound-effect/transition-whoosh.mp3"
+    },
+    {
+      "id": "SH02",
+      "shotIndex": 2,
+      "label": "Kok Bolanya Masih Masuk?",
+      "clipFile": "",
+      "clipReady": true,
+      "cameraShake": true,
+      "dialogue": "Kok bolanya masih masuk?",
+      "startFrame": 75,
+      "endFrameExclusive": 141,
+      "durationFrames": 66,
+      "startSec": 2.5,
+      "endSec": 4.7,
+      "audioDelaySec": 0.1,
+      "audioFile": "assets/audio/voiceover/s06e01_stickman/sh02.wav",
+      "sfxFile": "assets/audio/sfx/impact.wav"
+    },
+    {
+      "id": "SH03",
+      "shotIndex": 3,
+      "label": "Match Cut ke Titik Penalti",
+      "clipFile": "",
+      "clipReady": true,
+      "cameraShake": false,
+      "dialogue": "Coba lihat lagi.",
+      "startFrame": 141,
+      "endFrameExclusive": 189,
+      "durationFrames": 48,
+      "startSec": 4.7,
+      "endSec": 6.3,
+      "audioDelaySec": 0.1,
+      "audioFile": "assets/audio/voiceover/s06e01_stickman/sh03.wav",
+      "sfxFile": "assets/audio/sfx/s04/tape-stop.wav"
+    },
+    {
+      "id": "SH04",
+      "shotIndex": 4,
+      "label": "Medium-Wide 3/4: Maksudnya Gimana Sih",
+      "clipFile": "",
+      "clipReady": true,
+      "cameraShake": false,
+      "dialogue": "Maksudnya gimana sih, mari kita bahas.",
+      "startFrame": 189,
+      "endFrameExclusive": 285,
+      "durationFrames": 96,
+      "startSec": 6.3,
+      "endSec": 9.5,
+      "audioDelaySec": 0.12,
+      "audioFile": "assets/audio/voiceover/s06e01_stickman/sh04.wav",
+      "sfxFile": "assets/audio/sfx/riser.wav"
+    },
+    {
+      "id": "SH05",
+      "shotIndex": 5,
+      "label": "POV Kiper: Langkah Terakhir",
+      "clipFile": "",
+      "clipReady": true,
+      "cameraShake": false,
+      "dialogue": "Dari sini, coba lihat langkah terakhirnya.",
+      "startFrame": 285,
+      "endFrameExclusive": 384,
+      "durationFrames": 99,
+      "startSec": 9.5,
+      "endSec": 12.8,
+      "audioDelaySec": 0.12,
+      "audioFile": "assets/audio/voiceover/s06e01_stickman/sh05.wav",
+      "sfxFile": "assets/audio/sound-effect/transition-whoosh.mp3"
+    },
+    {
+      "id": "SH06",
+      "shotIndex": 6,
+      "label": "Close-up Sepatu: Kaki Menapak",
+      "clipFile": "",
+      "clipReady": true,
+      "cameraShake": false,
+      "dialogue": "Lihat kaki yang menapak.",
+      "startFrame": 384,
+      "endFrameExclusive": 456,
+      "durationFrames": 72,
+      "startSec": 12.8,
+      "endSec": 15.2,
+      "audioDelaySec": 0.1,
+      "audioFile": "assets/audio/voiceover/s06e01_stickman/sh06.wav",
+      "sfxFile": "assets/audio/sfx/data-reveal.wav"
+    },
+    {
+      "id": "SH07",
+      "shotIndex": 7,
+      "label": "Ancang-ancang dari Belakang, Kaki Maju Mengenai Bola",
+      "clipFile": "",
+      "clipReady": true,
+      "cameraShake": false,
+      "dialogue": "Arahnya bisa kasih petunjuk ke mana bola bakal pergi.",
+      "startFrame": 456,
+      "endFrameExclusive": 558,
+      "durationFrames": 102,
+      "startSec": 15.2,
+      "endSec": 18.6,
+      "audioDelaySec": 0.1,
+      "audioFile": "assets/audio/voiceover/s06e01_stickman/sh07.wav",
+      "sfxFile": "assets/audio/sfx/interface.wav"
+    },
+    {
+      "id": "SH08",
+      "shotIndex": 8,
+      "label": "Wide Samping: 11 Meter Setengah Detik",
+      "clipFile": "",
+      "clipReady": true,
+      "cameraShake": false,
+      "dialogue": "Dari sebelas meter, bola cepat bisa sampai dalam setengah detik.",
+      "startFrame": 558,
+      "endFrameExclusive": 699,
+      "durationFrames": 141,
+      "startSec": 18.6,
+      "endSec": 23.3,
+      "audioDelaySec": 0.1,
+      "audioFile": "assets/audio/voiceover/s06e01_stickman/sh08.wav",
+      "sfxFile": "assets/audio/sfx/s04/dry-tap.wav"
+    },
+    {
+      "id": "SH09",
+      "shotIndex": 9,
+      "label": "Kamera Pembuka: Tangan Terlambat",
+      "clipFile": "",
+      "clipReady": true,
+      "cameraShake": true,
+      "dialogue": "Begitu bola lewat, tangannya baru sampai.",
+      "startFrame": 699,
+      "endFrameExclusive": 807,
+      "durationFrames": 108,
+      "startSec": 23.3,
+      "endSec": 26.9,
+      "audioDelaySec": 0.12,
+      "audioFile": "assets/audio/voiceover/s06e01_stickman/sh09.wav",
+      "sfxFile": "assets/audio/sfx/impact.wav"
+    },
+    {
+      "id": "SH10",
+      "shotIndex": 10,
+      "label": "Close-up Sepatu lalu Lutut Kiper Bergerak Awal",
+      "clipFile": "",
+      "clipReady": true,
+      "cameraShake": false,
+      "dialogue": "Sekarang, dia mulai bergerak begitu membaca langkah terakhir.",
+      "startFrame": 807,
+      "endFrameExclusive": 942,
+      "durationFrames": 135,
+      "startSec": 26.9,
+      "endSec": 31.4,
+      "audioDelaySec": 0.12,
+      "audioFile": "assets/audio/voiceover/s06e01_stickman/sh10.wav",
+      "sfxFile": "assets/audio/sound-effect/transition-whoosh.mp3"
+    },
+    {
+      "id": "SH11",
+      "shotIndex": 11,
+      "label": "Frame Pembuka: Menuju Sudut yang Sama",
+      "clipFile": "",
+      "clipReady": true,
+      "cameraShake": false,
+      "dialogue": "Bolanya menuju sudut yang sama.",
+      "startFrame": 942,
+      "endFrameExclusive": 1038,
+      "durationFrames": 96,
+      "startSec": 31.4,
+      "endSec": 34.6,
+      "audioDelaySec": 0.12,
+      "audioFile": "assets/audio/voiceover/s06e01_stickman/sh11.wav",
+      "sfxFile": "assets/audio/sfx/riser.wav"
+    },
+    {
+      "id": "SH12",
+      "shotIndex": 12,
+      "label": "Klimaks: Kiper Menangkap Bola di Depan Garis",
+      "clipFile": "",
+      "clipReady": true,
+      "cameraShake": true,
+      "dialogue": "Kali ini, tangannya sampai duluan.",
+      "startFrame": 1038,
+      "endFrameExclusive": 1135,
+      "durationFrames": 97,
+      "startSec": 34.6,
+      "endSec": 37.83,
+      "audioDelaySec": 0.1,
+      "audioFile": "assets/audio/voiceover/s06e01_stickman/sh12.wav",
+      "sfxFile": "assets/audio/sfx/impact.wav"
+    }
+  ],
+  "captions": [
+    {
+      "text": "Lompatnya",
+      "startMs": 120,
+      "endMs": 706,
+      "timestampMs": 413,
+      "confidence": 1
+    },
+    {
+      "text": " udah",
+      "startMs": 706,
+      "endMs": 999,
+      "timestampMs": 853,
+      "confidence": 1
+    },
+    {
+      "text": " ke",
+      "startMs": 999,
+      "endMs": 1175,
+      "timestampMs": 1087,
+      "confidence": 1,
+      "pageBreakAfter": true
+    },
+    {
+      "text": "sudut",
+      "startMs": 1175,
+      "endMs": 1527,
+      "timestampMs": 1351,
+      "confidence": 1
+    },
+    {
+      "text": " yang",
+      "startMs": 1527,
+      "endMs": 1820,
+      "timestampMs": 1674,
+      "confidence": 1
+    },
+    {
+      "text": " benar.",
+      "startMs": 1820,
+      "endMs": 2211,
+      "timestampMs": 2016,
+      "confidence": 1,
+      "pageBreakAfter": true
+    },
+    {
+      "text": "Kok",
+      "startMs": 2620,
+      "endMs": 2857,
+      "timestampMs": 2739,
+      "confidence": 1
+    },
+    {
+      "text": " bolanya",
+      "startMs": 2857,
+      "endMs": 3332,
+      "timestampMs": 3095,
+      "confidence": 1
+    },
+    {
+      "text": " masih",
+      "startMs": 3332,
+      "endMs": 3688,
+      "timestampMs": 3510,
+      "confidence": 1,
+      "pageBreakAfter": true
+    },
+    {
+      "text": "masuk?",
+      "startMs": 3688,
+      "endMs": 4084,
+      "timestampMs": 3886,
+      "confidence": 1,
+      "pageBreakAfter": true
+    },
+    {
+      "text": "Coba",
+      "startMs": 4820,
+      "endMs": 5161,
+      "timestampMs": 4991,
+      "confidence": 1
+    },
+    {
+      "text": " lihat",
+      "startMs": 5161,
+      "endMs": 5570,
+      "timestampMs": 5366,
+      "confidence": 1
+    },
+    {
+      "text": " lagi.",
+      "startMs": 5570,
+      "endMs": 5959,
+      "timestampMs": 5765,
+      "confidence": 1,
+      "pageBreakAfter": true
+    },
+    {
+      "text": "Maksudnya",
+      "startMs": 6440,
+      "endMs": 7142,
+      "timestampMs": 6791,
+      "confidence": 1
+    },
+    {
+      "text": " gimana",
+      "startMs": 7142,
+      "endMs": 7633,
+      "timestampMs": 7388,
+      "confidence": 1
+    },
+    {
+      "text": " sih,",
+      "startMs": 7633,
+      "endMs": 7984,
+      "timestampMs": 7809,
+      "confidence": 1,
+      "pageBreakAfter": true
+    },
+    {
+      "text": "mari",
+      "startMs": 7984,
+      "endMs": 8335,
+      "timestampMs": 8160,
+      "confidence": 1
+    },
+    {
+      "text": " kita",
+      "startMs": 8335,
+      "endMs": 8686,
+      "timestampMs": 8511,
+      "confidence": 1
+    },
+    {
+      "text": " bahas.",
+      "startMs": 8686,
+      "endMs": 9158,
+      "timestampMs": 8922,
+      "confidence": 1,
+      "pageBreakAfter": true
+    },
+    {
+      "text": "Dari",
+      "startMs": 9640,
+      "endMs": 9971,
+      "timestampMs": 9806,
+      "confidence": 1
+    },
+    {
+      "text": " sini,",
+      "startMs": 9971,
+      "endMs": 10368,
+      "timestampMs": 10170,
+      "confidence": 1
+    },
+    {
+      "text": " coba",
+      "startMs": 10368,
+      "endMs": 10699,
+      "timestampMs": 10534,
+      "confidence": 1,
+      "pageBreakAfter": true
+    },
+    {
+      "text": "lihat",
+      "startMs": 10699,
+      "endMs": 11096,
+      "timestampMs": 10898,
+      "confidence": 1
+    },
+    {
+      "text": " langkah",
+      "startMs": 11096,
+      "endMs": 11625,
+      "timestampMs": 11361,
+      "confidence": 1
+    },
+    {
+      "text": " terakhirnya.",
+      "startMs": 11625,
+      "endMs": 12463,
+      "timestampMs": 12044,
+      "confidence": 1,
+      "pageBreakAfter": true
+    },
+    {
+      "text": "Lihat",
+      "startMs": 12920,
+      "endMs": 13293,
+      "timestampMs": 13107,
+      "confidence": 1
+    },
+    {
+      "text": " kaki",
+      "startMs": 13293,
+      "endMs": 13604,
+      "timestampMs": 13449,
+      "confidence": 1
+    },
+    {
+      "text": " yang",
+      "startMs": 13604,
+      "endMs": 13915,
+      "timestampMs": 13760,
+      "confidence": 1,
+      "pageBreakAfter": true
+    },
+    {
+      "text": "menapak.",
+      "startMs": 13915,
+      "endMs": 14454,
+      "timestampMs": 14185,
+      "confidence": 1,
+      "pageBreakAfter": true
+    },
+    {
+      "text": "Arahnya",
+      "startMs": 15320,
+      "endMs": 15760,
+      "timestampMs": 15540,
+      "confidence": 1
+    },
+    {
+      "text": " bisa",
+      "startMs": 15760,
+      "endMs": 16035,
+      "timestampMs": 15898,
+      "confidence": 1
+    },
+    {
+      "text": " kasih",
+      "startMs": 16035,
+      "endMs": 16365,
+      "timestampMs": 16200,
+      "confidence": 1,
+      "pageBreakAfter": true
+    },
+    {
+      "text": "petunjuk",
+      "startMs": 16365,
+      "endMs": 16860,
+      "timestampMs": 16613,
+      "confidence": 1
+    },
+    {
+      "text": " ke",
+      "startMs": 16860,
+      "endMs": 17025,
+      "timestampMs": 16943,
+      "confidence": 1
+    },
+    {
+      "text": " mana",
+      "startMs": 17025,
+      "endMs": 17300,
+      "timestampMs": 17163,
+      "confidence": 1,
+      "pageBreakAfter": true
+    },
+    {
+      "text": "bola",
+      "startMs": 17300,
+      "endMs": 17575,
+      "timestampMs": 17438,
+      "confidence": 1
+    },
+    {
+      "text": " bakal",
+      "startMs": 17575,
+      "endMs": 17905,
+      "timestampMs": 17740,
+      "confidence": 1
+    },
+    {
+      "text": " pergi.",
+      "startMs": 17905,
+      "endMs": 18270,
+      "timestampMs": 18088,
+      "confidence": 1,
+      "pageBreakAfter": true
+    },
+    {
+      "text": "Dari",
+      "startMs": 18720,
+      "endMs": 19035,
+      "timestampMs": 18878,
+      "confidence": 1
+    },
+    {
+      "text": " sebelas",
+      "startMs": 19035,
+      "endMs": 19539,
+      "timestampMs": 19287,
+      "confidence": 1
+    },
+    {
+      "text": " meter,",
+      "startMs": 19539,
+      "endMs": 19980,
+      "timestampMs": 19760,
+      "confidence": 1,
+      "pageBreakAfter": true
+    },
+    {
+      "text": "bola",
+      "startMs": 19980,
+      "endMs": 20295,
+      "timestampMs": 20138,
+      "confidence": 1
+    },
+    {
+      "text": " cepat",
+      "startMs": 20295,
+      "endMs": 20673,
+      "timestampMs": 20484,
+      "confidence": 1
+    },
+    {
+      "text": " bisa",
+      "startMs": 20673,
+      "endMs": 20988,
+      "timestampMs": 20831,
+      "confidence": 1,
+      "pageBreakAfter": true
+    },
+    {
+      "text": "sampai",
+      "startMs": 20988,
+      "endMs": 21429,
+      "timestampMs": 21209,
+      "confidence": 1
+    },
+    {
+      "text": " dalam",
+      "startMs": 21429,
+      "endMs": 21807,
+      "timestampMs": 21618,
+      "confidence": 1
+    },
+    {
+      "text": " setengah",
+      "startMs": 21807,
+      "endMs": 22374,
+      "timestampMs": 22091,
+      "confidence": 1,
+      "pageBreakAfter": true
+    },
+    {
+      "text": "detik.",
+      "startMs": 22374,
+      "endMs": 22797,
+      "timestampMs": 22586,
+      "confidence": 1,
+      "pageBreakAfter": true
+    },
+    {
+      "text": "Begitu",
+      "startMs": 23440,
+      "endMs": 23951,
+      "timestampMs": 23696,
+      "confidence": 1
+    },
+    {
+      "text": " bola",
+      "startMs": 23951,
+      "endMs": 24316,
+      "timestampMs": 24134,
+      "confidence": 1
+    },
+    {
+      "text": " lewat,",
+      "startMs": 24316,
+      "endMs": 24827,
+      "timestampMs": 24572,
+      "confidence": 1,
+      "pageBreakAfter": true
+    },
+    {
+      "text": "tangannya",
+      "startMs": 24827,
+      "endMs": 25556,
+      "timestampMs": 25192,
+      "confidence": 1
+    },
+    {
+      "text": " baru",
+      "startMs": 25556,
+      "endMs": 25921,
+      "timestampMs": 25739,
+      "confidence": 1
+    },
+    {
+      "text": " sampai.",
+      "startMs": 25921,
+      "endMs": 26483,
+      "timestampMs": 26202,
+      "confidence": 1,
+      "pageBreakAfter": true
+    },
+    {
+      "text": "Sekarang,",
+      "startMs": 27040,
+      "endMs": 27686,
+      "timestampMs": 27363,
+      "confidence": 1
+    },
+    {
+      "text": " dia",
+      "startMs": 27686,
+      "endMs": 27944,
+      "timestampMs": 27815,
+      "confidence": 1
+    },
+    {
+      "text": " mulai",
+      "startMs": 27944,
+      "endMs": 28331,
+      "timestampMs": 28138,
+      "confidence": 1,
+      "pageBreakAfter": true
+    },
+    {
+      "text": "bergerak",
+      "startMs": 28331,
+      "endMs": 28912,
+      "timestampMs": 28622,
+      "confidence": 1
+    },
+    {
+      "text": " begitu",
+      "startMs": 28912,
+      "endMs": 29364,
+      "timestampMs": 29138,
+      "confidence": 1
+    },
+    {
+      "text": " membaca",
+      "startMs": 29364,
+      "endMs": 29881,
+      "timestampMs": 29623,
+      "confidence": 1,
+      "pageBreakAfter": true
+    },
+    {
+      "text": "langkah",
+      "startMs": 29881,
+      "endMs": 30398,
+      "timestampMs": 30140,
+      "confidence": 1
+    },
+    {
+      "text": " terakhir.",
+      "startMs": 30398,
+      "endMs": 31024,
+      "timestampMs": 30711,
+      "confidence": 1,
+      "pageBreakAfter": true
+    },
+    {
+      "text": "Bolanya",
+      "startMs": 31540,
+      "endMs": 32030,
+      "timestampMs": 31785,
+      "confidence": 1
+    },
+    {
+      "text": " menuju",
+      "startMs": 32030,
+      "endMs": 32459,
+      "timestampMs": 32245,
+      "confidence": 1
+    },
+    {
+      "text": " sudut",
+      "startMs": 32459,
+      "endMs": 32827,
+      "timestampMs": 32643,
+      "confidence": 1,
+      "pageBreakAfter": true
+    },
+    {
+      "text": "yang",
+      "startMs": 32827,
+      "endMs": 33133,
+      "timestampMs": 32980,
+      "confidence": 1
+    },
+    {
+      "text": " sama.",
+      "startMs": 33133,
+      "endMs": 33480,
+      "timestampMs": 33307,
+      "confidence": 1,
+      "pageBreakAfter": true
+    },
+    {
+      "text": "Kali",
+      "startMs": 34720,
+      "endMs": 35068,
+      "timestampMs": 34894,
+      "confidence": 1
+    },
+    {
+      "text": " ini,",
+      "startMs": 35068,
+      "endMs": 35416,
+      "timestampMs": 35242,
+      "confidence": 1
+    },
+    {
+      "text": " tangannya",
+      "startMs": 35416,
+      "endMs": 36112,
+      "timestampMs": 35764,
+      "confidence": 1,
+      "pageBreakAfter": true
+    },
+    {
+      "text": "sampai",
+      "startMs": 36112,
+      "endMs": 36599,
+      "timestampMs": 36356,
+      "confidence": 1
+    },
+    {
+      "text": " duluan.",
+      "startMs": 36599,
+      "endMs": 37136,
+      "timestampMs": 36868,
+      "confidence": 1,
+      "pageBreakAfter": true
+    }
+  ]
+}
